@@ -173,9 +173,13 @@ graph = builder.compile(
     interrupt_before=["persist_and_publish"],
     interrupt_after=["match_components"],
 )
+
+config = {"configurable": {"thread_id": "d2c-case-42"}}
+graph.invoke(input_state, config=config)
+graph.invoke(None, config=config)
 ```
 
-静态 breakpoint 在指定节点前后暂停，不替代节点内根据运行时条件触发的 `interrupt()`。
+静态 breakpoint 恢复时必须复用首次执行的 `configurable.thread_id`，并以 `graph.invoke(None, config=config)` 继续；使用流式接口时对应调用 `graph.stream(None, config=config)`。`Command(resume=...)` 专用于恢复节点内动态触发的 `interrupt()`，不适用于静态 breakpoint。静态 breakpoint 在指定节点前后暂停，不替代节点内根据运行时条件触发的 `interrupt()`。
 
 ### 循环与终止
 
