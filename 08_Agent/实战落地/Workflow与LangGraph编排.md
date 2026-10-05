@@ -93,7 +93,8 @@ Edge 只表达可验证的转移条件：
 - Fan-out：把只读公共输入分发给多个独立分支。
 - Fan-in：等待规定分支结束后进入合并节点。
 - 循环边：仅用于受限规划或质量回路，并有硬终止条件。
-- 中断边：权限不足、需人工确认或取消时暂停执行。
+
+暂停不是一种业务边。动态暂停由节点内部触发，静态暂停由节点前后的 breakpoint 配置触发。
 
 D2C 双路径入口：
 
@@ -135,14 +136,46 @@ Reducer 需要明确：
 
 Checkpointer 保存的是可恢复状态，不只是日志。生产实现需要：
 
-- 以 `thread_id/run_id` 隔离不同执行。
+- 以 `configurable.thread_id` 作为 checkpoint 线程键隔离执行，首次运行与恢复必须使用相同值。
 - 在外部调用、人工确认和副作用前后设置稳定 checkpoint。
 - 保存 state schema version，升级时提供迁移或拒绝恢复。
 - 大图片、结构树和报告写入对象存储，state 只保存 URI、checksum 和 artifact_id。
 - 对敏感字段加密或裁剪，并按保留周期清理。
 - 恢复时复用已完成的幂等结果，不重复采集或写回。
 
-人工复核可以通过 interrupt 暂停图；恢复时校验操作者、确认内容、checkpoint 版本和输入是否仍有效。
+`run_id` 可以关联日志和 Trace，但不是 checkpointer 的恢复键，也不能替代 `configurable.thread_id`。
+
+#### 动态暂停
+
+需要人工输入或授权时，在节点内部调用 `interrupt()`。它会保存当前图状态并返回中断载荷；恢复时传入 `Command(resume=...)`，同时复用原来的 `configurable.thread_id`：
+
+```python
+from langgraph.types import Command, interrupt
+
+def approval_node(state):
+    decision = interrupt({"action": "publish", "artifact_id": state["artifact_id"]})
+    return {"approval": decision}
+
+config = {"configurable": {"thread_id": "d2c-case-42"}}
+graph.invoke(input_state, config=config)
+graph.invoke(Command(resume={"approved": True}), config=config)
+```
+
+恢复后节点会从开头重新执行，因此 `interrupt()` 之前的外部副作用必须幂等，或移动到恢复后执行。恢复前还要校验操作者、确认内容、checkpoint 版本和输入是否仍有效。
+
+#### 静态暂停
+
+调试和逐节点检查使用节点前后的 breakpoint，例如在编译时配置 `interrupt_before` 或 `interrupt_after`：
+
+```python
+graph = builder.compile(
+    checkpointer=checkpointer,
+    interrupt_before=["persist_and_publish"],
+    interrupt_after=["match_components"],
+)
+```
+
+静态 breakpoint 在指定节点前后暂停，不替代节点内根据运行时条件触发的 `interrupt()`。
 
 ### 循环与终止
 

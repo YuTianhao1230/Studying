@@ -142,6 +142,7 @@ Agentic RAG 必须有结构化退出条件：
 - Citation Correctness：引用是否指向正确来源和范围。
 - Conflict Handling：冲突证据是否被识别并合理处理。
 - No-evidence Behavior：空证据时是否拒答、补问或降级。
+- Context Utility：注入的证据是否实际改善任务结果，而不是只增加上下文长度。
 - Latency/Cost：多轮检索、重排和验证的时间与费用。
 
 ## 面试应对
