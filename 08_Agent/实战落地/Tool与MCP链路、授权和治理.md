@@ -41,7 +41,26 @@
 
 ### D2C 适配与状态门禁
 
-D2C Tool Adapter 在通用工具契约之外还要落实业务状态约束：
+D2C Tool Adapter 沿用[《Tool Call 与 Function Calling》](<../基础概念/Tool_Call与Function_Calling.md>)中的通用 schema 原则，并为 Lynx 页面采集固定业务契约：
+
+```json
+{
+  "name": "capture_lynx_page",
+  "description": "在指定页面、视口和设备状态下采集 Lynx 截图与结构树",
+  "inputSchema": {
+    "type": "object",
+    "required": ["page_id", "viewport", "state_id"],
+    "properties": {
+      "page_id": {"type": "string"},
+      "viewport": {"type": "object"},
+      "state_id": {"type": "string"},
+      "dry_run": {"type": "boolean", "default": true}
+    }
+  }
+}
+```
+
+该契约还要落实以下业务状态约束：
 
 - 只允许访问当前任务绑定的 page、设备、Figma 节点和工作目录。
 - 页面稳定且 `page_id`、`viewport`、`state_id` 一致后才能采集。

@@ -85,18 +85,14 @@ GT 更新时保留原始标注。建立 `v1 -> v2` 版本差异，记录变更�
 
 ### D2C 轨迹与产物
 
-D2C Harness 除通用 trajectory 字段外，至少记录：
+D2C Harness 在[《Agent Eval、Trajectory 与 Harness》](<../基础概念/Agent_Eval.md>)定义的通用 trajectory 之上，只追加业务扩展字段：
 
-- 请求和任务 ID。
-- Skill、Prompt、模型、代码和配置版本。
-- 状态变化和节点开始/结束时间。
-- 每次模型请求、工具名、参数摘要和返回状态。
-- 检索命中的知识 ID 和版本。
-- 图片/结构树/报告的 artifact ID。
-- 重试次数、超时、取消和人工确认。
-- 最终输出、GT、分数和归因标签。
-
-敏感数据进入轨迹前要做脱敏；参数可以保留 schema、哈希和安全摘要。
+- 采集批次 ID，以及 `page_id`、`viewport`、`state_id` 等采集状态标识。
+- Figma 节点、设计截图和资源 checksum 等 Figma artifact。
+- Lynx 截图、结构树及其同批次关联等 Lynx artifact。
+- 组件匹配结果、checker 明细与确定性证据。
+- VLM 报告 artifact、七项子结果及完整性校验结果。
+- GT 版本、D2C 分数、缺陷标签和 bad case 归因。
 
 ### 指标设计
 
