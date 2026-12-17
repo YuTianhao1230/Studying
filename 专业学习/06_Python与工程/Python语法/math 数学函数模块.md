@@ -221,5 +221,5 @@ math.isclose(1e-12, 0.0, abs_tol=1e-9)  # True
 
 ## 关联阅读
 
-- [Python 数值运算与转换](<Python数值运算与转换.md#python-数值运算与转换>)
+- [Python 数值运算与转换](<Python数值运算与转换.md>)
 - [Python 官方文档：math](https://docs.python.org/3/library/math.html)

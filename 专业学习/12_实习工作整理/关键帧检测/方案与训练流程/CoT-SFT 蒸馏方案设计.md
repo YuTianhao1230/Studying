@@ -14,7 +14,7 @@ Direct SFT checkpoint
   -> GRPO
 ```
 
-相关方法：[RFT](<../../../03_训练优化与对齐/后训练与对齐/RFT 拒绝采样微调.md#rft-拒绝采样微调>)、[GRPO](<../../../03_训练优化与对齐/后训练与对齐/GRPO 组相对策略优化.md#grpo-组相对策略优化>)。
+相关方法：[RFT](<../../../03_训练优化与对齐/后训练与对齐/RFT 拒绝采样微调.md>)、[GRPO](<../../../03_训练优化与对齐/后训练与对齐/GRPO 组相对策略优化.md>)。
 
 ### 1. 为什么 Direct SFT 不够
 
@@ -72,7 +72,7 @@ Direct SFT：
 | 低 ACC 指标 | 针对能力缺口采样 |
 | bad case | 覆盖 early/late、二次刷新和证据幻觉 |
 | GT 附近 hard negative | 区分接近完成和首次完成 |
-| [Video Primitive](<Thinking with Visual Primitives 视觉原语推理.md#thinking-with-visual-primitives视觉原语推理>) | 提供客观时间轴 |
+| [Video Primitive](<Thinking with Visual Primitives 视觉原语推理.md>) | 提供客观时间轴 |
 | 强教师模型 | 生成结构化状态、事件和边界解释 |
 
 CoT 数据不是越多越好，优先保证：
@@ -86,7 +86,7 @@ CoT 数据不是越多越好，优先保证：
 
 ### 4. Video Primitive
 
-详见[Thinking with Visual Primitives 视觉原语推理.md](<Thinking with Visual Primitives 视觉原语推理.md#thinking-with-visual-primitives视觉原语推理>)。
+详见[Thinking with Visual Primitives 视觉原语推理.md](<Thinking with Visual Primitives 视觉原语推理.md>)。
 
 #### 4.1 State Primitive
 
@@ -356,13 +356,13 @@ CoT-SFT：
   让模型生成多个候选，用 reward 选择和强化更好的路径。
 ```
 
-详细方法见 [GRPO 训练方案设计.md](<GRPO 训练方案设计.md#关键帧检测grpo-训练方案>)。
+详细方法见 [GRPO 训练方案设计.md](<GRPO 训练方案设计.md>)。
 
 进入 GRPO 前应确认：
 
 - CoT 格式解析率稳定。
 - answer.time 可提取。
-- verifier 与人工判断一致，具体机制见 [GRPO 训练方案设计.md](<GRPO 训练方案设计.md#关键帧检测grpo-训练方案>)。
+- verifier 与人工判断一致，具体机制见 [GRPO 训练方案设计.md](<GRPO 训练方案设计.md>)。
 - group 内存在正确和错误的回答差异。
 
 ### 10. 常见问题

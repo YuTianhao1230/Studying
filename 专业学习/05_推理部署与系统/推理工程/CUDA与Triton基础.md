@@ -4,7 +4,7 @@
 
 ### 概述
 
-CUDA 是 NVIDIA GPU 编程平台；Triton 是更高层的 GPU kernel 编写语言，常用于为深度学习模型实现高性能自定义[算子](<算子.md#算子>)。
+CUDA 是 NVIDIA GPU 编程平台；Triton 是更高层的 GPU kernel 编写语言，常用于为深度学习模型实现高性能自定义[算子](<算子.md>)。
 
 ### 为什么算法工程师要知道
 
@@ -67,7 +67,7 @@ Triton 让你用 Python 风格写 GPU kernel，比 CUDA C++ 更易上手。
 - 自定义 MatMul。
 - LayerNorm。
 - Softmax。
-- [Attention](<../../02_大模型/基础架构/Self-Attention.md#self-attention>)。
+- [Attention](<../../02_大模型/基础架构/Self-Attention.md>)。
 - Quantization kernel。
 - 算子融合。
 

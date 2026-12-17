@@ -136,7 +136,7 @@ $$
 
 ### 1. 知识蒸馏
 
-在[知识蒸馏](<../../03_训练优化与对齐/后训练与对齐/Knowledge Distillation 知识蒸馏.md#knowledge-distillation-知识蒸馏>)中，教师分布作为目标 $P_T$，学生分布作为近似 $P_S$：
+在[知识蒸馏](<../../03_训练优化与对齐/后训练与对齐/Knowledge Distillation 知识蒸馏.md>)中，教师分布作为目标 $P_T$，学生分布作为近似 $P_S$：
 
 $$
 \mathcal{L}_{\mathrm{KD}}

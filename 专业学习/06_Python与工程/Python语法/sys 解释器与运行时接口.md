@@ -124,7 +124,7 @@ text = sys.stdin.buffer.readline().decode().strip()
 sys.stdout.write(text + "\n")
 ```
 
-算法题中的高性能输入模板、EOF 处理和输出缓冲策略见[ACM 基础输入输出](<ACM输入输出.md#acm-基础输入输出>)。
+算法题中的高性能输入模板、EOF 处理和输出缓冲策略见[ACM 基础输入输出](<ACM输入输出.md>)。
 
 ### 退出程序：sys.exit
 
@@ -296,6 +296,6 @@ sys.getsizeof(data)
 
 ## 关联阅读
 
-- [ACM 基础输入输出](<ACM输入输出.md#acm-基础输入输出>)
-- [argparse 命令行参数解析](<../常用库/argparse.md#argparse>)
+- [ACM 基础输入输出](<ACM输入输出.md>)
+- [argparse 命令行参数解析](<../常用库/argparse.md>)
 - [Python 官方文档：sys](https://docs.python.org/3/library/sys.html)

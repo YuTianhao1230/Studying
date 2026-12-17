@@ -30,7 +30,7 @@ Serving 是线上服务系统：
 ### Serving 系统通常包括什么
 
 - API Server：HTTP、gRPC、OpenAI-compatible API。
-- Model Runtime：[vLLM](<vLLM.md#vllm>)、TensorRT-LLM、xLLM 等推理运行时。
+- Model Runtime：[vLLM](<vLLM.md>)、TensorRT-LLM、xLLM 等推理运行时。
 - Scheduler：请求调度和 batching。
 - Load Balancer：负载均衡。
 - Autoscaler：自动扩缩容。

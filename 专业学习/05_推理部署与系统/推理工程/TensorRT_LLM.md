@@ -4,7 +4,7 @@
 
 ### 概述
 
-TensorRT-LLM 是 NVIDIA 面向大语言模型推理优化的高性能推理框架，重点利用 GPU kernel 优化、[量化](<量化.md#量化>)、并行和 batching 来降低延迟、提升吞吐。
+TensorRT-LLM 是 NVIDIA 面向大语言模型推理优化的高性能推理框架，重点利用 GPU kernel 优化、[量化](<量化.md>)、并行和 batching 来降低延迟、提升吞吐。
 
 ### 为什么大厂 JD 会提到
 
@@ -24,11 +24,11 @@ TensorRT-LLM 属于解决这些问题的工程工具之一。
 
 #### Kernel 优化
 
-把 [Transformer](<../../02_大模型/基础架构/Transformer.md#transformer>) 中常见计算做高性能实现，例如：
+把 [Transformer](<../../02_大模型/基础架构/Transformer.md>) 中常见计算做高性能实现，例如：
 
 - GEMM。
-- [Attention](<../../02_大模型/基础架构/Self-Attention.md#self-attention>)。
-- LayerNorm / [RMSNorm](<../../02_大模型/基础架构/RMSNorm.md#rmsnorm>)。
+- [Attention](<../../02_大模型/基础架构/Self-Attention.md>)。
+- LayerNorm / [RMSNorm](<../../02_大模型/基础架构/RMSNorm.md>)。
 - MLP。
 - Softmax。
 
