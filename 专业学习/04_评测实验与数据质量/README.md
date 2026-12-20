@@ -13,6 +13,6 @@
 | [数据泄漏与Benchmark污染.md](<数据泄漏与Benchmark污染.md>) | 训练/评测泄漏、benchmark contamination 和检测方法。 |
 | [训练数据构造与合成数据.md](<训练数据构造与合成数据.md>) | SFT、DPO、RLVR 等训练数据构造和合成数据质量控制。 |
 | [数据工程与数据质量.md](<数据工程与数据质量.md>) | 特征处理、数据泄漏、类别不平衡、版本、质量检查和数据治理方法。 |
-| [Hive_Spark与Feature_Store.md](<Hive_Spark与Feature_Store.md>) | 离线数据处理、特征存储和数据工程基础设施。 |
+| [Hive_Spark与Feature_Store.md](<Hive_Spark与Feature_Store.md>) | Hive分区与建模、Spark执行及倾斜、特征存储与线上线下一致性。 |
 | [AI安全伦理与产品判断.md](<AI安全伦理与产品判断.md>) | AI 系统的安全、伦理、产品边界和风险判断。 |
 | [笔试训练](<笔试训练/README.md>) | 数据泄漏、校准、阈值、A/B、SRM、CUPED 和统计推断专项题。 |
