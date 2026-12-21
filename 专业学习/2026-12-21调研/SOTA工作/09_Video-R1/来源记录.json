@@ -1,0 +1,84 @@
+{
+  "number": 9,
+  "short_name": "Video-R1",
+  "source_id": 10,
+  "folder": "09_Video-R1",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "Video-R1，NeurIPS 2025。核验：官方 Main Conference Track、数据数量与 VSI-Bench 数字确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8eb3976840e08b80dda9667562574246-Abstract-Conference.html",
+    "https://arxiv.org/abs/2503.21776"
+  ],
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2503.21776",
+    "file": "原文.pdf",
+    "pages": 17,
+    "bytes": 1212647,
+    "sha256": "69574ff35e6bf69c726d7afa34b0e0a49074b685b95f5687aff0361d508e2178",
+    "pdf_title": "Video-R1: Reinforcing Video Reasoning in MLLMs",
+    "first_page": "Video-R1: Reinforcing Video Reasoning in MLLMs\nKaituo Feng1, Kaixiong Gong1, Bohao Li2, Zonghao Guo3∗, Yibing Wang4,\nTianshuo Peng1, Junfei Wu4, Xiaoying Zhang5, Benyou Wang2, Xiangyu Yue1∗\n1CUHK MMLab, 2CUHK (SZ), 3Tsinghua University, 4UCAS, 5CUHK HCCL\nhttps://github.com/tulerfeng/Video-R1\nAbstract\nInspired by DeepSeek-R1’s success in eliciting reasoning abilities through rule-\nbased reinforcement learning (RL), we introduce Video-R1 as the first attempt to\nsystematically explore the R1 paradigm for incentivizing video reasoning within\nmultimodal large language models (MLLMs). However, directly applying RL train-\ning with the GRPO algorithm to video reasoning presents two primary challenges:\n(i) a lack of temporal modeling for video reasoning, and (ii) the scarcity of high-\nquality video-reasoning data. To address these issues, we first propose the T-GRPO\nalgorithm, which encourages models to utilize temporal information in videos for\nreasoning. Additionally, instead of relying solely on video data, we incorporate\nhigh-quality image-reasoning data into the training process. We have constructed\ntwo datasets: Video-R1-CoT-165k for SFT cold start and Video-R1-260k for RL\ntraining, both comprising image and video data. Experimental results demonstrate\nthat Video-R1 achieves significant improvements on video reasoning benchmarks\nsuch as VideoMMMU and VSI-Bench, as well as on general video benchmarks\nincluding MVBench and TempCompass, etc. Notably, Video-R1-7B attains a\n37.1% accuracy on video spatial reasoning benchmark VSI-bench, surpassing the\ncommercial proprietary model GPT-4o. All code, models, and data are released in\nhttps://github.com/tulerfeng/Video-R1.\n1\nIntroduction\nRecent advancements in rule-based Reinforcement Learning (RL) [17] have significantly enhanced\nthe reasoning capabilities of Large Language Models (LLMs) [16, 11]. In particular, DeepSeek-R1\n[11] has demonstrated that carefully designed RL pipelines can lead to emergent and robust reasoning\nabili"
+  },
+  "title": "Video-R1: Reinforcing Video Reasoning in MLLMs",
+  "version_history": "Submission history From: Kaituo Feng [ view email ] [v1] Thu, 27 Mar 2025 17:59:51 UTC (796 KB) [v2] Wed, 14 May 2025 11:49:08 UTC (1,211 KB) [v3] Thu, 15 May 2025 07:28:30 UTC (1,356 KB) [v4] Wed, 22 Oct 2025 16:42:24 UTC (863 KB)",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    14,
+    15,
+    16
+  ],
+  "captions": {
+    "2": [
+      "Figure 1: Reasoning paths of Video-R1 trained by GRPO and our proposed T-GRPO on test samples. Without explicit temporal modeling, models may learn sub-optimal video reasoning patterns by taking shortcuts, therefore failing to generalize well. The second issue lies in the scarcity of high-quality video reasoning training data, especially samples"
+    ],
+    "4": [
+      "Figure 2: The data distribution of our Video-R1-260k dataset. • General (Image, 15k): A general-purpose image question-answering data, used to provide basic visual understanding. • Chart (Image, 21k): Visual reasoning over charts, line graphs and scientific figures,"
+    ],
+    "5": [
+      "Figure 3: An illustration of our proposed T-GRPO algorithm. 3.2 Temporal Group Relative Policy Optimization (T-GRPO) While GRPO [30] has proven effective in text-based reasoning, it lacks explicit reward signals for"
+    ],
+    "7": [
+      "Figure 4: An example of Video-R1-7B’s reasoning output on VSI-Bench. Training Details. We train our model using up to 8 NVIDIA A100 (80GB) GPUs. For efficiency considerations, we limit the maximum number of video frames to 16 during training. Each frame is processed at a max resolution of 128 × 28 × 28 pixels. During inference, we increase the frame"
+    ],
+    "8": [
+      "Table 1: Performance of different models on benchmarks. Models Frames Video Reasoning Benchmark",
+      "Table 2: Ablation Study. Models Frames Video Reasoning Benchmark"
+    ],
+    "9": [
+      "Figure 5: RL training curves. 4.4 Training Curves",
+      "Figure 5 illustrates the RL training dynamics of Video-R1. As shown in Figure 5(a), the accuracy reward exhibits a generally upward trend, indicating that the model continuously improves its ability to produce correct answers under reinforcement learning. In Figure 5(b), the temporal reward rt (scaled to 0∼1 for visibility) also demonstrates a steady increase. This suggests that the model is",
+      "Figure 6: Percentage of temporal reason- ing responses. To further assess the impact of T-GRPO, we measure the percentage of responses that incorporate temporal rea-",
+      "Figure 7: Sensitivity analysis. We also conduct a sensitivity analysis on the magnitude of the temporal reward, controlled by the hyperparameter α, as shown in Figure 7. The average performance is cal-"
+    ],
+    "14": [
+      "Table 3: Results on more RL training steps. Models Frames Video Reasoning Benchmark",
+      "Figure 8: Effect of length reward. 14"
+    ],
+    "15": [
+      "Figure 9: An example of Video-R1-7B’s reasoning output on MMVU Benchmark. Video: Question: Why did Ross leave before responding to Rachael? A. He really had to pee. B. He forgot he left his stove on at home. C. He left his dog tied up outside.",
+      "Figure 10: An example of Video-R1-7B’s reasoning output on MVBench. 15"
+    ],
+    "16": [
+      "Figure 11 illustrates the prompt template for training and inference of all models. We also use this prompt for the COT annotation. {Question} Please think about this question as if you were a human pondering deeply. Engage in an internal",
+      "Figure 11: Prompt template for training and inference. C.2 Prompt Template for Temporal Reasoning Evaluation",
+      "Figure 12 illustrates the prompt template for temporal reasoning evaluation. {Question} You are given a question about a video and a response to that question. Your task is to assess whether the response engages with any aspect of the video's temporal structure — that is, any",
+      "Figure 12: Prompt template for temporal reasoning evaluation. D Additional Implementation Details We use the Adam optimizer with a learning rate of 1e-6 to train our model. The SFT stage takes"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "notes_status": "complete"
+}

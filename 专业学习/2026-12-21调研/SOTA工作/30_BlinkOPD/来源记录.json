@@ -1,0 +1,116 @@
+{
+  "number": 30,
+  "short_name": "BlinkOPD",
+  "source_id": 31,
+  "folder": "30_BlinkOPD",
+  "venue": "arXiv；未核验 A 会刊录用",
+  "status": "前沿候选",
+  "source_description": "Teach with Blinks，arXiv 2611.16402。核验：已读 v2，2026-12-11；教师眼闭参考、first-glance gain 和错误前缀分析确认；未核验 A 会刊录用。",
+  "source_urls": [
+    "https://arxiv.org/abs/2611.16402",
+    "https://arxiv.org/html/2611.16402v2"
+  ],
+  "title": "Teach with Blinks: Breaking Linguistic Momentum in On-Policy Distillation for Fine-Grained Multimodal Perception",
+  "version_history": "Submission history From: Tangzheng Lian [ view email ] [v1] Thu, 12 Nov 2026 07:11:20 UTC (1,859 KB) [v2] Fri, 11 Dec 2026 14:13:33 UTC (1,855 KB)",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2611.16402v2",
+    "file": "原文.pdf",
+    "pages": 23,
+    "bytes": 2398171,
+    "sha256": "b838055b6e0aa3f03748fdeacae6a359c556e24a24ae8ddff7e05ad114894e68",
+    "pdf_title": "Teach with Blinks: Breaking Linguistic Momentum in On-Policy Distillation for Fine-Grained Multimodal Perception",
+    "first_page": "Teach with Blinks: Breaking Linguistic Momentum in On-Policy Distillation for\nFine-Grained Multimodal Perception\nTangzheng Lian1\nHang Zhang2\nGuanyu Hu3\nRenjiu Hu2\nZhensong Zhang4\nJiankang Deng5\nJifei Song6\n1King’s College London\n2Cornell University\n3Aalto University\n4Independent Researcher\n5MVP Lab\n6University of Surrey\nAbstract\nOn-policy distillation (OPD) has emerged as an effective\npost-training approach to improving fine-grained percep-\ntion in multimodal large language models by amortizing\ncostly inference-time zooming operations into a single-pass\nrecipe. However, vanilla OPD is inherently susceptible to\nlinguistic momentum: the teacher can follow the student’s\nerroneous prefixes, thus weakening corrective supervision.\nTo address this, we propose Blink On-Policy Distillation\n(BlinkOPD), in which the teacher “blinks” at every token:\nit reads the same prefix once with its eyes open and once\nwith its eyes closed. A first-glance gain further strengthens\nthe correction on rollouts that conflict with the teacher. By\nextracting more effective supervision from each on-policy\ntrajectory, BlinkOPD achieves state-of-the-art average per-\nformance across six fine-grained benchmarks using only\n500 training images (12× less data) than existing OPD\nmethods. Beyond fine-grained perception, BlinkOPD also\ndemonstrates strong zero-shot improvements across ten\nheld-out benchmarks spanning general visual perception,\nvisual hallucination, and multimodal reasoning abilities.\nCode: https://github.com/Supltz/BlinkOPD\n1. Introduction\nMultimodal large language models (MLLMs) excel at a\nwide range of visual understanding tasks, yet they still\nstruggle with fine-grained perception when critical visual\nevidence is small or difficult to discern, such as distant signs\nor tiny text embedded in complex scenes [32–34, 39]. A\nprominent line of research, inspired by “thinking with im-\nages” [20], addresses this limitation by allocating additional\ninference-time computation to progressively inspect"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Comparison of existing OPSD methods on four vi- sual abilities across 16 benchmarks using Qwen3.5-4B as the base model. With 12× fewer training images, BlinkOPD outperforms"
+    ],
+    "3": [
+      "Figure 2. Comparison of the distillation targets of Vision-OPD, VAD, CV-OPD, OPD-V, OPD-Aha and our proposed BlinkOPD on linguistic momentum and privileged evidence survival. (a) As the teacher reads more of the wrong prefix1, the follow rate tends",
+      "Figure 3. Comparison of contrastive references on residual drift and false belief. (a) Image-based references leave 20–23% of the drift uncancelled, whereas the text-only and eyes-closed ref-"
+    ],
+    "4": [
+      "Figure 4. Contrastive reference construction for OPSD. (a) Image- based references replace the crop with gray, black, noisy, or mis- matched images [2, 14, 16, 23, 30]. (b) The text-only reference re- moves the image from the conversation [35]. (c) Our eyes-closed",
+      "Fig. 5 provides an overview of BlinkOPD. An algorithm chart for one training step is provided in Appendix H. The entire BlinkOPD training pipeline requires neither assis- tance from larger models nor ground-truth answers."
+    ],
+    "5": [
+      "Figure 5. Overview of BlinkOPD. The student generates rollouts from the full image I and question q, together denoted by xs. The frozen privileged teacher θ0 reads each student prefix twice: once with its eyes open on the zoomed crop (p+ t ), and once with its eyes closed (p∅"
+    ],
+    "6": [
+      "Table 1. Fine-grained perception. Accuracy (%) on six benchmarks. Gray: results reported by the original papers or reproduced by others; listed for reference only. Agentic models and ZwZ are built on older backbones (‡Qwen2.5-VL-7B, §Qwen3-VL-8B). Bold and underline mark the best and second best within each re-evaluated block. Teacher: Self is a privileged self-teacher (a copy of the student on the zoomed crop); V-Zero instead distills from a Qwen3.5-27B teacher. #Img: unique training images. ∆: gain over the base model."
+    ],
+    "7": [
+      "Table 2. Zero-shot transfer to ten held-out benchmarks. Perc., Hall. and Reas.: average accuracy on general perception, hallucination mitigation and multimodal reasoning. All: average over all 16 benchmarks, including the six fine-grained perception benchmarks of Tab. 1. ∆: change of All relative to the base model. Bold and underline: best and second best within each model size. General Perception"
+    ],
+    "8": [
+      "Figure 6. Corrective supervision and data efficiency with Qwen3.5-4B. (a) As the teacher reads more of the wrong prefix, the corrective density tends to decrease: Vision-OPD drops from",
+      "Table 3. Ablation&sensitivity analysis of BlinkOPD (0.5K) on 4B. Variant with Qwen3.5-4B as the base model Avg. ∆",
+      "Fig. 3. The text-only reference cancels the drift about as well as ours but injects a stronger false belief, and it comes closest (−0.9). The image-based references leave about"
+    ],
+    "11": [
+      "Table 4. Follow rate F(τ) (%) on the 1,732 student-wrong rollouts, corresponding to Fig. 2a. Method τ = 0 25%"
+    ],
+    "12": [
+      "Table 5. Survival score S(τ) on the 1,181 rollouts of K, corresponding to Fig. 2b. Method τ = 0 25%",
+      "Figure 7. Follow rate of the raw teacher (Vision-OPD) on the 1,732 student-wrong rollouts when it reads the student’s own prefix or a prefix of another question with the same length. The thin gray line marks the follow rate before reading any prefix (23.2%). C. Residual drift when only part of the prefix is read In Fig. 3a, the residual drift δ (Eq. (5)) is measured between τ = 0 and the end of the whole prefix. Fig. 8 shows δ when this",
+      "Figure 8. Residual drift δ (%, Eq. (5)) when the teacher and the reference read (a) 50%, (b) 75% or (c) all of the student prefix (Fig. 3a). 12"
+    ],
+    "14": [
+      "Figure 9. Trade-off of a global gain on the probe of Sec. 2.2. Each point is the share of rollouts on which the target picks the correct option, averaged over the read-out points τ = 25, 50, 75 and 100%. Raising the global gain β raises the corrective density C on student-wrong rollouts but lowers the retention R on student-correct ones. The trade-off exists. As β grows, the corrective density rises and the retention falls at every gain we test (Fig. 9). No global"
+    ],
+    "15": [
+      "Figure 10. First-glance gain (γ = 2) against the global gain on the probe of Sec. 2.2: C against R, each averaged over the four read-out points, as β is swept from 0 to 12 for the global gain and from 0 to 6 for the first-glance gain, so that both reach a largest gain of 12. The first-glance gain lies above the global gain. The first-glance gain dominates the global gain. Fig. 10 compares the two gains over the corrective-density–retention"
+    ],
+    "16": [
+      "Table 6. Hyperparameters of BlinkOPD (Qwen3.5-4B; 9B identical). Item Value Training pool"
+    ],
+    "17": [
+      "Tab. 7 compares BlinkOPD with the five OPSD methods that we reproduce in Sec. 4.1. All of them distill a privileged teacher on the zoomed crop into a student on the full image, and all of them run the student alone in a single pass at test time.",
+      "Table 7. Comparison with the reproduced OPSD baselines. Granularity: the level at which the strength of the reference varies. Labels: whether ground-truth answers are used during training (∗CV-OPD skips the questions on which no rollout is correct). Method Teacher Reference"
+    ],
+    "19": [
+      "Figure 11. Qualitative examples of fine-grained perception. Left: the test image; the red box marks the region that the question refers to and is drawn only for this figure, since all models see the original image. Middle: the boxed region, enlarged. Right: the question, its options and the ground truth. Bottom: the answer of each model (✓correct, ✗wrong). 19"
+    ],
+    "20": [
+      "Figure 12. Qualitative examples of general perception. Left: the test image. Right: the question, its options and the ground truth. Bottom: the answer of each model (✓correct, ✗wrong). 20"
+    ],
+    "21": [
+      "Figure 13. Qualitative examples of hallucination. The layout is the same as in Fig. 12. 21"
+    ],
+    "22": [
+      "Figure 14. Qualitative examples of multimodal reasoning. The layout is the same as in Fig. 12. 22"
+    ]
+  },
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    18
+  ],
+  "notes_status": "complete"
+}

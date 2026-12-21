@@ -1,0 +1,176 @@
+{
+  "number": 8,
+  "short_name": "Reason-RFT",
+  "source_id": 9,
+  "folder": "08_Reason-RFT",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "Reason-RFT，NeurIPS 2025。核验：官方 Main Conference Track 与方法摘要确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/08d70284b013c03ba89cd2b642bc864b-Abstract-Conference.html",
+    "https://arxiv.org/abs/2503.20752"
+  ],
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2503.20752",
+    "file": "原文.pdf",
+    "pages": 51,
+    "bytes": 9732280,
+    "sha256": "0f6a8787aa1a789f74b5d23b5bc4444c2ec24f59cca0cc0e1e3d0d09e4affaf7",
+    "pdf_title": "Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models",
+    "first_page": "Reason-RFT: Reinforcement Fine-Tuning for Visual\nReasoning of Vision Language Models\nHuajie Tan1,2,∗, Yuheng Ji2,3,4,∗, Xiaoshuai Hao2,∗, Xiansheng Chen2,∗,\nPengwei Wang2,†, Zhongyuan Wang2, Shanghang Zhang1,2,B\n1 State Key Laboratory of Multimedia Information Processing, School of Computer Science, Peking University\n2 Beijing Academy of Artificial Intelligence 3 Institute of Automation, Chinese Academy of Sciences\n4 School of Artificial Intelligence, University of Chinese Academy of Sciences\nAbstract\nVisual reasoning abilities play a crucial role in understanding complex multimodal\ndata, advancing both domain-specific applications and artificial general intelligence\n(AGI). Existing methods improve Vision-Language Models (VLMs) reasoning\nvia Chain-of-Thought (CoT) supervised fine-tuning, using meticulously annotated\ntraining data to enhance visual reasoning capabilities. However, this training\nparadigm may lead to overfitting and cognitive rigidity, restricting the model’s\ngeneralization ability to transfer visual reasoning skills under domain shift and\nlimiting its real-world applicability. To address these limitations, we propose\nReason-RFT, the first two-stage reinforcement fine-tuning framework for visual\nreasoning: (1) Supervised Fine-Tuning (SFT) with curated CoT data activates the\nreasoning potential of VLMs, followed by (2) Group Relative Policy Optimization\n(GRPO)-based reinforcement learning that generates multiple reasoning-response\npairs, significantly enhancing the capability to address ubiquitous domain shift in\nvisual reasoning tasks. To evaluate the visual reasoning capabilities of Reason-RFT,\nwe reconstructed a comprehensive dataset encompassing visual counting, structural\nperception, and spatial transformation, serving as a benchmark for systematic\nassessment across three core dimensions. Experimental results demonstrate three\nkey advantages: (1) Performance Enhancement: achieving state-of-the-art results\nacross multiple tasks, outperforming mainst"
+  },
+  "title": "Reason-RFT: Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models",
+  "version_history": "Submission history From: Huajie Tan [ view email ] [v1] Wed, 26 Mar 2025 17:38:06 UTC (9,641 KB) [v2] Thu, 27 Mar 2025 03:13:00 UTC (9,638 KB) [v3] Sun, 5 Oct 2025 00:51:14 UTC (8,618 KB)",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    7,
+    8,
+    9,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "captions": {
+    "2": [
+      "figure in <image>. Choices: (A) 12.5 (B) 20.0 (C) 51.2",
+      "figure using the assumed dimensions. The area of the green figure is calculated as (8 cm)²* (5 cm) = 32 cm²* 5 cm = 160 cm². However, the original answer indicates that",
+      "Figure 1: Overview of Reason-RFT. Compared to traditional SFT-based methods, our proposed Reason-RFT framework demonstrates superior generalization in visual reasoning tasks, excelling in reasoning improvement, domain shift adaptability, and data efficiency. However, both approaches face significant limitations. Neural-symbolic methods are hindered by high"
+    ],
+    "4": [
+      "Figure 2: Framework of Reason-RFT. Reason-RFT adopts a two-stage training paradigm for visual reasoning. The first stage applies SFT with CoT reasoning to establish strong task-specific priors. In the second stage, GRPO is employed to further enhance reasoning capability and generalization. 3.2"
+    ],
+    "7": [
+      "Table 1: Results on three visual reasoning tasks. The best results among different training paradigms are highlighted in bold, while the second-best results are underlined. “ID” denotes in-domain test data, and “DS” denotes domain-shift test data. Method",
+      "Figure 3: Results of different methods and model sizes on spatial transformation task across training. High training efficiency. To evaluate data efficiency during training, we train all meth-"
+    ],
+    "8": [
+      "Figure 4: Results of DS v.s. ID on spatial transformation task. To evaluate the impact of RL in stage 2, we compare the gen- eralization performance of CoT-SFT and Reason-RFT across",
+      "Fig. 4, the results reveal the following: Reinforcement fine- tuning improves generalization beyond CoT-SFT. Across all domain-shift settings, Reason-RFT consistently outperforms CoT-SFT, demonstrating that reinforcement learning signifi-",
+      "Table 2: Results of different format reward strategies on the spatial transformation task. Setting ID",
+      "Table 3: Results of different accuracy reward strategies on the spatial transformation task. Setting α"
+    ],
+    "9": [
+      "Figure 5: Analysis of Greedy Reward Stratification. The model’s reasoning token length first decreases, then gradually rises and stabilizes during Reason-RFT-Zero training. The peak of the format reward coincides with the accuracy reward’s rapid growth phase.",
+      "Figure 6: Illustration of the Transient Adap- tation Gap. (a) shows a sharp drop and recov- ery in both ID and DS test performances within the early training steps. (b) shows a case study",
+      "Figure 7: Analysis of Reasoning Redundancy. (a) shows the reasoning token length curves for Reason-RFT-Zero and Reason-RFT during train- ing. (b) displays their accuracy reward, with both"
+    ],
+    "24": [
+      "Figure 8: The sample of Visual Counting. Task Definition Visual Counting is a multi- modal reasoning task that evaluates the integra- tion of linguistic, visual, and mathematical capa-"
+    ],
+    "25": [
+      "Figure 9: The sample of Structure Perception. Task Definition Structure Perception represents a complex class of visual mathematical rea- soning tasks, which focuses on assessing the"
+    ],
+    "26": [
+      "Figure 10: The sample of Spatial Transformation. and images of final state captured from front, left, and right perspectives. To ensure high data quality, we implemented a rigorous filtering process: (1) removing samples containing occluded or invisible objects in either the initial or final states, (2) eliminating redundant actions within the transformation"
+    ],
+    "27": [
+      "Table 4: Detailed configuration for each training stage of Reason-RFT. The table presents the train- ing parameters for the 2B model and 7B model across three visual reasoning tasks. The parameters marked with ∗correspond to Visual Counting / Structure Perception / Spatial Transformation. Qwen2-VL-2B",
+      "Table 5: Results of various mixed CoT activation datasets on the Structure Perception task. Setting CoT Activation Data"
+    ],
+    "28": [
+      "Table 6: Results on different backbones across three tasks. Best is bold; second-best is underlined. “ID” denotes in-domain; “DS-*” denotes domain-shifted splits. Missing results are shown as “–”. Backbone Method",
+      "Table 7: Evaluation results on general benchmarks. Method General MMMU"
+    ],
+    "30": [
+      "Table 8: Datasets Overview for Visual Reasoning Tasks Dataset Name Samples Reasoning Type",
+      "Table 9: Summary of comparative metrics on Struc- ture Perception (n = 100). Positive values indicate post-RL improvements. Metric"
+    ],
+    "32": [
+      "Figure 11: The system prompt used in Spatial Transformation task. 32"
+    ],
+    "33": [
+      "Figure 12: The system prompt used in Spatial Transformation task w/ <summary> and <caption> tags in format. 33"
+    ],
+    "34": [
+      "Figure 13: Results of all methods on Qwen2VL-2B-Instruct, ID and DS performance at different training checkpoints.",
+      "Figure 14: Results of all methods on Qwen2VL-7B-Instruct, ID and DS performance at different training checkpoints. 34"
+    ],
+    "35": [
+      "Table 10: Complete experimental results of Qwen2VL-2B-Instruct on the Clevr-Math test set after training on Clevr-Math. “sub-multi” donates the subtraction-multihop task. 35"
+    ],
+    "36": [
+      "Table 11: Complete experimental results of Qwen2VL-2B-Instruct on the Super-Clevr-Math test set after training on Clevr-Math. “add-sub” donates the addition-subtraction task, while “sub-multi” donates the subtraction-multihop task. “Direct Arithmetic”(DS-D) refers to the types of questions the model has previously seen during Clevr-Math training, while “Mixed Arithmetic”(DS-M) denotes"
+    ],
+    "37": [
+      "Table 12: Complete experimental results of Qwen2VL-7B-Instruct on the Clevr-Math test set after training on Clevr-Math. “sub-multi” donates the subtraction-multihop task. 37"
+    ],
+    "38": [
+      "Table 13: Complete experimental results of Qwen2VL-7B-Instruct on the Super-Clevr test set after training on Clevr-Math. “add-sub” donates the addition-subtraction task, while “sub-multi” donates the subtraction-multihop task. “Direct Arithmetic”(DS-D) refers to the types of questions the model has previously seen during Clevr-Math training, while “Mixed Arithmetic”(DS-M) denotes the"
+    ],
+    "39": [
+      "Table 14: Complete experimental results of Qwen2VL-2B-Instruct on the Structure Perception task after training on GeoMath. 39"
+    ],
+    "40": [
+      "Table 15: Complete experimental results of Qwen2VL-7B-Instruct on the Structure Perception task after training on GeoMath. 40"
+    ],
+    "41": [
+      "Table 16: Complete experimental results of Qwen2VL-2B-Instruct on the Spatial Transformation task after training on TRANCE. 41"
+    ],
+    "42": [
+      "Table 17: Complete experimental results of Qwen2VL-7B-Instruct on the Spatial Transformation task after training on TRANCE. 42"
+    ],
+    "43": [
+      "Figure 15: Visualization examples of Reason-RFT and CoT-SFT on general visual reasoning. 43"
+    ],
+    "44": [
+      "Figure 16: Visualization examples of Reason-RFT and CoT-SFT on general visual reasoning. 44"
+    ],
+    "45": [
+      "Figure 17: Visualization examples of Reason-RFT and CoT-SFT on general visual reasoning. 45"
+    ],
+    "46": [
+      "Figure 18: Visualization examples of Reason-RFT and CoT-SFT on general visual reasoning. 46"
+    ],
+    "47": [
+      "Figure 19: Visualization examples of Reason-RFT and CoT-SFT on Visual Counting task. 47"
+    ],
+    "48": [
+      "Figure 20: Visualization examples of Reason-RFT and CoT-SFT on Structure Perception task. 48"
+    ],
+    "49": [
+      "Figure 21: Visualization examples of Reason-RFT and CoT-SFT on Structure Perception task. 49"
+    ],
+    "50": [
+      "Figure 22: Visualization examples of Reason-RFT and CoT-SFT on Spatial Transformation task. 50"
+    ],
+    "51": [
+      "Figure 23: Visualization examples of Reason-RFT and CoT-SFT on Spatial Transformation task. 51"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    29
+  ],
+  "notes_status": "complete"
+}

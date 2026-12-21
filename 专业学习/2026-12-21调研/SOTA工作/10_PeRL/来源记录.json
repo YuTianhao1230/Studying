@@ -1,0 +1,83 @@
+{
+  "number": 10,
+  "short_name": "PeRL",
+  "source_id": 11,
+  "folder": "10_PeRL",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "PeRL，NeurIPS 2025。核验：官方 Main Conference Track、序列置换与 rollout 筛选确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c91c8603c8647fbc9c36446ab45dde6-Abstract-Conference.html",
+    "https://arxiv.org/abs/2506.14907"
+  ],
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2506.14907",
+    "file": "原文.pdf",
+    "pages": 19,
+    "bytes": 8155170,
+    "sha256": "c74066daa72a33038d730edd87d33927c019b45c7809fc7d1cd49eb46ed854e7",
+    "pdf_title": "PeRL: Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning",
+    "first_page": "PeRL: Permutation-Enhanced Reinforcement\nLearning for Interleaved Vision-Language Reasoning\nYizhen Zhangϕπ∗\nYang Dingϕ ∗\nShuoshuo Zhangϕπ ∗\nXinchen Zhangϕ\nHaoling Liϕπ\nZhong-Zhi Liρπ\nPeijie Wangρ\nJie Wuϕπ\nLei Jiπ†\nYelong Shenπ\nYujiu Yangϕ†\nYeyun Gongπ\nϕTsinghua University\nπMicrosoft\nρCASIA\nhttps://github.com/alchemistyzz/PeRL\nAbstract\nInspired by the impressive reasoning capabilities demonstrated by reinforcement\nlearning approaches like DeepSeek-R1, recent emerging research has begun ex-\nploring the use of reinforcement learning (RL) to enhance vision-language models\n(VLMs) for multimodal reasoning tasks. However, most existing multimodal\nreinforcement learning approaches remain limited to spatial reasoning within\nsingle-image contexts, yet still struggle to generalize to more complex and real-\nworld scenarios involving multi-image positional reasoning, where understanding\nthe relationships across images is crucial. To address this challenge, we propose a\ngeneral reinforcement learning approach PeRL tailored for interleaved multimodal\ntasks, and a multi-stage strategy designed to enhance the exploration-exploitation\ntrade-off, thereby improving learning efficiency and task performance. Specifi-\ncally, we introduce permutation of image sequences to simulate varied positional\nrelationships to explore more spatial and positional diversity. Furthermore, we\ndesign a rollout filtering mechanism for resampling to focus on trajectories that\ncontribute most to learning optimal behaviors to exploit learned policies effectively.\nWe evaluate our model on 5 widely-used multi-image benchmarks and 3 single-\nimage benchmarks. Our experiments confirm that PeRL trained model consistently\nsurpasses R1-related and interleaved VLM baselines by a large margin, achiev-\ning state-of-the-art performance on multi-image benchmarks, while preserving\ncomparable performance on single-image tasks.\n1\nIntroduction\nReal-world applications often require the ability to understand and reason over mult"
+  },
+  "title": "PeRL: Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning",
+  "version_history": "Submission history From: Yizhen Zhang [ view email ] [v1] Tue, 17 Jun 2025 18:25:56 UTC (7,439 KB)",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    9,
+    14,
+    15,
+    16,
+    18
+  ],
+  "captions": {
+    "2": [
+      "Figure 1: Compare PeRL against baseline approaches, including instruction-tuned or R1-like rein- forcement learning models, across both in-domain and out-of-domain multi-image benchmarks. supports both single-image and multi-image scenarios. This format allows for arbitrary arrangements of textual and visual inputs, enabling dynamic and context-aware interactions that more closely"
+    ],
+    "4": [
+      "Figure 2: A showcase highlighting the challenges faced by existing VLMs: 1) Fail to recognize or reason across multiple images; 2) VLMs exhibit positional bias, leading to inconsistent answers when the order of images is permuted even though the semantic of the input keeps the same. However, as highlighted in [36], existing vision-language models (VLMs) still suffer from significant"
+    ],
+    "5": [
+      "Figure 3: Overview of Data Preprocessing and Difficulty Distribution. (a) The multi-stage pipeline applies (i) rule-based filtering, (ii) format rephrasing, (iii) rollout-based filtering and (iv) semantic variation checking to curate QA pairs. (b) KDEs of the average score ¯S before (blue) and after (orange) rollout-based difficulty filtering, with the mean falling from 0.78 to 0.38."
+    ],
+    "6": [
+      "Figure 4: An illustration of PeRL framework. (x1, y1) denote original input sample, while {(xi, yi)}ns+1 i=2"
+    ],
+    "8": [
+      "Table 1: Model performance across VQA and math reasoning benchmarks. Among Instruct- and RL-tuning models, bold numbers denote the best value in each column, and underlined numbers are the second-best. Task categories: multi-image natural scene understanding, single-image math reasoning, and multi-image math reasoning. The last column (AVG) is the mean of all eight metrics"
+    ],
+    "9": [
+      "Figure 5: Permutation GRPO achieves more consistent training behavior.",
+      "Table 2: Permutation Ablation: ns is the number of permuted samples per original input. The total number of rollouts per input 12 is held constant. ns = 0 indicates no permutation applied, while ns = 2 indicates two permuted samples per input. Permutation",
+      "Table 3: Single v.s. Multiple Image Disentanglement Ablation Data Setting Benchmark Multi-image",
+      "Table 3 shows the impact of single-image and multi-image training data. Training exclusively on single-image datasets leads to limited generalization on multi-image benchmarks (e.g., significant drops on Mantis-Eval and BLINK), while training solely on multi- image data similarly reduces effectiveness on single-image reasoning benchmarks (e.g., MathVista)."
+    ],
+    "14": [
+      "Table 4: Details of evaluation benchmarks. Benchmark Description #samples"
+    ],
+    "15": [
+      "Figure 6: A showcase for motivation If image 3 is the reference image, which image of the other two is more similar to the reference image? Image 2 image 3",
+      "Figure 7: Training Data preprocessing pipeline explanation and several cases 15"
+    ],
+    "16": [
+      "Figure 8: Case study demonstrating positional bias. The model correctly identifies the similar image when presented first (Before Permutation) but fails when the order is swapped (After Permutation). 16"
+    ],
+    "18": [
+      "Figure 9: Difference on advantage between Naive GRPO and Permuation GRPO during training stage. Semantic Variation Check You will be given a question involving one or more images, which are represented using"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "notes_status": "complete"
+}

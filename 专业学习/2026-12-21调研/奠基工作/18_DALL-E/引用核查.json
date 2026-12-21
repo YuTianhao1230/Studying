@@ -1,0 +1,67 @@
+{
+  "url": "https://api.crossref.org/works?query.title=Zero-Shot+Text-to-Image+Generation&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:36.930076+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "Zero-Shot Styled Text Image Generation, but Make It Autoregressive"
+      ],
+      "DOI": "10.1109/cvpr52734.2025.00741",
+      "is-referenced-by-count": 13,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            10
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Text-Guided Zero-Shot Image Dehazing"
+      ],
+      "DOI": "10.1109/icme66108.2026.11791524",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2026 IEEE International Conference on Multimedia and Expo (ICME)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "ORIGEN: Zero-Shot 3D Orientation Grounding in Text-to-Image Generation"
+      ],
+      "DOI": "10.52202/085713-5073",
+      "is-referenced-by-count": 3,
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+      "container-title": [
+        "Advances in Neural Information Processing Systems 38"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

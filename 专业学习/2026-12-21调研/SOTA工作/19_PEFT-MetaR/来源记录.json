@@ -1,0 +1,79 @@
+{
+  "number": 19,
+  "short_name": "PEFT-MetaR",
+  "source_id": 20,
+  "folder": "19_PEFT-MetaR",
+  "venue": "IJCV 2026",
+  "status": "正式会刊",
+  "source_description": "PEFT-MetaR，IJCV 2026，134 卷 4 期。DOI：10.1007/s11263-025-02693-z。核验：Springer 原文确认方法；ACM 书目记录与 KAIST 作者机构记录确认 2026 卷期，不能从 DOI 中的 025 推断出版年。",
+  "source_urls": [
+    "https://link.springer.com/article/10.1007/s11263-025-02693-z",
+    "https://dl.acm.org/doi/10.1007/s11263-025-02693-z",
+    "https://pure.kaist.ac.kr/en/persons/hyunwoo-kim-2/"
+  ],
+  "pdf": {
+    "url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02693-z.pdf",
+    "file": "原文.pdf",
+    "pages": 15,
+    "bytes": 1377395,
+    "sha256": "8d6f9b14507eaab3be6aecf14b3365364dcefa1fa208d684be931b3b89ed52b9",
+    "pdf_title": "Parameter-Efficient Fine-Tuning via Meta-Regularizer",
+    "first_page": "International Journal of Computer Vision (2026) 134:148\nhttps://doi.org/10.1007/s11263-025-02693-z\nParameter-Efﬁcient Fine-Tuning via Meta-Regularizer\nJinyoung Park1 · Juyeon Ko2 · Sanghyeok Lee1 · Joonmyung Choi3 · Hyunwoo J. Kim4\nReceived: 21 April 2025 / Accepted: 4 September 2025 / Published online: 6 March 2026\n© The Author(s) 2026\nAbstract\nPre-trained vision-language models (e.g., CLIP) have shown impressive success in various computer vision tasks with their\ngeneralization capability. Recently, parameter-efﬁcient ﬁne-tuning (PEFT) approaches have been actively explored to effec-\ntively and efﬁciently adapt the pre-trained vision-language models to a variety of downstream tasks. However, most existing\nPEFT approaches suffer from a task overﬁtting issue since the general knowledge of the pre-trained models is forgotten while\na small number of learnable parameters in soft prompts/adapters are ﬁne-tuned on a small data set from a speciﬁc target task.\nThus, we propose a Parameter-Efﬁcient Fine-Tuning via Meta-Regularization (PEFT-MetaR) to improve the generalizability\nof parameter-efﬁcient ﬁne-tuning methods for vision-language models. Speciﬁcally, PEFT-MetaR meta-learns both the regu-\nlarizer and learnable parameters to harness the task-speciﬁc knowledge from the downstream tasks and task-agnostic general\nknowledge from the pretrained models. Further, PEFT-MetaR augments the task to generate multiple virtual tasks to alleviate\nthe meta-overﬁtting. In addition, we provide the analysis to comprehend how PEFT-MetaR improves the generalizability from\nthe perspective of the gradient alignment. Our experiments demonstrate that PEFT-MetaR improves the generalizability of\nparameter-efﬁcient ﬁne-tuning methods on various datasets.\nKeywords Parameter-Efﬁcient Fine-Tuning · Vision-Language Models · Meta-Learning\nCommunicated by Kaiyang Zhou.\nJinyoung Park, Juyeon Ko, and Sanghyeok Lee conducted this work\nwhile at Korea University.\nB Hyunwoo J. Kim\nhyunwoojkim@kaist.ac.kr\nJi"
+  },
+  "title": "Parameter-Efficient Fine-Tuning via Meta-Regularizer",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "captions": {
+    "2": [
+      "Fig. 1 Performance comparison of PEFT-MetaR with prompt learning methods (Zero-shot CLIP, CoOp, CoCoOp, IVLP (base method), and PEFT-MetaR (Ours)) under the base-to-base/base-to-new setting. We measure average accuracy on the base classes (a) and new classes (b)"
+    ],
+    "5": [
+      "Fig. 2 Illustration of PEFT-MetaR for prompt-tuning. It learns the soft prompts \u0005 = \u000e θvis, θtxt\u000f"
+    ],
+    "8": [
+      "Table 1 Contribution of each component of our PEFT-MetaR built upon IVLP. Results are averaged over 11 datasets. MetaLearn TaskAug",
+      "Table 2 and Fig. 3. Our PEFT-MetaR shows the best performance on the average accuracy over 11 datasets among baselines. In par- ticular, PEFT-MetaR achieves a signiﬁcant improvement on"
+    ],
+    "9": [
+      "Table 2 Performance comparison on the base-to-new generalization setting. We train our model with a subset of the classes (base classes) in a 16-shot setting and evaluate on the test set including base classes and new classes. Dataset CLIP"
+    ],
+    "10": [
+      "Table 2 continued Dataset CLIP CoOp"
+    ],
+    "11": [
+      "Fig. 3 Performance comparison of PEFT-MetaR with prompt learning methods (CoOp, CoCoOp, MaPLe, PromptSRC, IVLP (base method), and PEFT-MetaR (Ours)) under the base-to-base/base-to-new setting. We measure the accuracy on the base classes (left), new classes (mid-",
+      "Table 3 Performance comparison on the domain generalization Source Target ImageNet",
+      "Table 4 Performance comparison on the cross-dataset transfer setting Source Target ImageNet"
+    ],
+    "12": [
+      "Fig. 4 Performance comparison on the few-shot learning settings with 11 datasets (K = 1, 2, 4, 8, 16) gory for each dataset. The experimental results are presented in Fig. 4. The table shows that our PEFT-MetaR consis- tently improves the performance of the base model, IVLP,",
+      "Table 5 Performance comparison of PEFT-MetaR with different adapter-based ﬁne-tuning approaches (LoRA (Hu et al., 2022) and MMA (Yang et al., 2024)) under the base-to-base/base-to-new gen- eralization setting"
+    ],
+    "13": [
+      "Table 6 Task overﬁtting score tosIVLP = δIVLP base −δIVLP new and the gain",
+      "Table 7 Performance comparison of PEFT-MetaR with different prompting approaches (CoOp (Zhou et al., 2022) and VPT (Jia et al., 2022)) under the base-to-base/base-to-new generalization setting Methods",
+      "Table 8 Performance comparison of PEFT-MetaR with IVLP trained with the loss and regularizer under the base-to-base/base-to-new gen- eralization setting Method"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13
+  ],
+  "notes_status": "complete"
+}

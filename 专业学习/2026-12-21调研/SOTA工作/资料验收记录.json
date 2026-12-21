@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-21",
+  "paper_count": 31,
+  "issues": [],
+  "original_pdf_count": 31,
+  "note_pdf_count": 31,
+  "main_figure_table_pages": 297,
+  "supplement_figure_table_pages": 50,
+  "original_pages": 547,
+  "publication_status_counts": {
+    "正式会刊": 26,
+    "前沿候选": 4,
+    "Findings": 1
+  },
+  "report_pdf_pages": 16,
+  "papers": [
+    {
+      "folder": "01_CLOC",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 16,
+        "内容梳理.pdf_readable_pages": 10,
+        "notes_text_characters": 3357,
+        "note_characters_before_figures": 2690
+      }
+    },
+    {
+      "folder": "02_TIPSv2",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 8,
+        "原文.pdf_readable_pages": 11,
+        "内容梳理.pdf_readable_pages": 15,
+        "notes_text_characters": 3240,
+        "补充材料.pdf_readable_pages": 5,
+        "note_characters_before_figures": 2502
+      }
+    },
+    {
+      "folder": "03_OpenVision_2",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 11,
+        "内容梳理.pdf_readable_pages": 12,
+        "notes_text_characters": 3197,
+        "补充材料.pdf_readable_pages": 2,
+        "note_characters_before_figures": 2534
+      }
+    },
+    {
+      "folder": "04_SWIM",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 8,
+        "原文.pdf_readable_pages": 14,
+        "内容梳理.pdf_readable_pages": 12,
+        "notes_text_characters": 3833,
+        "补充材料.pdf_readable_pages": 1,
+        "note_characters_before_figures": 3461
+      }
+    },
+    {
+      "folder": "05_LFPC",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 10,
+        "内容梳理.pdf_readable_pages": 16,
+        "notes_text_characters": 4018,
+        "补充材料.pdf_readable_pages": 7,
+        "note_characters_before_figures": 3378
+      }
+    },
+    {
+      "folder": "06_SenseSearch",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 5,
+        "原文.pdf_readable_pages": 10,
+        "内容梳理.pdf_readable_pages": 17,
+        "notes_text_characters": 3540,
+        "补充材料.pdf_readable_pages": 12,
+        "note_characters_before_figures": 2596
+      }
+    },
+    {
+      "folder": "07_Hallucination-as-Cue",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 6,
+        "原文.pdf_readable_pages": 10,
+        "内容梳理.pdf_readable_pages": 11,
+        "notes_text_characters": 3266,
+        "补充材料.pdf_readable_pages": 4,
+        "note_characters_before_figures": 2494
+      }
+    },
+    {
+      "folder": "08_Reason-RFT",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 31,
+        "原文.pdf_readable_pages": 51,
+        "内容梳理.pdf_readable_pages": 34,
+        "notes_text_characters": 4714,
+        "note_characters_before_figures": 2547
+      }
+    },
+    {
+      "folder": "09_Video-R1",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 9,
+        "原文.pdf_readable_pages": 17,
+        "内容梳理.pdf_readable_pages": 12,
+        "notes_text_characters": 3326,
+        "note_characters_before_figures": 2408
+      }
+    },
+    {
+      "folder": "10_PeRL",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 10,
+        "原文.pdf_readable_pages": 19,
+        "内容梳理.pdf_readable_pages": 13,
+        "notes_text_characters": 3197,
+        "note_characters_before_figures": 2416
+      }
+    },
+    {
+      "folder": "11_TempR1",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 6,
+        "原文.pdf_readable_pages": 12,
+        "内容梳理.pdf_readable_pages": 10,
+        "notes_text_characters": 2934,
+        "补充材料.pdf_readable_pages": 2,
+        "note_characters_before_figures": 2469
+      }
+    },
+    {
+      "folder": "12_VOLD",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 5,
+        "原文.pdf_readable_pages": 10,
+        "内容梳理.pdf_readable_pages": 12,
+        "notes_text_characters": 2999,
+        "补充材料.pdf_readable_pages": 4,
+        "note_characters_before_figures": 2443
+      }
+    },
+    {
+      "folder": "13_GTR-Turbo",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 6,
+        "原文.pdf_readable_pages": 11,
+        "内容梳理.pdf_readable_pages": 13,
+        "notes_text_characters": 3147,
+        "补充材料.pdf_readable_pages": 5,
+        "note_characters_before_figures": 2464
+      }
+    },
+    {
+      "folder": "14_Beta-KD",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 6,
+        "原文.pdf_readable_pages": 11,
+        "内容梳理.pdf_readable_pages": 9,
+        "notes_text_characters": 2849,
+        "note_characters_before_figures": 2422
+      }
+    },
+    {
+      "folder": "15_DC-SFT",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 6,
+        "原文.pdf_readable_pages": 11,
+        "内容梳理.pdf_readable_pages": 11,
+        "notes_text_characters": 3028,
+        "补充材料.pdf_readable_pages": 2,
+        "note_characters_before_figures": 2486
+      }
+    },
+    {
+      "folder": "16_ARDS",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 17,
+        "原文.pdf_readable_pages": 39,
+        "内容梳理.pdf_readable_pages": 20,
+        "notes_text_characters": 3439,
+        "note_characters_before_figures": 2480
+      }
+    },
+    {
+      "folder": "17_SPIDER",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 6,
+        "原文.pdf_readable_pages": 12,
+        "内容梳理.pdf_readable_pages": 9,
+        "notes_text_characters": 3016,
+        "note_characters_before_figures": 2415
+      }
+    },
+    {
+      "folder": "18_AMSS",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "preprint_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 14,
+        "内容梳理.pdf_readable_pages": 12,
+        "notes_text_characters": 3223,
+        "补充材料.pdf_readable_pages": 5,
+        "早期预印本_2024.pdf_readable_pages": 17,
+        "note_characters_before_figures": 2572
+      }
+    },
+    {
+      "folder": "19_PEFT-MetaR",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 8,
+        "原文.pdf_readable_pages": 15,
+        "内容梳理.pdf_readable_pages": 11,
+        "notes_text_characters": 2953,
+        "note_characters_before_figures": 2331
+      }
+    },
+    {
+      "folder": "20_MiniCPM-V_4.5",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 4,
+        "原文.pdf_readable_pages": 12,
+        "内容梳理.pdf_readable_pages": 11,
+        "notes_text_characters": 3146,
+        "补充材料.pdf_readable_pages": 4,
+        "note_characters_before_figures": 2530
+      }
+    },
+    {
+      "folder": "21_Cornstarch",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 8,
+        "原文.pdf_readable_pages": 15,
+        "内容梳理.pdf_readable_pages": 11,
+        "notes_text_characters": 3214,
+        "note_characters_before_figures": 2525
+      }
+    },
+    {
+      "folder": "22_MUSE-VL",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 12,
+        "内容梳理.pdf_readable_pages": 12,
+        "notes_text_characters": 3201,
+        "补充材料.pdf_readable_pages": 3,
+        "note_characters_before_figures": 2578
+      }
+    },
+    {
+      "folder": "23_Harmon",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "supplement_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 12,
+        "内容梳理.pdf_readable_pages": 17,
+        "notes_text_characters": 3551,
+        "补充材料.pdf_readable_pages": 8,
+        "note_characters_before_figures": 2677
+      }
+    },
+    {
+      "folder": "24_Show-o2",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 10,
+        "原文.pdf_readable_pages": 22,
+        "内容梳理.pdf_readable_pages": 13,
+        "notes_text_characters": 3649,
+        "note_characters_before_figures": 2731
+      }
+    },
+    {
+      "folder": "25_MMaDA",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 21,
+        "原文.pdf_readable_pages": 37,
+        "内容梳理.pdf_readable_pages": 24,
+        "notes_text_characters": 4259,
+        "note_characters_before_figures": 2835
+      }
+    },
+    {
+      "folder": "26_Bifrost-1",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 10,
+        "原文.pdf_readable_pages": 19,
+        "内容梳理.pdf_readable_pages": 13,
+        "notes_text_characters": 3709,
+        "note_characters_before_figures": 2862
+      }
+    },
+    {
+      "folder": "27_Scaling_Laws",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 14,
+        "原文.pdf_readable_pages": 27,
+        "内容梳理.pdf_readable_pages": 17,
+        "notes_text_characters": 4141,
+        "note_characters_before_figures": 2860
+      }
+    },
+    {
+      "folder": "28_PORTAL",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 15,
+        "原文.pdf_readable_pages": 32,
+        "内容梳理.pdf_readable_pages": 18,
+        "notes_text_characters": 3998,
+        "note_characters_before_figures": 2891
+      }
+    },
+    {
+      "folder": "29_DISCOVER",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 12,
+        "原文.pdf_readable_pages": 22,
+        "内容梳理.pdf_readable_pages": 15,
+        "notes_text_characters": 3899,
+        "note_characters_before_figures": 2985
+      }
+    },
+    {
+      "folder": "30_BlinkOPD",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 17,
+        "原文.pdf_readable_pages": 23,
+        "内容梳理.pdf_readable_pages": 20,
+        "notes_text_characters": 4320,
+        "note_characters_before_figures": 3021
+      }
+    },
+    {
+      "folder": "31_Beyond_Accuracy",
+      "checks": {
+        "原文.pdf": true,
+        "内容梳理.md": true,
+        "内容梳理.pdf": true,
+        "图表原页.pdf": true,
+        "来源记录.json": true,
+        "original_sha256_matches": true,
+        "图表原页.pdf_readable_pages": 7,
+        "原文.pdf_readable_pages": 10,
+        "内容梳理.pdf_readable_pages": 10,
+        "notes_text_characters": 3554,
+        "note_characters_before_figures": 2872
+      }
+    }
+  ],
+  "working_files_removed": true,
+  "remaining_script_files": [],
+  "final_file_count": 522,
+  "total_note_pdf_pages": 440
+}

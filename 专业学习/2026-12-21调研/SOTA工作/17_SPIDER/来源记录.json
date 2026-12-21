@@ -1,0 +1,71 @@
+{
+  "number": 17,
+  "short_name": "SPIDER",
+  "source_id": 18,
+  "folder": "17_SPIDER",
+  "venue": "ICML 2025",
+  "status": "正式会刊",
+  "source_description": "SPIDER，ICML 2025，PMLR 267:25486—25499。核验：官方论文集标题、参数重要性方法与代码链接确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.mlr.press/v267/huang25q.html",
+    "https://arxiv.org/abs/2411.10928"
+  ],
+  "title": "Learn from Downstream and Be Yourself in Multimodal Large Language Model Fine-Tuning",
+  "discovered_pdf_urls": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/huang25q/huang25q.pdf"
+  ],
+  "download_status": "ok",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2411.10928",
+    "file": "原文.pdf",
+    "pages": 12,
+    "bytes": 1922747,
+    "sha256": "9e7096fdb68fb1d6f7473d2e202d677e7f5707f098f18e9ccdd98aae335fb1d0",
+    "pdf_title": "",
+    "first_page": "Learn from Downstream and Be Yourself in\nMultimodal Large Language Model Fine-Tuning\nWenke Huang1, Jian Liang1, Zekun Shi1, Didi Zhu2,\nGuancheng Wan1, He Li1, Bo Du1, Dacheng Tao3, Mang Ye1\n1 Wuhan University. 2 Zhejiang University. 3 Nanyang Technological University\nAbstract\nMultimodal Large Language Model (MLLM) have demon-\nstrated strong generalization capabilities across diverse\ndistributions and tasks, largely due to extensive pre-training\ndatasets. Fine-tuning MLLM has become a common prac-\ntice to improve performance on specific downstream tasks.\nHowever, during fine-tuning, MLLM often faces the risk of\nforgetting knowledge acquired during pre-training, which\ncan result in a decline in generalization abilities. To bal-\nance the trade-off between generalization and specializa-\ntion, we propose measuring the parameter importance for\nboth pre-trained and fine-tuning distributions, based on\nfrozen pre-trained weight magnitude and accumulated fine-\ntuning gradient values. We further apply an importance-\naware weight allocation strategy, selectively updating rela-\ntively important parameters for downstream tasks. We con-\nduct empirical evaluations on both image captioning and vi-\nsual question-answering tasks using various MLLM archi-\ntectures. The comprehensive experimental analysis demon-\nstrates the effectiveness of the proposed solution, highlight-\ning the efficiency of the crucial modules in enhancing down-\nstream specialization performance while mitigating gener-\nalization degradation in MLLM Fine-Tuning.\n1. Introduction\nRecent years have witnessed remarkable progress in Mul-\ntimodal Large Language Model (MLLM), which have\ndemonstrated impressive competency in various vision-\nunderstanding tasks [14, 48, 52, 53]. MLLM generally fol-\nlows the paradigm to fuse the pre-trained vision encoder\n[16, 71] into the representation space of the Large Lan-\nguage Models (LLM), e.g., LLaMA [84] and Vicuna [12],\nvia the connector module [14, 53, 60]. Considering that\nMultim"
+  },
+  "version_history": "Submission history From: Wenke Huang [ view email ] [v1] Sun, 17 Nov 2024 01:16:37 UTC (1,331 KB)",
+  "figure_table_pages": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Background and Motivation. Fine-tuning Multimodal Large Language Model (MLLM) on downstream tasks typically involves training ( ) the connector and LLM modules, and freez-"
+    ],
+    "3": [
+      "Table 1. Limitation for different Anti-Forgetting MLLM meth- ods: Additive Parameter Learning (Add.), Reparameterization Tuning (Repara.), Regularization based Optimization (Reg.), and"
+    ],
+    "5": [
+      "Figure 2. Conceptual Comparison. (a) SPIDER iteratively mea- sures the parameter importance discrepancy to construct the up- date mask which protects generation and squeezes specialization information on the selected elements. (b) DARE combines the"
+    ],
+    "6": [
+      "Table 2. Ablation Analysis for Candidate Parameters Selec- tion. The Randγ denotes randomly selects elements with γ ratio. Iγ and Gγ respectively denotes choose γ proportion of elements via magnitude and gradient. γ is set as 50%. Please see Sec. 4.2.",
+      "Table 3. Ablative Study of Key Modules for SPIDER. Incorpo- rate sole Importance Discrepancy Measurement (IDM) can be re- garded as Eq. (5). Considering both IDM and ISM, this is viewed as Eq. (8). For a detailed discussion, please refer to Sec. 4.2.",
+      "Figure 3. Ablation Comparison on Response Output on Flickr30k. Text prompt is Write a short description for the im- age. Full FT better follow the instructions than Zero-shot, but Full"
+    ],
+    "7": [
+      "Figure 4. Visualization Comparison. Radar charts plots fine- tuning methods results across four pre-trained source datasets and target datasets, i.e., Flickr30k and COCO-Capation. Our method achieves a better generalization and specialization trade-off.",
+      "Figure 5. Comparison on Large Fine-Tuning Epochs E from (5 rounds to 10 rounds) on Flickr30k. Refer to Sec. 4.3 for details. rameter conflicts, where a decline in generalization abil-"
+    ],
+    "8": [
+      "Table 4. Comparison with the state-of-the-art Multimodal Large Language Model (MLLM) Fine-Tuning Solutions on the image caption task: Flickr30k and COCO-Capation datasets based on VILA and LLaVA architectures. We mark the Best in bold across different tuning methods. ↑means improved accuracy compared with Zero-shot. Please refer to Sec. 4.3 for relative explanations. IconQA",
+      "Table 5. Comparison with the state-of-the-art Multimodal Large Language Model (MLLM) Fine-Tuning Solutions on the the visual question answering task: IconQA and ScienceQA datasets based on the VILA architecture. Please see details in Sec. 4.3. 47.04 51.68",
+      "Figure 6. Comparison on More Fine-Tuning Layer L on Flickr30k dataset with the VILA architecture. See Sec. 4.3. Performance on More LLM Tuning Layer L. We evalu-",
+      "Figure 7. Comparison on Large Training Batch Size B on Flickr30k dataset with VILA and LLaVA. Refer to Sec. 4.3. introduce Specialization via Importance Discrepancy Eval-"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

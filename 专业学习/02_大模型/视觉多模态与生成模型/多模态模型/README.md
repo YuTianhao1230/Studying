@@ -6,6 +6,7 @@
 
 | 文件 | 内容说明 |
 | --- | --- |
+| [2026-12-21 多模态训练论文调研](<../../../2026-12-21调研/README.md>) | 分为SOTA工作31篇与奠基工作20篇，包含总报告、原文PDF、中文梳理和原文图表。 |
 | [CLIP 模型卡片](<../../模型细节/里程碑模型/CLIP.md>) | 图文对比学习、跨模态 embedding 和 zero-shot 迁移。 |
 | [BLIP 与 BLIP-2 模型卡片](<../../模型细节/里程碑模型/BLIP与BLIP2.md>) | 图文理解与生成统一框架，以及视觉语言预训练方法。 |
 | [VLM与Vision_Instruction_Tuning.md](<VLM与Vision_Instruction_Tuning.md>) | VLM 和视觉指令微调的数据、训练和应用。 |

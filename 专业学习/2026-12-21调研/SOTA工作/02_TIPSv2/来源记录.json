@@ -1,0 +1,95 @@
+{
+  "number": 2,
+  "short_name": "TIPSv2",
+  "source_id": 3,
+  "folder": "02_TIPSv2",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "TIPSv2，CVPR 2026，29325—29335。核验：CVF 主会记录与方法摘要确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Cao_TIPSv2_Advancing_Vision-Language_Pretraining_with_Enhanced_Patch-Text_Alignment_CVPR_2026_paper.html"
+  ],
+  "title": "TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_TIPSv2_Advancing_Vision-Language_Pretraining_with_Enhanced_Patch-Text_Alignment_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_TIPSv2_Advancing_Vision-Language_Pretraining_with_Enhanced_Patch-Text_Alignment_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 11,
+    "bytes": 22743789,
+    "sha256": "86a15940912e26f07b6d3564ab32256a02b6f610c47da7cc918f9f13d39aedb8",
+    "pdf_title": "TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment",
+    "first_page": "TIPSv2:\nAdvancing Vision-Language Pretraining with Enhanced Patch-Text Alignment\nBingyi Cao* Koert Chen* Kevis-Kokitsi Maninis\nKaifeng Chen† Arjun Karpur†\nYe Xia\nSahil Dua\nTanmaya Dabral\nGuangxing Han\nBohyung Han† Joshua Ainslie\nAlex Bewley\nMithun Jacob\nRen´e Wagner\nWashington Ramos† Krzysztof Choromanski\nMojtaba Seyedhosseini\nHoward Zhou\nAndr´e Araujo\nGoogle DeepMind\nAbstract\nRecent progress in vision-language pretraining has enabled\nsignificant improvements to many downstream computer vi-\nsion applications, such as classification, retrieval, segmen-\ntation and depth prediction. However, a fundamental capa-\nbility that these models still struggle with is aligning dense\npatch representations with text embeddings of correspond-\ning concepts. In this work, we investigate this critical is-\nsue and propose novel techniques to enhance this capabil-\nity in foundational vision-language models. First, we re-\nveal that a patch-level distillation procedure significantly\nboosts dense patch-text alignment – surprisingly, the patch-\ntext alignment of the distilled student model strongly sur-\npasses that of the teacher model. This observation inspires\nus to consider modifications to pretraining recipes, lead-\ning us to propose iBOT++, an upgrade to the commonly-\nused iBOT masked image objective, where unmasked tokens\nalso contribute directly to the loss. This dramatically en-\nhances patch-text alignment of pretrained models. Addi-\ntionally, to improve vision-language pretraining efficiency\nand effectiveness, we modify the exponential moving av-\nerage setup in the learning recipe, and introduce a cap-\ntion sampling strategy to benefit from synthetic captions\nat different granularities.\nCombining these components,\nwe develop TIPSv2, a new family of image-text encoder\nmodels suitable for a wide range of downstream applica-\ntions. Through comprehensive experiments on 9 tasks and\n20 datasets, we demonstrate strong performance, gener-\nally on par with or better than recent vision encod"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Cao_TIPSv2_Advancing_Vision-Language_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 5,
+    "bytes": 29232358,
+    "sha256": "9d1bbaee3b22061ff2ba020d0d6446175966a930ca17e6f16d37d3be3360b43c",
+    "pdf_title": "",
+    "first_page": "TIPSv2:\nAdvancing Vision-Language Pretraining with Enhanced Patch-Text Alignment\nSupplementary Material\nBingyi Cao* Koert Chen* Kevis-Kokitsi Maninis\nKaifeng Chen† Arjun Karpur†\nYe Xia\nSahil Dua\nTanmaya Dabral\nGuangxing Han\nBohyung Han† Joshua Ainslie\nAlex Bewley\nMithun Jacob\nRen´e Wagner\nWashington Ramos† Krzysztof Choromanski\nMojtaba Seyedhosseini\nHoward Zhou\nAndr´e Araujo\nGoogle DeepMind\nTable 1. Applying iBOT++ to CLIP, on a ViT-L backbone, using\nthe head-only EMA setup. iBOT++ significantly enhances CLIP\nperformance across several tasks, beyond what can be obtained\nwith iBOT.\nModel\nSeg.\nDepth ↓\nImageNet\nIT Ret.\nTI Ret.\n0-shot Seg.\nViT-L\nADE20k\nNYUv2\nKNN\nCOCO\nCOCO\nADE150\nCLIP\n35.7\n0.571\n73.5\n52.2\n33.2\n1.2\nCLIP+iBOT\n39.8\n0.467\n76.6\n55.4\n37.0\n1.6\nCLIP+iBOT++\n42.5\n0.437\n78.2\n56.6\n39.3\n7.8\nTable 2. Applying iBOT++ to CLIP with a dual CLS setup, on\na ViT-g backbone. iBOT++ significantly enhances performance\nacross several tasks, beyond what can be obtained with iBOT.\nModel\nSeg.\nDepth ↓\nImageNet\nIT Ret.\nTI Ret.\n0-shot Seg.\nViT-g\nADE20k\nNYUv2\nKNN\nCOCO\nCOCO\nADE150\nCLIP 2 CLS\n41.6\n0.475\n79.1\n72.9\n56.1\n4.6\nCLIP 2 CLS + iBOT\n41.1\n0.442\n81.6\n73.0\n48.3\n5.1\nCLIP 2 CLS + iBOT++\n47.7\n0.366\n82.7\n73.6\n58.9\n18.2\nA. Appendix\nA.1. Applying iBOT++ to CLIP\nIn the main paper, we showed the value of our novel\niBOT++ loss in the context of the TIPS training recipe.\nIn this section, we go further to demonstrate the general-\nizability of iBOT++ to other vision-language architectures,\nspecifically on top of the widely adopted CLIP model. First,\nboth iBOT and iBOT++ are applied on top of vanilla CLIP,\ntrained with the same dataset used throughout the paper,\nusing a ViT-L backbone, also using the head-only EMA\nsetup to reduce memory requirements. Our results in Tab. 1\n*Authors contributed equally.\n†Kaifeng Chen is now with xAI, Arjun Karpur with Epsilon Health,\nBohyung Han with Seoul National University and Washington Ramos with\nGoogle.\nCorrespondence: {bingyi,koert,andrearaujo}@google.com\nTa"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. TIPSv2’s improvement to the masked image mod- eling pretraining strategy. As part of our complete TIPSv2 method, we introduce iBOT++ (bottom), a simple modification"
+    ],
+    "2": [
+      "Fig. 1. We further enhance this with multi-granularity text augmentation (leveraging captions from PaliGemma [2] and Gemini [21]) and a resource-efficient Exponential"
+    ],
+    "3": [
+      "Table 1. Zero-shot segmentation with a large teacher model and its distilled student. Surprisingly, the TIPS ViT-L model, which is a student distilled from the TIPS ViT-g teacher, signifi- cantly surpasses it."
+    ],
+    "4": [
+      "Table 2. Initialization and masking ablations for distillation. Comparing TIPS ViT-L models re-trained with different strategies. We highlight best and second-best overall. Initialization is either from scratch (“Random”) or initialized from the teacher model (“Pretrained”). Update is either training ( ) or frozen ( ). The results show that removing masking and randomly",
+      "Figure 2. The decrease in patch- level loss for visible tokens us- ing iBOT++ indicates successful anchoring to the teacher’s tokens,"
+    ],
+    "5": [
+      "Figure 3. TIPSv2 pretraining overview. TIPSv2 introduces 3 improvements (highlighted in green borders) to the combined",
+      "Table 3. Zero-shot segmentation in pretraining. Comparing TIPS ViT-g with iBOT or iBOT++ methods, showing significant improvements with our novel iBOT++. Model",
+      "Figure 4. Image captions at different granularities. Besides the alt-text and PaliGemma captions used in previous work, we propose additionally leveraging the more comprehensive Gemini captions, to make our vision encoder more robust."
+    ],
+    "6": [
+      "Fig. 4 illustrates limitations in the alt-text and PaliGemma captions used in [32]. For instance, in the panda image, both captions fail to describe the animal’s pose (dangling legs and head resting on the branch). Similarly, in the il-"
+    ],
+    "7": [
+      "Table 4. Ablation studies for TIPSv2’s pretraining technique. Ablations are cumulative, running on a fixed schedule of 100k steps at resolution 224, for fair comparisons. We highlight the best and second-best number of each column. Model Seg. ↑",
+      "Table 5. Dense image-text evaluations, where TIPSv2 outper- forms others in all cases, even though SILC and DINOv2 use the more expensive TCL protocol [5]. We highlight the best and second-best number of each column.",
+      "Figure 5. PCA maps. Comparing the first 3 PCA components, using ViT-g models. Images are forwarded at 1372 resolution for patch size 14 models (TIPS, TIPSv2) and at 1568 resolution for patch size 16 models (SigLIP2). TIPSv2 produces smoother fea-"
+    ],
+    "8": [
+      "Table 6. Global image-text evaluations, where TIPSv2 achieves best or second-best in 5 out of 7 cases. We highlight the best and second-best number of each column. Model I→T Retrieval ↑",
+      "Table 7. Image-only evaluations, where TIPSv2 achieves the best or second-best performance in 7 out of 9 evaluations. We highlight the best and second-best number of each column. Method Segmentation ↑",
+      "Table 8. Comparison between DINOv3 and TIPSv2, on largest comparable model size ViT-L. TIPSv2 achieves superior performance on 4 out of 6 metrics. We highlight the best performing model for each task. Model Segmentation ↑",
+      "Tab. 8. In order to make the zero-shot segmentation evals comparable, for this table we reproduce their setup, with the more expensive sliding window protocol from TCL [5]. Note that the DINOv3 teacher model is trained with 6×",
+      "Figure 6. Zero-shot segmentation visualization. Comparing results for TIPSv2, TIPS and SigLIP 2, where classes are pre-"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

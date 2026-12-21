@@ -1,0 +1,80 @@
+{
+  "number": 7,
+  "short_name": "Hallucination-as-Cue",
+  "source_id": 8,
+  "folder": "07_Hallucination-as-Cue",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models，CVPR 2026，25326—25335。核验：CVF 主会记录确认；进一步读取原文诊断框架、模态扰动与研究范围。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Understanding_the_Role_of_Hallucination_in_Reinforcement_Post-Training_of_Multimodal_CVPR_2026_paper.html",
+    "https://arxiv.org/html/2604.03179v1"
+  ],
+  "title": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Understanding_the_Role_of_Hallucination_in_Reinforcement_Post-Training_of_Multimodal_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Understanding_the_Role_of_Hallucination_in_Reinforcement_Post-Training_of_Multimodal_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 10,
+    "bytes": 2594517,
+    "sha256": "4b0248b67822792848422702d76f574ee768c99ef1f000bc218ee5cc27bd028c",
+    "pdf_title": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models",
+    "first_page": "Understanding the Role of Hallucination in Reinforcement Post-Training of\nMultimodal Reasoning Models\nGengwei Zhang1,\nJie Peng2,\nZhen Tan3,\nMufan Qiu1,\nHossein Nourkhiz Mahjoub4,\nVaishnav Tadiparthi4,\nKwonjoon Lee4,\nYanyong Zhang2,\nTianlong Chen1∗\n1 University of North Carolina at Chapel Hill\n2 University of Science and Technology of China\n3 Arizona State University\n4 Honda Research Institute, USA\n*Correspondence to:\nTianlong Chen <tianlong@cs.unc.edu>.\nQwen2.5-VL 3B\nRL\nQwen2.5-VL 3B\nRL\nRL\nRL\nFigure 1. Case Study. An example illustrating different hallucination behaviors in multimodal reasoning models. The left side shows\nthe model reasoning with normal visual inputs; in this case, the reinforcement-trained model (bottom-left) produces a noisier reasoning\ntrajectory and ultimately yields an incorrect answer. In contrast, the right side demonstrates that when visual information is removed, the\nreinforcement-trained model focuses directly on the question itself. With only contextual cues, the model arrives at a correct prediction.\nHallucinated contents are marked in red.\nAbstract\nThe recent success of reinforcement learning (RL) in large\nreasoning models has inspired the growing adoption of\nRL for post-training Multimodal Large Language Mod-\nels (MLLMs) to enhance their visual reasoning capabili-\nties. Although many studies have reported improved per-\nformance, it remains unclear whether RL training truly en-\nables models to learn from visual information. In this work,\nwe propose the Hallucination-as-Cue Framework, an ana-\nlytical framework designed to investigate the effects of RL-\nbased post-training on multimodal reasoning models from\nthe perspective of model hallucination. Specifically, we in-\ntroduce hallucination-inductive, modality-specific corrup-\ntions that remove or replace essential information required\nto derive correct answers, thereby forcing the model to rea-\nson by hallucination. By applying these corruptions dur-\ning both training and evaluation, our "
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhang_Understanding_the_Role_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 4,
+    "bytes": 1304024,
+    "sha256": "60593d256b27223f57e0e8961597bf6fd219917afab7a5e5b5b669370b70d518",
+    "pdf_title": "",
+    "first_page": "Supplementary Material for\nUnderstanding the Role of Hallucination in Reinforcement Post-Training of\nMultimodal Reasoning Models\nGengwei Zhang1,\nJie Peng2,\nZhen Tan3,\nMufan Qiu1,\nHossein Nourkhiz Mahjoub4,\nVaishnav Tadiparthi4,\nKwonjoon Lee4,\nYanyong Zhang2,\nTianlong Chen1∗\n1 University of North Carolina at Chapel Hill\n2 University of Science and Technology of China\n3 Arizona State University\n4 Honda Research Institute, USA\n*Correspondence to:\nTianlong Chen <tianlong@cs.unc.edu>.\nA. Implementation Details.\nA.1. Evaluation Benchmarks\nIn our study, we evaluate model performance on four\nwidely used visual mathematical reasoning benchmarks:\nMathVision [3], MathVerse [5], MathVista [1], and We-\nMath [2]. MathVision consists of 3,040 challenging math-\nematical problems across 12 grade levels, 16 subjects, and\n5 difficulty tiers. MathVerse provides 3,940 well-defined\nproblem–diagram pairs together with fine-grained catego-\nrizations of problem types. MathVista includes 1,000 sam-\nples covering a diverse range of visual mathematical reason-\ning tasks. WeMath contains 1,740 carefully curated prob-\nlems spanning various knowledge granularities.\nFor evaluation across all benchmarks, we use the\nQwen2.5-32B-Instruct model as an automated judge to\ndetermine the correctness of generated answers, with the\nground-truth answer supplied to the judge for comparison.\nA.2. Hallucination-as-Cue Implementation Details\nWe introduce three corruption strategies designed to encour-\nage the model to reason under hallucination-inducing con-\nditions: Blank Image Replacement (BI), Random Image Re-\nplacement (RI), and Textual Information Removal (TR).\nFor BI, we replace the original image with a blank image\nof the same size, filled entirely with zeros.\nFor RI, we first remove the image corresponding to the\nproblem from the dataset and randomly sample another im-\nage as input. As a result, both the content of the sampled\nimage are typically unrelated to the problem text.\nFor TR, we design a rule-bas"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Case Study. An example illustrating different hallucination behaviors in multimodal reasoning models. The left side shows the model reasoning with normal visual inputs; in this case, the reinforcement-trained model (bottom-left) produces a noisier reasoning trajectory and ultimately yields an incorrect answer. In contrast, the right side demonstrates that when visual information is removed, the reinforcement-trained model focuses directly on the question itself. With only contextual cues, the model arrives at a correct prediction."
+    ],
+    "4": [
+      "Figure 2. Hallucination-as-Cue Framework. (a) Modality-Specific Corruptions: We define three types of data corruptions: Blank Image Replacement, Random Image Replacement, and Textual Information Removal. (b) Hallucination-Inductive Training: We apply these types of modality-specific corruptions to the training data to obtain three models. Since the input information is corrupted, the model learns to hallucinate the corrupted information for inference. We refer to this process as hallucination-inductive training. (c) Hallucination-"
+    ],
+    "5": [
+      "Figure 3. Accuracy of different training regimes on the normal training and test sets. the following eight evaluation settings: S1: Standard performance on the training set."
+    ],
+    "6": [
+      "Figure 4. Accuracy of different training regimes on corrupted training and test sets.",
+      "Table 1. Benchmark results comparing different training regimes with Qwen2.5-VL [2] baselines. All RL-based training is performed on the Geometry3K [20] dataset. For the 3B model, standard GRPO yields the best average performance. Strikingly, for the 7B model, hallucination-inductive training (GRPO-RI) achieves the highest average score, even outperforming standard GRPO trained on clean data. Model"
+    ],
+    "7": [
+      "Table 2. Benchmark results analyzing the effect of different post-training datasets. We compare the performance of the base Qwen2.5-VL model, the standard GRPO-trained model, and the BI-corrupted GRPO-trained model across three post-training datasets: Geometry3K [20], MMR1-V0 [13], and CLEVR [11]. Method",
+      "Table 3. Benchmark results of different models with BI corruption applied to the evaluation data. Performance differences relative to normal inference are indicated in the table. Model Inference"
+    ],
+    "8": [
+      "Table 4. Fine-grained analysis of different visual reasoning problem types using the MathVerse [38] benchmark. BI corruption is applied as the study case for inference corruption. Model Inference"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    2,
+    3
+  ],
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

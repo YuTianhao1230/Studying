@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "n": 20,
+    "key": "DALL-E_2",
+    "arxiv": "2204.06125",
+    "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+    "venue": "arXiv 2022",
+    "year": 2022,
+    "group": "文本到图像与扩散生成基础"
+  },
+  "queried_at": "2026-12-21T09:26:50.849447+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2204.06125",
+  "pdf_url": "https://arxiv.org/pdf/2204.06125",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
+  "citation_date": "2022/04/13",
+  "citation_pdf_url": "https://arxiv.org/pdf/2204.06125",
+  "citation_arxiv_id": "2204.06125",
+  "pdf_pages": 27,
+  "pdf_bytes": 42905303,
+  "pdf_sha256": "21e40300958a942545519c90f31bafdfe3c52b0f2fe988b9b2ac5750cf6c74ea",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20220414001246Z",
+    "modDate": "D:20220414001246Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:45.530271+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=Hierarchical+Text-Conditional+Image+Generation+with+CLIP+Latents&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

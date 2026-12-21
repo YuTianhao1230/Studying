@@ -1,0 +1,63 @@
+{
+  "url": "https://api.crossref.org/works?query.title=Denoising+Diffusion+Probabilistic+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:34.406829+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "Riemannian Denoising Diffusion Probabilistic Models"
+      ],
+      "DOI": "10.2139/ssrn.5358689",
+      "is-referenced-by-count": 10,
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "type": "posted-content"
+    },
+    {
+      "title": [
+        "Fingerprinting Denoising Diffusion Probabilistic Models"
+      ],
+      "DOI": "10.1109/cvpr52734.2025.02683",
+      "is-referenced-by-count": 5,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            10
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Riemannian denoising diffusion probabilistic models"
+      ],
+      "DOI": "10.4310/cms.260505104427",
+      "is-referenced-by-count": 2,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "publisher": "International Press of Boston",
+      "container-title": [
+        "Communications in Mathematical Sciences"
+      ],
+      "type": "journal-article"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": 14,
+  "short_name": "Beta-KD",
+  "source_id": 15,
+  "folder": "14_Beta-KD",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "Beta-KD，CVPR 2026，5585—5595。核验：CVF 主会记录、不确定性蒸馏摘要确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.html"
+  ],
+  "title": "Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 11,
+    "bytes": 2787958,
+    "sha256": "8a2670c60861a35ecbdd91fd09ee5f3247198a935e93ee847a9c6c50557903dd",
+    "pdf_title": "Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models",
+    "first_page": "Uncertainty-Aware Knowledge Distillation for Multimodal Large Language\nModels\nJingchen Sun1,2*, Shaobo Han1†, Deep Patel1, Wataru Kohno1, Can Jin3, Changyou Chen2\n1NEC Laboratories America, Inc., USA\n2University at Buffalo, SUNY\n3Rutgers University\nAbstract\nKnowledge\ndistillation\nestablishes\na\nlearning\nparadigm that learns from both data supervision and\nteacher guidance. However, the optimal balance between\nlearning from data and learning from the teacher is\nhard to determine, as some samples are data-noisy while\nothers are teacher-uncertain. This raises a pressing\nneed to adaptively balance data and teacher supervision.\nWe propose Beta-weighted Knowledge Distillation\n(Beta-KD), an uncertainty-aware distillation framework\nthat adaptively modulates how much the student relies\non the teacher guidance.\nSpecifically, we formulate\nteacher–student learning from a unified Bayesian\nperspective and interpret teacher supervision as a Gibbs\nprior over student activations. This yields a closed-form,\nuncertainty-aware weighting mechanism and supports\narbitrary distillation objectives and combinations.\nExtensive experiments are conducted on multimodal\nVQA benchmarks by distilling a student Vision-Language\nModel from a large teacher VLM. The results demon-\nstrate that Beta-KD consistently outperforms existing\nknowledge distillation methods. Code is available at\nhttps://github.com/Jingchensun/beta-\nkd.\n1. Introduction\nRecent advances in multimodal large language mod-\nels (MLLMs), such as LLaVA [35], MiniGPT-4 [58],\nand Qwen-VL [3], have demonstrated impressive cross-\nmodal understanding [47] and reasoning capabilities.\nHowever, as model scales continue to grow, efficiency\nand deployability have become major challenges, mo-\ntivating research toward more compact and efficient\nMLLMs [11, 26, 46]. Knowledge Distillation (KD) has\nlong served as an effective framework for transferring\nknowledge from a large, well-trained teacher model to\na compact student model, enabling smaller models t"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    3,
+    4,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Overview of the proposed Beta-KD framework. (a) Conventional KD is hard to balance the learning from data and the learning from teacher signals. (b) Our method introduces an uncertainty-aware weighting framework by recognizing teacher"
+    ],
+    "3": [
+      "Figure 2. Language modeling chain with teacher guidance. Given input x, the student network produces activations f s or zs, which are mapped to probabilities qs via softmax and then sampled to generate output y. Dashed arrows indicate teacher"
+    ],
+    "4": [
+      "Figure 3. Visualization of four representative knowledge distil- lation losses in the probability simplex. MAP of Student Activation. We formulate knowledge"
+    ],
+    "6": [
+      "Table 1. Comparison of different energy-based models for student–teacher knowledge transfer. All losses except CE are distillation losses. MSE-Logits and Cosine-Logits denote losses applied at the pre-softmax logit level, while MSE-Probs",
+      "Figure 4. Training trajectories and dynamic weight evolution for FKL+CE and RKL+CE objectives. The upper row shows the total training loss over steps, and the lower row illustrates the adaptive evolution of task and instance-level uncertainty",
+      "Figure 5. Visualization of teacher–student logit distributions at different training stages. Step10 and Step190 denote early and late training checkpoints. Compare with the training steps, both Beta-KD (Task) and Beta-KD (Instance) reduce the",
+      "Table 2 and Table 3. From the results, we draw three key conclusions. (1) The proposed uncertainty-aware adaptive weighting (Beta-KD) consistently outper- forms both manual weighting and the original un-"
+    ],
+    "7": [
+      "Table 2. Experimental results of two-loss balancing on the ScienceQA dataset. Each baseline combines Cross-Entropy (CE) with a KL-based distillation loss. Manual uses fixed weights between CE and KL based on their initial scales. Beta-KD (Task) models task-level uncertainty shared across all samples, while Beta-KD (Instance) models instance-level uncertainty adaptive to each input. VQA-Acc denotes the overall question–answering accuracy across all questions, whereas IMG-Acc measures the accuracy on the",
+      "Table 3. Experimental results of three-loss balancing on the ScienceQA dataset. Each baseline combines Cross-Entropy (CE), a KL-based distillation loss, and a feature-level distillation (FD) objective. Manual uses fixed weights among CE, KL, and FD based on their initial scales. Beta-KD (Task) models task-level uncertainty shared across all samples, while Beta-KD (Instance) models instance-level uncertainty adaptive to each input.",
+      "Figure 6. Visualization of Student Entropy 5591"
+    ],
+    "8": [
+      "Table 4. Experimental results of the proposed uncertainty weighting framework on multiple benchmarks. MMEA is obtained by dividing MMEP by 20 to align its scale with other benchmarks. The overall average (Avg.) is computed across six datasets: MMEP , GQA, VQAT , POPE, MMBdev, and SQAI. Align-KD’s result is our reproduced result, while Cosine KD means replaces the FKL loss in Align-KD with our proposed probability-space Cosine Distance Matching. Our uncertainty-aware Beta-KD",
+      "Figure 4 shows that uncertainty-based weighting yields faster and more stable optimization. Both Beta- KD (Task) and Beta-KD (Instance) converge faster and achieve lower final losses than the fixed-weight baseline.",
+      "Figure 5 shows that uncertainty weighting im- proves student–teacher alignment. We compare stu- dent and teacher logit distributions at early and late stages and measure the matching distance as the mean",
+      "Table 5. Performance comparison on LLAVA-Qwen Structure on TextVQA and ScienceQA. We report VQA accuracy (%). Model Size Method",
+      "Table 6. Statistics of training efficiency. Strategy Speed (it/s)Time/Epo.GPU Mem.Params Mem. Align-KD"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

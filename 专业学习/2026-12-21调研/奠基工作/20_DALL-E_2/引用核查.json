@@ -1,0 +1,69 @@
+{
+  "url": "https://api.crossref.org/works?query.title=Hierarchical+Text-Conditional+Image+Generation+with+CLIP+Latents&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:45.530271+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "VQGAN Text-to-Image Generation Enhancement using CLIP"
+      ],
+      "DOI": "10.1109/ic3iot60841.2024.10550382",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            17
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2024 International Conference on Communication, Computing and Internet of Things (IC3IoT)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Hierarchical Structured Latents for Efficient 3D Generation"
+      ],
+      "DOI": "10.1145/3842496",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            11,
+            9
+          ]
+        ]
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "container-title": [
+        "ACM Transactions on Graphics"
+      ],
+      "type": "journal-article"
+    },
+    {
+      "title": [
+        "Conditional Text Image Generation with Diffusion Models"
+      ],
+      "DOI": "10.1109/cvpr52729.2023.01368",
+      "is-referenced-by-count": 105,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

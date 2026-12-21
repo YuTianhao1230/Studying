@@ -1,0 +1,68 @@
+{
+  "url": "https://api.crossref.org/works?query.title=UNITER%3A+UNiversal+Image-TExt+Representation+Learning&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:16.213665+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "UNITER: UNiversal Image-TExt Representation Learning"
+      ],
+      "DOI": "10.1007/978-3-030-58577-8_7",
+      "is-referenced-by-count": 1409,
+      "published": {
+        "date-parts": [
+          [
+            2020
+          ]
+        ]
+      },
+      "publisher": "Springer International Publishing",
+      "container-title": [
+        "Lecture Notes in Computer Science",
+        "Computer Vision – ECCV 2020"
+      ],
+      "type": "book-chapter"
+    },
+    {
+      "title": [
+        "Adversarial Representation Learning for Text-to-Image Matching"
+      ],
+      "DOI": "10.1109/iccv.2019.00591",
+      "is-referenced-by-count": 221,
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            10
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2019 IEEE/CVF International Conference on Computer Vision (ICCV)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Joint Image-text Representation Learning for Fashion Retrieval"
+      ],
+      "DOI": "10.1145/3383972.3384048",
+      "is-referenced-by-count": 3,
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            2,
+            15
+          ]
+        ]
+      },
+      "publisher": "ACM",
+      "container-title": [
+        "Proceedings of the 2020 12th International Conference on Machine Learning and Computing"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

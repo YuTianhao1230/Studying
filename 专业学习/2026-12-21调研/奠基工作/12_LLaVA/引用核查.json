@@ -1,0 +1,66 @@
+{
+  "url": "https://api.crossref.org/works?query.title=Visual+Instruction+Tuning&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:14.441684+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "Visual Instruction Tuning"
+      ],
+      "DOI": "10.52202/075280-1516",
+      "is-referenced-by-count": 3127,
+      "published": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+      "container-title": [
+        "Advances in Neural Information Processing Systems 36"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Visual Instruction Bottleneck Tuning"
+      ],
+      "DOI": "10.52202/085713-4301",
+      "is-referenced-by-count": 3,
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+      "container-title": [
+        "Advances in Neural Information Processing Systems 38"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Comparison Visual Instruction Tuning"
+      ],
+      "DOI": "10.1109/cvprw67362.2025.00280",
+      "is-referenced-by-count": 1,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            11
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

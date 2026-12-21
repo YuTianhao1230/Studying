@@ -1,0 +1,89 @@
+{
+  "number": 22,
+  "short_name": "MUSE-VL",
+  "source_id": 23,
+  "folder": "22_MUSE-VL",
+  "venue": "ICCV 2025",
+  "status": "正式会刊",
+  "source_description": "MUSE-VL，ICCV 2025，24135—24146。核验：CVF 主会记录与 Semantic Discrete Encoding 摘要确认。",
+  "source_urls": [
+    "https://www.openaccess.thecvf.com/content/ICCV2025/html/Xie_MUSE-VL_Modeling_Unified_VLM_through_Semantic_Discrete_Encoding_ICCV_2025_paper.html"
+  ],
+  "title": "MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_MUSE-VL_Modeling_Unified_VLM_through_Semantic_Discrete_Encoding_ICCV_2025_paper.pdf",
+    "https://www.openaccess.thecvf.com/content/ICCV2025/papers/Xie_MUSE-VL_Modeling_Unified_VLM_through_Semantic_Discrete_Encoding_ICCV_2025_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_MUSE-VL_Modeling_Unified_VLM_through_Semantic_Discrete_Encoding_ICCV_2025_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 12,
+    "bytes": 7125751,
+    "sha256": "392ea98b4443cd6489f6b0d4d8efa4fa94e8674e6573ac537de20f2ee522df13",
+    "pdf_title": "MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding",
+    "first_page": "MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding\nRongchang Xie\nChen Du\nPing Song\nChang Liu †\nByteDance\n{xierongchang, duchen.ai, songping.ldw}@bytedance.com, wen8.zhou@gmail.com\nAbstract\nWe introduce MUSE-VL, a Unified Vision-Language Model\nthrough Semantic discrete Encoding for multimodal under-\nstanding and generation. Recently, the research commu-\nnity has begun exploring unified models for visual genera-\ntion and understanding. However, existing vision tokenizers\n(e.g., VQGAN) only consider low-level information, which\nmakes it difficult to align with language tokens. This results\nin high training complexity and necessitates a large amount\nof training data to achieve optimal performance. Addition-\nally, their performance is still far from dedicated under-\nstanding models. This paper proposes Semantic Discrete\nEncoding (SDE), which effectively aligns the information\nof visual tokens and language tokens by adding semantic\nconstraints to the visual tokenizer. This greatly reduces the\namount of training data and improves the performance of\nthe unified model. With the same LLM size, our method im-\nproved the understanding performance by 4.8% compared\nto the previous SOTA Emu3 and surpassed the dedicated\nunderstanding model LLaVA-NeXT 34B by 3.7%. For vi-\nsual generation, our model achieves a FID score of 7.73 on\nMJHQ-30k, surpassing the existing unified models.\n1. Introduction\nRecently, there has been a growing interest in the domain\nof unified Multimodal Large Language Models (MLLMs).\nResearchers are dedicated to developing unified MLLMs\nby integrating visual understanding and generation tasks\nwithin autoregressive next-token prediction models. To re-\nalize a unified MLLM capable of next-token prediction for\nboth visual and text tokens, one of the most critical chal-\nlenges is how to convert visual input into discrete tokens,\nlike text tokenizers do for text.\nSome well done image discretization works have been\nprocessed in the past few years, such as"
+  },
+  "supplement": {
+    "url": "https://www.openaccess.thecvf.com/content/ICCV2025/supplemental/Xie_MUSE-VL_Modeling_Unified_ICCV_2025_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 3,
+    "bytes": 8870831,
+    "sha256": "e0514daec5da5629530db6882bdb4a1d437e02f15b4eb7e5cd70738d3242a5ca",
+    "pdf_title": "",
+    "first_page": "MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding\nSupplementary Material\nAppendix\nA. Additional Results\n6302: Strawberry\n3937\n4691\nFigure 6. Visualization of semantic discrete codes. Rectangular\nboxes of the same color indicate that the corresponding semantic\nID of these patches is the same. It can be observed that semantic\nID can represent a semantic concept.\nVisualization of Semantic Code\nFigure 6 shows the visu-\nalization of semantic encoding. We convert the image into\ndiscrete codes using the proposed SDE tokenizer, group the\npatches of the image according to their codes, and mark\nthem with rectangular boxes. The left image indicates that\nthe two IDs represent the cat’s ears and the area near its\nnose, respectively. The right image visualizes the code that\nrepresents strawberries. The illustration demonstrates that\nthe discrete codes extracted by the SDE tokenizer contain\nhigh-level semantic information, thus significantly enhanc-\ning the understanding capability (as shown in Table 6).\nImage Reconstruction\nFigure 7 shows the comparison of\nthe image reconstruction results with other semantic tok-\nenizers, where the first column is the original image. We\nobserve that methods like SEED [3] and LaVIT [6] can only\nretain basic semantic information, but show significant dif-\nferences in color, number of objects, and background com-\npared to the original image. Emu2 [14] failed to accurately\nrestore some details (the rectangular box in the figure). The\nproposed tokenizer explicitly integrates high-level seman-\ntic information and low-level information during the dis-\ncretization process, so the reconstructed results perform bet-\nter in preserving both the major objects and the details.\nVisualization of VQA\nFigure 8 illustrates MUSE-VL’s\nability to tackle visual question-answering tasks. The model\nImage \nSEED \nLaVIT \nEmu盪 \nSDE  \n  \n  \nFigure 7. Comparison of image reconstruction results with differ-\nent methods [3, 6, 14]. The original image is in the fir"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. The evaluation of multimodal understanding and gener- ation. (Top) Multimodal understanding results on various bench- marks. MUSE-VL surpasses the leading unified multimodal LLM, Emu3 [68]. (Bottom) Images generated with MUSE-VL."
+    ],
+    "2": [
+      "Figure 2. The overview of MUSE-VL. The image is converted into text-aligned visual tokens by the Semantic Discrete Encoder. The visual tokens and the corresponding text tokens, are fed into an autoregressive transformer. The training objective of the model is to predict the next token for both visual and text tokens. The predicted visual tokens can be decoded into an image by the Image Decoder. The soi and eoi tokens are used to mark the start and end of visual tokens, while the green tokens represent the visual tokens obtained through the"
+    ],
+    "4": [
+      "Figure 3. The overview of Semantic Discrete Encoding. The image is encoded and quantized into semantic discrete tokens, which are then separately reconstructed by the semantic decoder and the image decoder into semantic features and the original image. 3.1. Visual Tokenizer Preliminary"
+    ],
+    "5": [
+      "Table 1. Comparison of different visual tokenizers on multimodal understanding benchmarks. All models used the same base LLM and training dataset. Method"
+    ],
+    "6": [
+      "Table 2. Evaluation on multimodal understanding benchmarks. Compared with previous methods, our MUSE-VL achieved the best performance on various benchmarks. The best results for unified models with fewer than 10B parameters are in bold, while the best of all unified models are underlined. Method",
+      "Table 3 presents the quantitative results of the tokenizer on image reconstruction. We use r-FID (reconstruction-Fr´echet Inception Distance), PSNR (Peak Signal to Noise Ratio), and SSIM (Structural Simi-"
+    ],
+    "7": [
+      "Table 3. Evaluation of visual tokenizer on image reconstruction. The evaluations are on ImageNet 50k validation set under the im- age resolution of 256 × 256. Method",
+      "Table 2 shows the compar- ison between MUSE-VL and other leading VLMs on var- ious multimodal understanding benchmarks. We include understanding models and unified models for understand-",
+      "Table 4. Comparison of the number of image-text pairs in the training set. Method Chameleon [60]",
+      "Table 5. Quantitative results on text-to-image benchmarks. † result is with rewriting. Type Method",
+      "Table 5 shows the quantitative re- sults of the text-to-image in GenEVAL [23] and MJHQ- 30K [34]. We compare MUSE-VL with other state-of-the- art generation-only models and unified models. As shown",
+      "Table 6 presents the ablation study of the SDE tokenizer, validating the impact of the semantic and image branches on image reconstruction and understanding capabilities. We use the"
+    ],
+    "8": [
+      "Figure 4. The generated images from MUSE-VL 7B.",
+      "Table 6. Ablation study of the semantic and image branches in SDE tokenizer. The rFID represents reconstruction capability, while the rest represent multimodal understanding capability.",
+      "Table 7. Ablation of MUSE-VL on LLM and image resolution. LLM Res MMB SEED MMStar AVG Yi-1.5-9B"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

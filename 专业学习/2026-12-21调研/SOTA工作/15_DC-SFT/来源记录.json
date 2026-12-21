@@ -1,0 +1,82 @@
+{
+  "number": 15,
+  "short_name": "DC-SFT",
+  "source_id": 16,
+  "folder": "15_DC-SFT",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "DC-SFT，CVPR 2026，4761—4771。核验：CVF 主会记录、难度筛选与 OOD 结论确认；结论未外推到所有 RL／SFT 设置。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Why_Does_RL_Generalize_Better_Than_SFT_A_Data-Centric_Perspective_CVPR_2026_paper.html"
+  ],
+  "title": "Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_Why_Does_RL_Generalize_Better_Than_SFT_A_Data-Centric_Perspective_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_Why_Does_RL_Generalize_Better_Than_SFT_A_Data-Centric_Perspective_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 11,
+    "bytes": 823267,
+    "sha256": "ee74345b9cf232f68426b8f086dfdf21aef324556f5112304815fef1f65f69e8",
+    "pdf_title": "Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training",
+    "first_page": "Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on\nVLM Post-Training\nAojun Lu1\nTao Feng2\nHangjie Yuan3\nWei Li1\nYanan Sun1 *\n1College of Computer Science, Sichuan University\n2Department of Computer Science and Technology, Tsinghua University\n2College of Computer Science and Technology, Zhejiang University\nAbstract\nPost-training\nof\nlarge-scale\nVision-Language\nModels\n(VLMs) reveals a pronounced generalization gap: mod-\nels fine-tuned with Reinforcement Learning (RL) consis-\ntently achieve superior out-of-distribution (OOD) perfor-\nmance compared to those trained with Supervised Fine-\nTuning (SFT). This paper posits a data-centric explana-\ntion for this phenomenon, contending that RL’s generaliza-\ntion advantage arises from an implicit data filtering mecha-\nnism that inherently prioritizes medium-difficulty training\nsamples. To test this hypothesis, we systematically eval-\nuate the OOD generalization of SFT models across train-\ning datasets of varying difficulty levels. Our results confirm\nthat data difficulty is a critical factor, revealing that training\non hard samples significantly degrades OOD performance.\nMotivated by this finding, we introduce Difficulty-Curated\nSFT (DC-SFT), a straightforward method that explicitly fil-\nters the training set based on sample difficulty.\nExperi-\nments show that DC-SFT not only substantially enhances\nOOD generalization over standard SFT, but also surpasses\nthe performance of RL-based training, all while provid-\ning greater stability and computational efficiency.\nThis\nwork offers a data-centric account of the OOD general-\nization gap in VLMs and establishes a more efficient path-\nway to achieving robust generalization. Code is available\nat https://github.com/byyx666/DC-SFT.\n1. Introduction\nAdapting large-scale Vision-Language Models (VLMs) to\ndownstream tasks primarily relies on post-training tech-\nniques, notably Supervised Fine-Tuning (SFT) and Rein-\nforcement Learning (RL) [1, 9, 48]. A well-documented\nfinding i"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Lu_Why_Does_RL_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 2,
+    "bytes": 2311426,
+    "sha256": "94462117656e6fe6f7c6a0ebd034a6d38b142091d0ea74274157aa5fb5963ccb",
+    "pdf_title": "",
+    "first_page": "Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on\nVLM Post-Training\nSupplementary Material\n1. Implementation Details\nFor all experiments, we utilize the ms-swift [3] framework.\nThe maximum pixel count is set to 802,816 (corresponding\nto an image size of 896 × 896) for all models. To adhere to\nthis maximum pixel constraint, images are resized to ensure\nthey do not exceed 896 × 896 pixels, and the labels for\nvisual grounding are adjusted accordingly.\n2. Comparison with Curriculum Learning.\nCurriculum learning seeks to enhance model training by\ngradually introducing examples in a meaningful order, typi-\ncally progressing from easier to more difficult instances [1].\nWithin the field of VLMs, curriculum learning has shown\nconsiderable promise for improving model performance\nand generalization [2]. While curriculum learning primarily\nfocuses on the sequencing of training data, our study instead\ncenters on enhancing generalization by filtering data.\n3. Evaluation on Larger Training Set.\nWe further investigate the scalability of our approach under\nincreased data conditions. To this end, we construct a larger\nsubset of ImageNet-1K containing 200 classes with 500\nsamples each, yielding 100k training examples. ID evalua-\ntion is conducted on the corresponding 200-class test split.\nAs shown in Table 1, DC-SFT (SFT-M) consistently out-\nperforms standard SFT on OOD benchmarks and achieves\nperformance on par with or surpassing GRPO across both\nmodel scales. These results reinforce the conclusions drawn\nfrom prior experiments and confirm that DC-SFT remains\neffective as training data increases.\nTable 1. ID and OOD (gray background) performance (%) of dif-\nferent post-training paradigms with 100k training samples.\nModel\nMethod\nImageNet\nImageNet-R\nImageNet-A\nQwen2.5-\nVL-3B\nSFT\n93.03\n59.33\n46.00\nGRPO 91.64 (-1.39)\n65.79 (+6.46)\n48.33 (+2.33)\nSFT-M 90.69 (-2.34) 70.09 (+10.76) 48.92 (+2.92)\nQwen2.5-\nVL-7B\nSFT\n94.26\n63.16\n52.44\nGRPO 93.16 (-1.10)\n66.19 (+3.03)\n53.86 "
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "2": [
+      "Figure 1. (a) RL implicitly focuses updates on medium-difficulty samples that yield high reward variance. (b) ID and OOD performance after SFT on data subsets of varying difficulty levels. DC-SFT achieves these gains with greater computational efficiency and training stability than standard RL pipelines."
+    ],
+    "4": [
+      "Figure 2. (a) Illustrative examples of the data difficulty taxonomy. (b) Illustrative examples of generalization evaluation benchmarks for image classification (top) and visual grounding (bottom). Inherent Data Filter within RL. Under this taxonomy, the RL update process inherently filters data based on diffi-"
+    ],
+    "5": [
+      "Table 1. ID and OOD (gray background) performance (%) after SFT on data subsets of varying difficulty levels. The baseline denotes the performance of the initialized model without subsequent fine-tuning. Performance changes exceeding 1% are highlighted in color. Model SFT Data"
+    ],
+    "6": [
+      "Table 2. ID and OOD (gray background) performance (%) of different post-training paradigms on image classification and visual ground- ing. Bolded indicates the best, and underline indicates the second-best. Performance improvement is calculated relative to standard SFT. Model Paradigms",
+      "Figure 3. Performance curves of different post-training paradigms using Qwen2.5-VL-7B as the backbone. approach can overcome this bottleneck. Figure 4 compares the training efficiency between GRPO and DC-SFT. The"
+    ],
+    "7": [
+      "Figure 4. Training time comparison of Qwen2.5-VL-7B on Ima- geNet and RefCOCO.",
+      "Table 3. ID and OOD (gray background) performance (%) of dif- ferent post-training paradigms for MiniCPM-V-4. Paradigms ImageNet",
+      "Table 4. ID and OOD (gray background) performance (%) of dif- ferent post-training paradigms using full-parameter training. Model Method",
+      "Figure 5 il- lustrates how varying proportions of hard data affect OOD performance, using Qwen2.5-VL-7B as the base model. We observe that standard SFT, which incorporates only",
+      "Figure 5. The impact of hard data ratio on OOD performance. To investigate why a small number of hard samples can severely impair generalization, we analyze gradient dynam- ics across data subsets of varying difficulty during SFT. Fig-",
+      "Figure 6. Gradient norms observed during SFT training on data subsets of varying difficulty. 6.2. Test-Time Scaling Analysis Recent research shows that RL can effectively benefit test-"
+    ],
+    "8": [
+      "Table 5. Reasoning performance (%) of models built using different post-training paradigms. We only assess multiple-choice questions to ensure an objective evaluation. Bolded indicates the best. Model Paradigms"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

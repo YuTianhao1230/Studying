@@ -1,0 +1,63 @@
+{
+  "paper": {
+    "n": 2,
+    "key": "LXMERT",
+    "arxiv": "1908.07490",
+    "title": "LXMERT: Learning Cross-Modality Encoder Representations from Transformers",
+    "venue": "EMNLP-IJCNLP 2019",
+    "year": 2019,
+    "group": "区域特征与跨模态预训练"
+  },
+  "queried_at": "2026-12-21T09:26:46.746706+00:00",
+  "arxiv_url": "https://arxiv.org/abs/1908.07490",
+  "pdf_url": "https://arxiv.org/pdf/1908.07490",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": 1645,
+  "citation_status": "标题及年份匹配Crossref登记记录；不等于全网引用数",
+  "arxiv_http_status": 200,
+  "citation_title": "LXMERT: Learning Cross-Modality Encoder Representations from Transformers",
+  "citation_date": "2019/08/20",
+  "citation_pdf_url": "https://arxiv.org/pdf/1908.07490",
+  "citation_arxiv_id": "1908.07490",
+  "pdf_pages": 14,
+  "pdf_bytes": 1350360,
+  "pdf_sha256": "006d3436168567d519b020892f9389328fb181459d26228174691e71e9bf05ac",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref package",
+    "producer": "pdfTeX-1.40.17",
+    "creationDate": "D:20191205010237Z",
+    "modDate": "D:20191205010237Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:13.963602+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=LXMERT%3A+Learning+Cross-Modality+Encoder+Representations+from+Transformers&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_doi": "10.18653/v1/d19-1514",
+  "citation_metadata": {
+    "title": [
+      "LXMERT: Learning Cross-Modality Encoder Representations from Transformers"
+    ],
+    "DOI": "10.18653/v1/d19-1514",
+    "is-referenced-by-count": 1645,
+    "published": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "publisher": "Association for Computational Linguistics",
+    "container-title": [
+      "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)"
+    ],
+    "type": "proceedings-article"
+  },
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

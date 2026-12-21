@@ -1,0 +1,64 @@
+{
+  "url": "https://api.crossref.org/works?query.title=MiniGPT-4%3A+Enhancing+Vision-Language+Understanding+with+Advanced+Large+Language+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:23.899213+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "Understanding Counting Mechanisms in Large Language and Vision-Language Models"
+      ],
+      "DOI": "10.1109/cvpr54509.2026.00481",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            6
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Understanding and Enhancing Encoder-based Adversarial Transferability against Large Vision-Language Models"
+      ],
+      "DOI": "10.1109/tdsc.2026.3763645",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "container-title": [
+        "IEEE Transactions on Dependable and Secure Computing"
+      ],
+      "type": "journal-article"
+    },
+    {
+      "title": [
+        "Enhancing Spatial Reasoning in Large Vision-Language Models"
+      ],
+      "DOI": "10.21203/rs.3.rs-5547040/v1",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            3
+          ]
+        ]
+      },
+      "publisher": "Springer Science and Business Media LLC",
+      "type": "posted-content"
+    }
+  ]
+}

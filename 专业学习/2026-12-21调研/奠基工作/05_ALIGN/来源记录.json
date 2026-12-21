@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "n": 5,
+    "key": "ALIGN",
+    "arxiv": "2102.05918",
+    "title": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+    "venue": "ICML 2021",
+    "year": 2021,
+    "group": "对比学习与无检测器预训练"
+  },
+  "queried_at": "2026-12-21T09:26:51.902972+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2102.05918",
+  "pdf_url": "https://arxiv.org/pdf/2102.05918",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+  "citation_date": "2021/02/11",
+  "citation_pdf_url": "https://arxiv.org/pdf/2102.05918",
+  "citation_arxiv_id": "2102.05918",
+  "pdf_pages": 14,
+  "pdf_bytes": 2038832,
+  "pdf_sha256": "dd9e1884b4593af667a176dcaabc0399effd1b278130804660ec8f6ae82fcfc4",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision",
+    "author": "Chao Jia, Yinfei Yang, Ye Xia, Yi-Ting Chen, Zarana Parekh, Hieu Pham, Quoc V. Le, Yunhsuan Sung, Zhen Li, Tom Duerig",
+    "subject": "Proceedings of the International Conference on Machine Learning 2021",
+    "keywords": "Visual Representation Learning, Visual Semantic Embedding, Multi-modal Retrieval",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20210614005124Z",
+    "modDate": "D:20210614005124Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:24.546088+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=Scaling+Up+Visual+and+Vision-Language+Representation+Learning+With+Noisy+Text+Supervision&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

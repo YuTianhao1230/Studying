@@ -1,0 +1,67 @@
+{
+  "url": "https://api.crossref.org/works?query.title=BLIP-2%3A+Bootstrapping+Language-Image+Pre-training+with+Frozen+Image+Encoders+and+Large+Language+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:10.553305+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "RA-BLIP: Multimodal Adaptive Retrieval-Augmented Bootstrapping Language-Image Pre-Training"
+      ],
+      "DOI": "10.1109/tmm.2025.3599070",
+      "is-referenced-by-count": 12,
+      "published": {
+        "date-parts": [
+          [
+            2025
+          ]
+        ]
+      },
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "container-title": [
+        "IEEE Transactions on Multimedia"
+      ],
+      "type": "journal-article"
+    },
+    {
+      "title": [
+        "FLAME: Frozen Large Language Models Enable Data-Efficient Language-Image Pre-training"
+      ],
+      "DOI": "10.1109/cvpr52734.2025.00386",
+      "is-referenced-by-count": 5,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            10
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Multimodal understanding of interior construction scenes based on the bootstrapping language-image pre-training (BLIP) model"
+      ],
+      "DOI": "10.1016/j.kscej.2026.100705",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            10
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "container-title": [
+        "KSCE Journal of Civil Engineering"
+      ],
+      "type": "journal-article"
+    }
+  ]
+}

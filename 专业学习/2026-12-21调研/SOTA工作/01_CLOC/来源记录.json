@@ -1,0 +1,73 @@
+{
+  "number": 1,
+  "short_name": "CLOC",
+  "source_id": 2,
+  "folder": "01_CLOC",
+  "venue": "ICML 2025",
+  "status": "正式会刊",
+  "source_description": "CLOC，ICML 2025，PMLR 267:8386—8402。核验：官方论文集确认标题、年份、作者、摘要与 PDF。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.mlr.press/v267/chen25ah.html",
+    "https://arxiv.org/abs/2410.02746"
+  ],
+  "title": "Contrastive Localized Language-Image Pre-Training",
+  "discovered_pdf_urls": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ah/chen25ah.pdf"
+  ],
+  "download_status": "ok",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2410.02746",
+    "file": "原文.pdf",
+    "pages": 16,
+    "bytes": 9746263,
+    "sha256": "7728d9df89bf65fdae9d36e7f8918b291f8dd302294292952f29751ab2da249d",
+    "pdf_title": "Contrastive Localized Language-Image Pre-Training",
+    "first_page": "Contrastive Localized Language-Image Pre-Training\nHong-You Chen† 1 Zhengfeng Lai 1 Haotian Zhang 1 Xinze Wang 1 Marcin Eichner 1 Keen You 1\nMeng Cao 1 Bowen Zhang 1 Yinfei Yang 1 Zhe Gan 1\nAbstract\nCLIP has been a celebrated method for train-\ning vision encoders to generate image/text repre-\nsentations facilitating various applications. Re-\ncently, it has been widely adopted as the vision\nbackbone of multimodal large language models\n(MLLMs). The success of CLIP relies on align-\ning web-crawled noisy text annotations at image\nlevels. However, such criteria may be insufficient\nfor downstream tasks in need of fine-grained\nvision representations, especially when under-\nstanding region-level is demanding for MLLMs.\nWe improve the localization capability of CLIP\nwith several advances. Our proposed pre-training\nmethod, Contrastive Localized Language-Image\nPre-training (CLOC), complements CLIP with\nregion-text contrastive loss and modules. We for-\nmulate a new concept, promptable embeddings,\nof which the encoder produces image embed-\ndings easy to transform into region representa-\ntions given spatial hints. To support large-scale\npre-training, we design a visually-enriched and\nspatially-localized captioning framework to ef-\nfectively generate region-text labels.\nBy scal-\ning up to billions of annotated images, CLOC\nenables high-quality regional embeddings for\nrecognition and retrieval tasks, and can be a drop-\nin replacement of CLIP to enhance MLLMs, es-\npecially on referring and grounding tasks.\n1. Introduction\nVision-language (VL) pre-training has been an important\nfoundation for the recent tremendous growth of multimodal\napplications.\nContrastive Language-Image Pre-training\n(CLIP) (Radford et al., 2021; Jia et al., 2021) is a suc-\ncessful VL representation learning method that connects\nimages and text by contrastive training on large-scale data\ncollected from the Web. Strong transferability and gener-\n†Work done while at Apple. 1Apple AI/ML. Correspondence\nto: Zhe Gan <z"
+  },
+  "version_history": "Submission history From: Hong-You Chen [ view email ] [v1] Thu, 3 Oct 2024 17:56:09 UTC (8,420 KB) [v2] Wed, 19 Feb 2025 05:59:59 UTC (9,808 KB)",
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    13,
+    16
+  ],
+  "captions": {
+    "2": [
+      "Figure 1. Our CLOC pre-training framework. (1) A visually-enriched and spatially-localized captioning pipeline pseudo-labels bounding boxes with detailed descriptions for key regions. (2) A lightweight Prompter attached on the CLIP image encoder can be prompted to transform the image embedding into region-focused features. All parameters are trained end-to-end from scratch with our contrastive localized language-image loss on the annotated region-text datasets. After pre-training, (3a) region features can be generated"
+    ],
+    "4": [
+      "Figure 2. CLOC promptable embedding architecture. CLOC builds upon the image embedding from CLIP (before pooling and pro- jection) and transforms it into a region-aware vision embedding given an encoded prompt; e.g., positional encodings of box coordinates or regional caption encoded by the CLIP text encoder. (x, y) into a localized language-image contrastive loss"
+    ],
+    "5": [
+      "Figure 3. Our Visually-Enriched and Spatially-Localized (VESL) captioning pipeline. We leverage an existing open-vocabulary detector (e.g., OWLv2) that predicts bounding boxes on the images and assigns the labels from the given text phrase candidates. Previous methods often use the alt-text attached to the images, which is prone to insufficient region descriptions. We found it crucial to re-caption images with the visually-enriched captioner VeCap (Lai et al., 2024) for better visual concept exploitation for the detector.",
+      "Table 1. Region-text dataset statistics. We summarize the text token length for both images and regions. Partial statistics of the proprietary datasets revealed by their papers. ∗The 20M subset of GRIT is released; we removed the invalid URLs."
+    ],
+    "7": [
+      "Table 2. Zero-shot evaluation on image-level tasks (recall@1 of COCO retrieval and accuracy of ImageNet (IN) classification) and region-level tasks (recall@10 of GRIT region retrieval and mAcc of region object recognition on COCO and LVIS), using ViT-B/16 as the default encoder backbone. The indentation with different symbols denotes removing (–) or changing a component (◦). Models",
+      "Table 3. Ferret-Bench for referring and grounding VQA, based on Ferret (You et al., 2023) equipped with different image encoders. Models are evaluated with OpenAI gpt-4o API. ∗replace Ferret visual sampler with Prompter; Details in Section 5.3."
+    ],
+    "8": [
+      "Table 4. Results on referred-LVIS object classification, referring expression comprehension (0.5 IoU on RefCOCO, RefCOCO+, Ref- COCOg), and phrase grounding (0.5 IoU on Flickr30k Entities). FERRET ∗: replace visual sampler in FERRET with CLOC prompter. Model Encoder",
+      "Table 5. Results on multimodal benchmarks using LLaVA-1.5 and Open-LLaVA-NeXT with ViT-L/14 and Vicuna-7B. Method LLaVAW TextVQA GQA MMVet POPE MMEp MMEc LLaVA-1.5"
+    ],
+    "13": [
+      "Table A. Pre-training hyper-parameters and settings for the in-house CLIP baseline and CLOC. General Batch size 32768"
+    ],
+    "16": [
+      "Figure A. Examples comparing our VESL and the labeling approach in (Minderer et al., 2024) that directly uses the n-grams of the crawled AltText. For VESL, each image is annotated with the visual-enriched caption to replace the AltText, which is used to generate region text candidates that capture the image content better. 16"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    7,
+    8,
+    14,
+    15
+  ],
+  "notes_status": "complete"
+}

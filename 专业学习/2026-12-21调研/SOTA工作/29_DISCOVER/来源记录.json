@@ -1,0 +1,100 @@
+{
+  "number": 29,
+  "short_name": "DISCOVER",
+  "source_id": 30,
+  "folder": "29_DISCOVER",
+  "venue": "arXiv；作者声明 NeurIPS 2026，官方未复核",
+  "status": "前沿候选",
+  "source_description": "DISCOVER，arXiv 2611.11145。核验：在线数据发现方法与作者 NeurIPS 2026 录用声明确认；官方录用未完成复核。",
+  "source_urls": [
+    "https://arxiv.org/abs/2611.11145"
+  ],
+  "title": "DISCOVER: Online Variance-Guided Data Discovery for Budgeted Multimodal GRPO",
+  "version_history": "Submission history From: Peyman Gholami [ view email ] [v1] Sun, 8 Nov 2026 05:27:06 UTC (2,789 KB)",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2611.11145",
+    "file": "原文.pdf",
+    "pages": 22,
+    "bytes": 3349474,
+    "sha256": "4b56aea583c7247917cb33dd2c26d51b8c678a1be1669cdafd21abd95cb05c80",
+    "pdf_title": "DISCOVER: Online Variance-Guided Data Discovery for Budgeted Multimodal GRPO",
+    "first_page": "DISCOVER: Online Variance-Guided Data Discovery\nfor Budgeted Multimodal GRPO\nPeyman Gholami\nUniversity of British Columbia\nVector Institute for AI\npeymang@cs.ubc.ca\nShivam Chandhok∗\nUniversity of British Columbia\nVector Institute for AI\nchshivam@cs.ubc.ca\nSaber Malekmohammadi∗\nStanford University,\nUTHealth Houston\nsabermm@stanford.edu\nShayan Shams\nUTHealth Houston\nshayan.shams@uth.tmc.edu\nRobert Xiao\nUniversity of British Columbia\nbrx@cs.ubc.ca\nLeonid Sigal\nUniversity of British Columbia,\nVector Institute for AI, CIFAR AI Chair\nlsigal@cs.ubc.ca\nhttps://peymoon.github.io/discover/\nAbstract\nRecent advances in reinforcement learning have made verifiable rewards a central\npost-training paradigm for improving multimodal reasoning. However, methods\nsuch as GRPO remain data- and compute-inefficient, spending rollout and annota-\ntion budget on prompts that provide little learning signal. We propose DISCOVER,\nan online data-discovery framework for budgeted multimodal GRPO that enables\nvision-language models to dynamically identify prompts that are most useful for\nthe current policy. DISCOVER first organizes the multimodal sample pool into\nsemantic clusters and queries a small set of density-diverse representative samples\nto obtain initial reward observations. During training, it estimates the utility of\nunannotated samples by transferring sparse reward feedback from queried samples.\nSince sample utility changes as the policy evolves, DISCOVER dynamically up-\ndates these estimates with recency-weighted rollout observations. It then selects\nonly high-utility prompts for annotation using a policy-conditioned score that ac-\ncounts for reward variance and difficulty. Once the discovery budget is exhausted,\nDISCOVER continues with utility-based replay. Experiments on ViRL39K and\nVLAA-Thinking with Qwen3-VL-2B show that DISCOVER substantially improves\nmultimodal mathematical reasoning under a strict 10% unique-sample budget, out-\nperforming budget-matched random selection, hard-exa"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    4,
+    6,
+    7,
+    8,
+    9,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "captions": {
+    "4": [
+      "Figure 1: DISCOVER pipeline. Offline (green, left): prompts are embedded, clustered via spherical k-means, and seeded with REPR samples. Online (blue, right): GRPO rollouts from πθt feed a recency-weighted buffer; cosine-KNN transfers sparse statistics to unobserved prompts; utility scoring (Eq. 7) ranks all candidates. The budget switch routes scores to cluster-balanced discovery"
+    ],
+    "6": [
+      "Figure 2: Cluster-balanced online discovery and frozen-pool reweighting. DISCOVER builds a fixed multimodal embedding atlas, clusters the prompt pool, and probes REPR to seed a recency- weighted buffer. During discovery, observed easy/hard prompts (green/red) are admitted across clusters while cosine-KNN transfers sparse feedback to unobserved candidates (yellow). Once the"
+    ],
+    "7": [
+      "Table 1 reports external benchmark accuracy together with unique-prompt exposure. On ViRL39K, averaged over three seeds, DISCOVER reaches a 13.25 four-benchmark average, a +32.4% relative improvement over Random-10% (10.01) and a +68.6% improvement over the Qwen3-VL-2B base model (7.86). On VLAA-Thinking, DISCOVER reaches 13.19, +16.5% above the corresponding",
+      "Table 2 ablates ViRL39K components under the same 10% budget, supporting the following claims. (a) Geometric coverage is necessary but insufficient. Cluster-only selection falls below the Random-10% baseline, indicating that spreading the budget across clusters is ineffective without a"
+    ],
+    "8": [
+      "Table 1: External benchmark accuracy (%) with verified-prompt exposure and selector cost. Exposure is a percentage of the full source pool (N prompts), split by acquisition (Selector-first, Training-first) and by final use (Train, Probe-only); both views sum to Total (Appendix G). Range cells give deterministic admission bounds (not confidence intervals), with the observed value (obs.) below.",
+      "Table 2: Component ablations on ViRL39K under the 10% GRPO training-prompt cap. Mechanism columns indicate which selector modules are enabled. Avg. is the four-benchmark external average, and Ent. is final actor-policy entropy. Cadence denotes how often new prompts enter the training pool: default is the main adaptive schedule, slow refreshes more conservatively, and one-shot stops"
+    ],
+    "9": [
+      "Figure 3: Visual-dependence audit on ViRL39K prompts. (A) Mutually exclusive audit classes; 24.2% are solvable from text alone. (B) Class composition across with-image reward variance vimg i bins. No monotonic association was detected between text-only reward and with-image reward"
+    ],
+    "14": [
+      "Figure 4 checks whether the audit-derived visual-dependence signal is recoverable from proxies that are available during selection. Both panels use group cross-validation by embedding cluster, so the reported transfer is measured on held-out semantic neighborhoods rather than on prompts from the same cluster. The No visual signal label pools prompts that are solved without the image or remain",
+      "Figure 4: Proxy evidence for visual dependence. (A) The embedding-prior bars report group-CV AUROC for predicting No visual signal, Text-only solved, and Unsolved labels from frozen prompt embeddings, showing above-chance transfer to held-out clusters (AUROC 0.610–0.652). (B) The rollout-stat bars report group-CV Spearman correlation for predicting image reward gain and text-only"
+    ],
+    "16": [
+      "Table 3: Prompt-set notation used in Section 3 and Algorithm 1. Symbol Definition D"
+    ],
+    "17": [
+      "Figure 5: ViRL39K cluster-count sweep on frozen Qwen3-VL embeddings. The dashed line marks the selected operating point K = 150. Cosine silhouette and dominant-category purity both show that the embedding geometry groups prompts into coherent neighborhoods, while K = 150 keeps representative-probe overhead small.",
+      "Figure 6: Embedding and cluster statistics for the selected ViRL39K geometry. (A) The frozen embedding spectrum is broad rather than dominated by one direction. (B) The K = 150 partition gives moderately balanced nonempty clusters. (C) Member-centroid cosine values show compact semantic neighborhoods. (D) Dominant-category fractions show that many clusters align with dataset-",
+      "Figure 6 summarizes the selected K = 150 geometry. All clusters are nonempty. The mean cluster size is 233.2 prompts, with median 218, 10th–90th percentile range 111.8–390.3, and Gini coefficient 0.248. The embedding spectrum is moderately high-dimensional: the first principal component explains 7.20% of variance, the first 64 components explain 57.5%, the first 128 explain 70.1%, and"
+    ],
+    "18": [
+      "Table 4: Held-out utility transfer on ViRL39K. ρ is the Spearman correlation between predicted and realized utility; lift is the percentage increase in mean realized utility among the highest-ranked 10% relative to the held-out-set mean. Brackets are 95% bootstrap intervals over held-out prompts; random-vector and random-neighbor entries are mean ± SD over seeds or draws, with 2.5–97.5",
+      "Table 4 reports the Spearman correlation and the top-10% lift, defined as the percentage increase in mean realized utility among the highest-ranked 10% relative to the held-out-set mean. At the DISCOVER checkpoint, 73.0% of the top-ranked 10% have non-uniform correctness across rollouts, compared with 48.8% of all held-out prompts. From the base model to DISCOVER, the fraction",
+      "Table 5: In-buffer transfer diagnostics on ViRL39K. Leave-one-out Spearman within the selector buffer, using prior observations and excluding the target prompt; mean ± SD over selection rounds. Variant Selector rule"
+    ],
+    "19": [
+      "Table 6: Bootstrap uncertainty over external benchmark items for evaluated ViRL39K models. Intervals are 95% nonparametric CIs for the four-benchmark average. Method Avg. ↑",
+      "Table 7: Paired bootstrap gains over evaluated ViRL39K baselines. Each interval resamples the same benchmark items for DISCOVER and the baseline, then recomputes the four-benchmark average difference in percentage points. Comparison",
+      "Table 3): 19"
+    ],
+    "20": [
+      "Table 8: External benchmark accuracy (%) with a 2,048-token generation cap. Exposure and selector- compute columns are as in Table 1. Bold marks the best result per dataset. Dataset Method Verified-prompt exposure (%) ↓",
+      "Table 9: Component ablations on ViRL39K with a 2,048-token generation cap. Columns are as in",
+      "Table 2. Each row reports one training run. Group Intervention Tests"
+    ],
+    "21": [
+      "Table 10: Training-seed variation on ViRL39K. Four-benchmark average accuracy (%) over three subset seeds. Seed I is the run in Table 1. The last column reports mean ± standard deviation over seeds. Method"
+    ]
+  },
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    19
+  ],
+  "notes_status": "complete"
+}

@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "n": 11,
+    "key": "BLIP-2",
+    "arxiv": "2301.12597",
+    "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+    "venue": "ICML 2023",
+    "year": 2023,
+    "group": "视觉接入大语言模型"
+  },
+  "queried_at": "2026-12-21T09:26:44.529479+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2301.12597",
+  "pdf_url": "https://arxiv.org/pdf/2301.12597",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+  "citation_date": "2023/01/30",
+  "citation_pdf_url": "https://arxiv.org/pdf/2301.12597",
+  "citation_arxiv_id": "2301.12597",
+  "pdf_pages": 13,
+  "pdf_bytes": 6737540,
+  "pdf_sha256": "6bc5d399d6127a64ace5167a2f0c00112a49725d2475d80322dbf0083f139e80",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "BLIP-2: Bootstrapping Language-Image Pre-training  with Frozen Image Encoders and Large Language Models",
+    "author": "Junnan Li, Dongxu Li, Silvio Savarese, Steven Hoi, Salesforce Research",
+    "subject": "Proceedings of the International Conference on Machine Learning 2023",
+    "keywords": "vision-language",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.25",
+    "creationDate": "D:20230616004529Z",
+    "modDate": "D:20230616004529Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:10.553305+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=BLIP-2%3A+Bootstrapping+Language-Image+Pre-training+with+Frozen+Image+Encoders+and+Large+Language+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

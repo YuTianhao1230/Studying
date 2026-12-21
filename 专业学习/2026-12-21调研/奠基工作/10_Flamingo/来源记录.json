@@ -1,0 +1,63 @@
+{
+  "paper": {
+    "n": 10,
+    "key": "Flamingo",
+    "arxiv": "2204.14198",
+    "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+    "venue": "NeurIPS 2022",
+    "year": 2022,
+    "group": "视觉接入大语言模型"
+  },
+  "queried_at": "2026-12-21T09:26:52.816580+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2204.14198",
+  "pdf_url": "https://arxiv.org/pdf/2204.14198",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": 1788,
+  "citation_status": "标题及年份匹配Crossref登记记录；不等于全网引用数",
+  "arxiv_http_status": 200,
+  "citation_title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+  "citation_date": "2022/04/29",
+  "citation_pdf_url": "https://arxiv.org/pdf/2204.14198",
+  "citation_arxiv_id": "2204.14198",
+  "pdf_pages": 54,
+  "pdf_bytes": 31579390,
+  "pdf_sha256": "27af622bf50987fd98a03451a27a670adfaeefd5218a3e990b37abc326ba63f0",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20221117011755Z",
+    "modDate": "D:20221117011755Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:45.395744+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=Flamingo%3A+a+Visual+Language+Model+for+Few-Shot+Learning&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_doi": "10.52202/068431-1723",
+  "citation_metadata": {
+    "title": [
+      "Flamingo: A Visual Language Model for Few-Shot Learning"
+    ],
+    "DOI": "10.52202/068431-1723",
+    "is-referenced-by-count": 1788,
+    "published": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+    "container-title": [
+      "Advances in Neural Information Processing Systems 35"
+    ],
+    "type": "proceedings-article"
+  },
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

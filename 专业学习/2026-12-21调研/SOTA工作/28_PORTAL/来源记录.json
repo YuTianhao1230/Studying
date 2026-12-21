@@ -1,0 +1,112 @@
+{
+  "number": 28,
+  "short_name": "PORTAL",
+  "source_id": 29,
+  "folder": "28_PORTAL",
+  "venue": "arXiv；作者声明 NeurIPS 2026 camera-ready，官方未复核",
+  "status": "前沿候选",
+  "source_description": "Rethinking Projector Training in Multimodal LLMs，arXiv 2610.18598。核验：PORTAL 方法摘要与作者 camera-ready 声明确认；官方录用未完成复核。",
+  "source_urls": [
+    "https://arxiv.org/abs/2610.18598"
+  ],
+  "title": "Rethinking Projector Training in Multimodal LLMs",
+  "version_history": "Submission history From: Fabian Gröger [ view email ] [v1] Tue, 13 Oct 2026 15:53:53 UTC (707 KB)",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2610.18598",
+    "file": "原文.pdf",
+    "pages": 32,
+    "bytes": 1233395,
+    "sha256": "e6679247eb22fbfeef22e0448cca9778f45fdfd3c94a07f81168caabbe93bd8e",
+    "pdf_title": "Rethinking Projector Training in Multimodal LLMs",
+    "first_page": "Rethinking Projector Training in Multimodal LLMs\nFabian Gröger1,2,3,∗, Naël Ouerghemi1,∗, Shuo Wen1,∗, Maria Brbi´c1\n1EPFL\n2University of Basel\n3HSLU\nAbstract\nMultimodal LLMs are typically trained by first aligning a vision encoder with a\nlanguage model via projector training on large image-caption datasets, followed\nby joint training of the full multimodal model. Despite its widespread use, the\nrole of the projector training stage remains poorly understood. We find that (i)\nusing only 10 to 20% of the data for training the projector already recovers most\ndownstream performance gains, and (ii) projectors trained on different datasets can\nbe linearly interpolated while largely preserving performance. These results suggest\nthat projector training mainly performs a coarse alignment, which many different\nprojectors achieve equally well. Motivated by these findings, we propose PORTAL,\na training-free projector initialization that requires neither paired image-caption\ndata nor gradient-based optimization, but only per-modality summary statistics.\nPORTAL computes an optimal-transport-based map between Gaussian approxima-\ntions of the vision and language feature distributions on a shared principal subspace,\nso that the projector training stage can be skipped entirely. Without any paired data,\nPORTAL matches the standard pipeline trained on 558k image-caption pairs across\nsix LLM backbones, two vision encoders, and 16 benchmarks. It outperforms that\npipeline in 3 of 7 (vision encoder, LLM) settings and reaches an average 98% of\nits score across the other four.\n1\nIntroduction\nModern multimodal LLMs commonly align a vision encoder with a language model by first training\na projector on a large amount of image-caption paired samples, followed by joint training of the\nfull multimodal model. This pipeline has become standard, from LLaVA [1, 2], Molmo [3], and\nInternVL [4] to the QwenVL series [5]. While the first stage of projector alignment has been motivated\nby the goal of produ"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    7,
+    8,
+    9,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    22,
+    24,
+    25,
+    26
+  ],
+  "captions": {
+    "2": [
+      "Figure 1: Projector alignment as a coarse alignment with a broad solution space. (Left) Standard pipeline: during projector alignment, the vision encoder and language model are frozen, and only the projector is trained to map visual tokens into a representation space compatible with the LLM using image-caption pairs. (Middle) We show that projectors trained on different image-caption datasets"
+    ],
+    "4": [
+      "Figure 2: Stage-I gain saturates early. Relative gain in downstream performance over the no- pretraining baseline by Cambrian-1 category, as a function of Stage-I data fraction on LCS-558k (left) and ShareGPT-1.2M (right). OCR and Chart benefit the most, while Knowledge and Vision-Centric scores saturate early.",
+      "Figure 3: Cross-data projectors are lin- early interpolable. Cross-data interpola- tion Wα = (1−α)WLCS + αWShareGPT, evaluated per Cambrian-1 category. The"
+    ],
+    "7": [
+      "Table 1: PORTAL generalizes across LLM backbones and vision encoders. All configurations use identical Stage-II instruction tuning (LLaVA-665k [2]). PORTAL requires zero Stage-I paired captions and zero Stage-I gradient steps. Baseline †: uses 558k paired captions for Stage-I pretraining. Bold: best among zero training data methods. Avg: unweighted mean of the 16 per-benchmark"
+    ],
+    "8": [
+      "Figure 4: Alignment compute efficiency on Vicuna 1.5 7B/CLIP. Average over the 16 benchmarks as a function of the projector alignment budget, with identical Stage-II tun-"
+    ],
+    "9": [
+      "Table 2: Linear vs. MLP-2x-GELU pro- jector on LLaMA 3.2 1B/CLIP. Full per- benchmark breakdown in Appendix J. Projector",
+      "Table 3: Layer ablation for PORTAL- ctx on LLaMA 3.1 8B/CLIP. Avg over the 16-benchmark suite, %BL relative to trained Stage-I."
+    ],
+    "14": [
+      "Table 4 summarizes the training configuration for both stages. All runs use the AdamW optimizer with (β1, β2) = (0.9, 0.999) and no gradient clipping.",
+      "Table 4: Training hyperparameters. Identical to LLaVA-1.5. Stage I (Pretrain) Stage II (Finetune) Learning rate",
+      "Table 5 lists the datasets used in our experiments. C Evaluation Setup: Benchmarks and Protocol All models are evaluated on 16 benchmarks grouped into four categories adapted from the Cambrian-1 [7]"
+    ],
+    "15": [
+      "Table 5: Datasets used in our experiments. Dataset Used for License",
+      "Table 6: Evaluation benchmarks grouped by Cambrian-1 category. L = Lite subset (500 samples). Category Benchmark Samples"
+    ],
+    "17": [
+      "Table 7: Per-benchmark results for each LCS-558k data fraction. Architecture: CLIP ViT-L/14 (336 px) and MobileLLaMA 1.4B [61], with a two-layer MLP projector (1024 →2048 →2048). Rows: fraction of the 558k-sample LCS corpus used for Stage-I pretraining (0% corresponds to no Stage-I, random projector init). Columns: 16 benchmarks grouped into four categories adapted from",
+      "Table 8: Per-benchmark results for each ShareGPT-1.2M data fraction. Layout matches Table 7 but with the ShareGPT-1.2M corpus used for Stage-I pretraining. Knowledge General"
+    ],
+    "18": [
+      "Table 9: Comparison with alternative alignment methods. All methods except the conventional Stage-I baseline require no paired image-caption samples. Initialization Avg16",
+      "Table 10: Characteristics of the unpaired initialization methods considered in Table 9. Method Paired Samples Projector Training",
+      "Table 11: PORTAL performance as a percentage of the corresponding Stage-I-trained baseline, broken down by task category. The last row averages the retention rate across the seven (vision encoder, LLM) configurations. LLM"
+    ],
+    "19": [
+      "Table 12: Performance under large-scale Stage-II multimodal instruction tuning with 3.2M samples. The confidence interval reports the 95% CI for the difference between PORTAL and the Stage-I- trained baseline. Category",
+      "Table 13: POPE F1 scores across all seven (vision encoder, LLM) configurations. Numbers in parentheses indicate the improvement of PORTAL over the conventionally Stage-I-trained baseline. LLM Vision Encoder"
+    ],
+    "20": [
+      "Table 14: Performance with the higher-capacity C-Abstractor connector. Despite substantially increas- ing connector capacity and introducing explicit token mixing and sequence compression, PORTAL remains essentially indistinguishable from conventional Stage-I training. Task"
+    ],
+    "22": [
+      "Table 15: Distributional audit on top k=128 principal components. The columns most relevant to the argument in Section 4 are deff and Mardia b1. The Anderson-Darling rejection rate (AD rej.) and the excess kurtosis identify where the deviation from Gaussianity is concentrated. Type"
+    ],
+    "24": [
+      "Table 16: Cosine dispersion ω of projector outputs and downstream average. For each (encoder, LLM) pair, Source is ω of the raw source patches, Random and PORTAL are ω after applying the corresponding projector, and Target is ω of the LLM’s input embedding table restricted to the top-512 principal subspace that PORTAL matches. Random and PORTAL denote the first layer"
+    ],
+    "25": [
+      "Table 17: Post-projection statistics on CLIP patch tokens. Distributional fit to the target distribution for four projector constructions, plus a target row for reference. Smaller ∥∆µ∥and spectrum error indicate a closer fit to the target. The deff and ω values should be read against the target row of the same LLM.",
+      "Table 18: Image-pool ablation for the PORTAL construction, per-benchmark breakdown. Setup: LLaMA 3.2 1B/CLIP, Stage-II on LLaVA-665k. Both PORTAL variants use rank k=512 and require no paired captions. Bold: best between the two PORTAL rows per benchmark. Avg and %BL are computed over the 15 benchmarks shown.",
+      "Table 19 reports the per-benchmark breakdown. Under the MLP, Random init matches the trained baseline (41.5 vs. 41.6 Avg, 99.9%) and PORTAL reaches 44.2 Avg (106.2%). Under the linear projector, Random init falls to 37.6 Avg (94.2% of the linear baseline) and PORTAL reaches 44.7 Avg (111.8%), the highest macro average among the six configurations. The Random-to-PORTAL gap on the macro average is 2.7 points under the MLP"
+    ],
+    "26": [
+      "Table 19: Linear versus MLP-2x-GELU projector, per-benchmark breakdown. Setup: LLaMA 3.2 1B/CLIP, Stage-II on LLaVA-665k. Each architecture is anchored to its own trained baseline for %BL. Bold: best between Random and PORTAL within an architecture. Underline: second best.",
+      "Figure 5: PCA rank sensitivity on LLaMA 3.2 1B/CLIP. Average over the 16 benchmarks as a function of the rank k used in the PORTAL construction, with identical Stage-II tuning. All ranks outperform the trained baseline (41.6). k=512 is optimal (44.2). The PORTAL projector is constructed in a rank-k PCA subspace (Section 4). We vary k over"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    14
+  ],
+  "notes_status": "complete"
+}

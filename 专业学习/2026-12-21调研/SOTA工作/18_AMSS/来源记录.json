@@ -1,0 +1,95 @@
+{
+  "number": 18,
+  "short_name": "AMSS",
+  "source_id": 19,
+  "folder": "18_AMSS",
+  "venue": "TPAMI 2025",
+  "status": "正式会刊",
+  "source_description": "TPAMI 2025，DOI 10.1109/TPAMI.2025.3547417；正文采用作者网站公开的期刊论文PDF，另存2024年arXiv预印本和期刊补充材料。",
+  "source_urls": [
+    "https://www.computer.org/csdl/journal/tp/2025/06/10915567/24RViVD1CWk",
+    "https://arxiv.org/abs/2404.08347"
+  ],
+  "pdf": {
+    "url": "https://jiangqy.github.io/publications/12.TPAMI2025_AMSS/TPAMI2025_AMSS.pdf",
+    "file": "原文.pdf",
+    "pages": 14,
+    "bytes": 2553954,
+    "sha256": "95f17d0da421ccbc43aeba2cd0e175e3871f392a70f02a5c281718fe1467d671",
+    "pdf_title": "Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks",
+    "first_page": "IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE, VOL. 47, NO. 6, JUNE 2025\n4553\nLearning to Rebalance Multi-Modal Optimization by\nAdaptively Masking Subnetworks\nYang Yang\n, Hongpeng Pan\n, Qing-Yuan Jiang\n, Yi Xu\n, Member, IEEE,\nand Jinhui Tang\n, Senior Member, IEEE\nAbstract—Multi-modal learning aims to enhance performance\nby unifying models from various modalities but often faces the\n“modality imbalance” problem in real data, leading to a bias\ntowards dominant modalities and neglecting others, thereby lim-\niting its overall effectiveness. To address this challenge, the core\nidea is to balance the optimization of each modality to achieve a\njoint optimum. Existing approaches often employ a modal-level\ncontrol mechanism for adjusting the update of each modal pa-\nrameter. However, such a global-wise updating mechanism ig-\nnores the different importance of each parameter. Inspired by\nsubnetwork optimization, we explore a uniform sampling-based\noptimization strategy and ﬁnd it more effective than global-\nwise updating. According to the ﬁndings, we further propose a\nnovel importance sampling-based, element-wise joint optimiza-\ntion method, called Adaptively Mask Subnetworks Considering\nModal Signiﬁcance (AMSS). Speciﬁcally, we incorporate mutual\ninformation rates to determine the modal signiﬁcance and employ\nnon-uniform adaptive sampling to select foreground subnetworks\nfrom each modality for parameter updates, thereby rebalancing\nmulti-modal learning. Additionally, we demonstrate the reliability\nof the AMSS strategy through convergence analysis. Building upon\ntheoretical insights, we further enhance the multi-modal mask sub-\nnetwork strategy using unbiased estimation, referred to as AMSS+.\nExtensive experiments reveal the superiority of our approach over\ncomparison methods.\nIndex\nTerms—Multi-modal\nlearning,\nmodality\nimbalance,\nsubnetwork optimization.\nI. INTRODUCTION\nI\nN THE real world, object can always be characterized by\nmultiple modalities. For example,"
+  },
+  "title": "Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks",
+  "version_history": "Submission history From: Yang Yang [ view email ] [v1] Fri, 12 Apr 2024 09:22:24 UTC (2,780 KB)",
+  "supplement": {
+    "url": "https://jiangqy.github.io/publications/12.TPAMI2025_AMSS/TPAMI2025_AMSS_supp.pdf",
+    "file": "补充材料.pdf",
+    "pages": 5,
+    "bytes": 527056,
+    "sha256": "091a242dc7c8bc568a98daddfa2cb634ce066be21d54abba3636bbc031c2a9b6",
+    "pdf_title": "",
+    "first_page": "1\nSupplementary Material for “Learning to Rebalance Multi-Modal Optimization\nby Adaptively Masking Subnetworks”\nA\nCONVERGENCE ANALYSIS\nIn this subsection, we provide a convergence analysis for the proposed method under the non-convex optimization setting.\nThe detailed process of the proof is as follows.\nA.1\nCase I: Biased Stochastic Gradient\nFor the first case of biased stochastic gradient, recall that the update step of stochastic gradient descent (SGD) is\nw(t + 1) = w(t) −η∇ℓ(w(t)) ⊙m(t)\n(1)\nwhere ∇ℓ(w(t)) is the stochastic version of the gradient of loss function ∇L(w(t)) at θt and η > 0 is the learning rate, and\nthe element of m(t) is given by\nmj(t) =\n\u001a 1,\nif wj(t) ∈S(t),\n0,\notherwise,\n(2)\nTo analyze the convergence rate, we make the following common assumptions for the loss function.\nAssumption 1 (Smoothness). We assume that the loss function L is L-smooth. That is, for any w, w′, we have\nL (w) −L (w′) ≤⟨∇L (w′) , w −w′⟩+ L\n2 ∥w −w′∥2.\n(3)\nBased on Equation 1, we suppose that the stochastic gradient ∇ℓ(w(t)) is unbiased, i.e., E[∇ℓ(w(t))] = ∇L(w(t)),\nwhich is commonly used in non-convex optimization. However, under the 0/1 mask strategy, ∇ℓ(w(t)) and m(t) are not\nindependent, the stochastic gradient ∇ℓ(w(t)) ⊙m(t) is biased, that is, E[∇ℓ(w(t)) ⊙m(t)] ̸= ∇L(w(t)). We make the\nfollowing assumption for the stochastic gradient ∇ℓ(w(t)) ⊙m(t).\nAssumption 2 (Bounded Variance). We assume that the stochastic gradient ∇ℓ(w) ⊙m(t) is biased and its variance is\nbounded. That is, for any w(t) and m(t), we have\nE[∇ℓ(w(t)) ⊙m(t)] = ∇L(w(t)) + b(w(t)),\n(4)\nand\nE[∥∇ℓ(w(t)) ⊙m(t) −E[∇ℓ(w(t)) ⊙m(t)]∥]2 ≤ν∥∇L(w(t)) + b(w(t))∥2 + σ2,\n(5)\nwhere σ2 ≥0 and ν ≥0 are two constants.\nAssumption 3 (Mask-Incurred Error). For any w(t) and m(t), we have\n∥E[∇ℓ(w(t)) ⊙m(t) −∇ℓ(w(t))]∥≤δ∥E[∇ℓ(w(t))]∥,\n(6)\nwhere the constant δ ∈[0, 1].\nWe present the convergence property in the following theorem.\nTheorem 1 (Formal, AMSS). Under Assumptions 1, 2, 3, if the learning rate is set as η =\n1\n(1+ν)L\n√\n"
+  },
+  "download_status": "ok",
+  "preprint": {
+    "url": "https://arxiv.org/pdf/2404.08347",
+    "file": "早期预印本_2024.pdf",
+    "pages": 17,
+    "bytes": 2732308,
+    "sha256": "10a8b0ae7e2c871fede67937e19dbbf0c70b7b09a03b6e6f7e31372bc936ac44",
+    "pdf_title": "",
+    "first_page": "1\nLearning to Rebalance Multi-Modal Optimization\nby Adaptively Masking Subnetworks\nYang Yang, Hongpeng Pan, Qing-Yuan Jiang, Yi Xu, and Jinghui Tang\nAbstract—Multi-modal learning aims to enhance performance by unifying models from various modalities but often faces the “modality\nimbalance” problem in real data, leading to a bias towards dominant modalities and neglecting others, thereby limiting its overall\neffectiveness. To address this challenge, the core idea is to balance the optimization of each modality to achieve a joint optimum.\nExisting approaches often employ a modal-level control mechanism for adjusting the update of each modal parameter. However, such\na global-wise updating mechanism ignores the different importance of each parameter. Inspired by subnetwork optimization, we\nexplore a uniform sampling-based optimization strategy and find it more effective than global-wise updating. According to the findings,\nwe further propose a novel importance sampling-based, element-wise joint optimization method, called Adaptively Mask Subnetworks\nConsidering Modal Significance (AMSS). Specifically, we incorporate mutual information rates to determine the modal significance and\nemploy non-uniform adaptive sampling to select foreground subnetworks from each modality for parameter updates, thereby\nrebalancing multi-modal learning. Additionally, we demonstrate the reliability of the AMSS strategy through convergence analysis.\nBuilding upon theoretical insights, we further enhance the multi-modal mask subnetwork strategy using unbiased estimation, referred\nto as AMSS+. Extensive experiments reveal the superiority of our approach over comparison methods.\nIndex Terms—Multi-Modal Learning, Modality Imbalance, Subnetwork Optimization\n✦\n1\nINTRODUCTION\nI\nN the real world, object can always be characterized by\nmultiple modalities. For example, in action recognition,\none can integrate data from video, audio, and motion sen-\nsors to identify various human actions [1]. Similarly, i"
+  },
+  "figure_table_pages": [
+    2,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "captions": {
+    "2": [
+      "TABLE I PERFORMANCE COMPARISON OF A MULTI-MODAL JOINT TRAINING MODEL UNDER GLOBAL-WISE AND ELEMENT-WISE PARAMETER UPDATE METHODS WITH DIFFERENT GRADIENT MODULATION COEFFICIENTS AND PROPORTIONS OF UPDATED PARAMETERS, RESPECTIVELY",
+      "Fig. 1. The illustration of different gradient modulation strategies using Audio-Video modalities as an example, where v(1)/v(2) and ρ(1)/ρ(2) denote the gradient modulation coefﬁcient and the proportion of parameters to be"
+    ],
+    "5": [
+      "Fig. 2. The overall framework of our proposed AMSS strategy is illustrated using the Transformer-CNN structure as an example. L(k) denotes the number of layers in the k-th modality network. ϕ(1) and ϕ(2) represent the feature encoders for modality x(1) and modality x(2), respectively. ρ(1)/ρ(2) denotes the proportion of parameters to be updated for the Audio/Video encoder, as determined through modal signiﬁcance evaluation. NAS: non-uniform adaptive sampling."
+    ],
+    "8": [
+      "TABLE II COMPARISON BETWEEN AMSS WITH OTHER SOTA METHODS ON FOUR DATASETS TABLE III THE PERFORMANCE ON NVGESTURE DATASET"
+    ],
+    "9": [
+      "TABLE IV THE BACKBONE OF THE NETWORK IS TRANSFORMER-BASED (MBT) TABLE V VARIOUS FUSION METHODS COMBINED WITH AMSS"
+    ],
+    "10": [
+      "TABLE VI PERFORMANCE OF DIVERSE SAMPLING STRATEGIES",
+      "Fig. 3. Experiments with SGD, AdaGrad and Adam optimizers in Kinetics- Sound and Sarcasm-Detection. Baseline means no extra modulation.",
+      "Fig. 4. On the Kinetics-Sound dataset, we employ the concatenation fusion method for the joint training of multi-modal models, encompassing Baseline, OGM-GE, AMSS, and AMSS+. We investigate the changes in training loss and",
+      "TABLE VII THE EFFECTIVENESS OF EACH COMPONENT is attributed to the adaptive adjustment of learning parameters inherent to the optimizer itself. This sustained success across"
+    ],
+    "11": [
+      "Fig. 5. Analysis of Modality Imbalance Problem. Each dataset is represented in Figures from left to right, depicting the variation in model imbalance degree, the comparison between our method and the Baseline model, the performance of single-modal branches in multi-modal trained models, and the performance of single-modal branches with AMSS+, including Audio/Text and Video/Img modalities. The fusion method used in the multi-modal model is Concat."
+    ],
+    "12": [
+      "TABLE VIII ACCURACY AND GRADIENT UPDATE RATIOS ACROSS TWO MODALITIES UNDER VARYING τ large as it could detrimentally impact the model’s performance, potentially by inhibiting the update momentum of the domi-"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    3,
+    4
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "notes_status": "complete"
+}

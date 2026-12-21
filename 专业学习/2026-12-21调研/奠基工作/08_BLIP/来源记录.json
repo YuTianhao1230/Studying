@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "n": 8,
+    "key": "BLIP",
+    "arxiv": "2201.12086",
+    "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+    "venue": "ICML 2022",
+    "year": 2022,
+    "group": "对齐、融合与生成预训练"
+  },
+  "queried_at": "2026-12-21T09:26:48.615432+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2201.12086",
+  "pdf_url": "https://arxiv.org/pdf/2201.12086",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+  "citation_date": "2022/01/28",
+  "citation_pdf_url": "https://arxiv.org/pdf/2201.12086",
+  "citation_arxiv_id": "2201.12086",
+  "pdf_pages": 12,
+  "pdf_bytes": 1303121,
+  "pdf_sha256": "63e0335cdd57c3d92b907b89c93d10befdd29b8aeed108091bbde90c121ed97a",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "BLIP: Bootstrapping Language-Image Pre-training for  Unified Vision-Language Understanding and Generation",
+    "author": "Junnan Li, Dongxu Li, Caiming Xiong, Steven Hoi, Salesforce Research",
+    "subject": "Proceedings of the International Conference on Machine Learning 2022",
+    "keywords": "vision-language",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20220216012610Z",
+    "modDate": "D:20220216012610Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:38.314614+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=BLIP%3A+Bootstrapping+Language-Image+Pre-training+for+Unified+Vision-Language+Understanding+and+Generation&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

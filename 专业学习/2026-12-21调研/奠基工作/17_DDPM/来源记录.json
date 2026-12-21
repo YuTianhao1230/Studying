@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "n": 17,
+    "key": "DDPM",
+    "arxiv": "2006.11239",
+    "title": "Denoising Diffusion Probabilistic Models",
+    "venue": "NeurIPS 2020",
+    "year": 2020,
+    "group": "文本到图像与扩散生成基础"
+  },
+  "queried_at": "2026-12-21T09:26:44.545778+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2006.11239",
+  "pdf_url": "https://arxiv.org/pdf/2006.11239",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "Denoising Diffusion Probabilistic Models",
+  "citation_date": "2020/06/19",
+  "citation_pdf_url": "https://arxiv.org/pdf/2006.11239",
+  "citation_arxiv_id": "2006.11239",
+  "pdf_pages": 25,
+  "pdf_bytes": 10267274,
+  "pdf_sha256": "aee5e07a802e8dfd2a386374c94fd61d1d056cb7e1e0fec4f28e8120ff5d8505",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20201218013012Z",
+    "modDate": "D:20201218013012Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:34.406829+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=Denoising+Diffusion+Probabilistic+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

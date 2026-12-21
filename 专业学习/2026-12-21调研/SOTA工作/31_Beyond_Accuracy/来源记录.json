@@ -1,0 +1,78 @@
+{
+  "number": 31,
+  "short_name": "Beyond_Accuracy",
+  "source_id": 32,
+  "folder": "31_Beyond_Accuracy",
+  "venue": "CVPR Findings 2026",
+  "status": "Findings",
+  "source_description": "Beyond Accuracy: An Empirical Study of Perception Stability in Multimodal Large Language Models，CVPR Findings 2026，3050—3059。核验：CVF 明确为 Findings，未计入主会清单。",
+  "source_urls": [
+    "https://www.openaccess.thecvf.com/content/CVPR2026F/html/Chen_Beyond_Accuracy_An_Empirical_Study_of_Perception_Stability_in_Multimodal_CVPRF_2026_paper.html"
+  ],
+  "title": "Beyond Accuracy: An Empirical Study of Perception Stability in Multimodal Large Language Models",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026F/papers/Chen_Beyond_Accuracy_An_Empirical_Study_of_Perception_Stability_in_Multimodal_CVPRF_2026_paper.pdf",
+    "https://www.openaccess.thecvf.com/content/CVPR2026F/papers/Chen_Beyond_Accuracy_An_Empirical_Study_of_Perception_Stability_in_Multimodal_CVPRF_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Chen_Beyond_Accuracy_An_Empirical_Study_of_Perception_Stability_in_Multimodal_CVPRF_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 10,
+    "bytes": 1304321,
+    "sha256": "f22095814bf9319857de006e51831442aeea2caa14600b534aaeab05c2a6a61d",
+    "pdf_title": "Beyond Accuracy: An Empirical Study of Perception Stability in Multimodal Large Language Models",
+    "first_page": "Beyond Accuracy: An Empirical Study of Perception Stability in Multimodal\nLarge Language Models\nFeng Chen1\nChenhui Gou2\nYefei He3\nYang Yang4\nBohan Zhuang3†\nQi Wu1\n1 University of Adelaide, Australia\n2 Monash University, Australia\n3 Zhejiang University, China\n4 Australian National University, Australia\n† Corresponding author: bohan.zhuang@gmail.com\nMMBench\nMME Acc\nSeedBench\n50\n60\n70\n80\n90\n100\nAccuracy\nLLaVA-OV-72b\nLLaVA-OV-0.5b\nLLaVA-OV-72b\nLLaVA1.5-7b\nQwen2-VL-72b\nLLaVA-OV-0.5b\nLLaVA1.5-7b\nLLaVA-1.6-7b\nLLaVA-OV-0.5b\nLLaVA-OV-7b\nLLaVA-OV-72b\nQwen2-VL-2b\nQwen2-VL-7b\nQwen2-VL-72b\nInternVL2-8b\ngpt-4v-preview\ngpt-4o\nclaude-3-5-sonnet\n10\n20\n30\n40\n50\nStability\n57.81\n64.54\n71.27\n78.00\n84.74\n91.47\nAccuracy\nStability Gap\nLLaVA-OV-0.5b\nLLaVA-OV-72b\nQwen2-VL-72b\ngpt-4o\nclaude-3-5-sonnet\nFigure 1. Motivation and overview of our study. Left: Best/worst models swap across MME [8], MMBench [36], and SeedBench [14] on\nentity capability, revealing instability that accuracy alone can mask. Right: We study perception stability in MLLMs, beyond accuracy, and\nreveal a substantial stability gap between open- and closed-source models. Sizes of closed-source models are approximate.\nAbstract\nRecent multimodal large language models (MLLMs) are\npredominantly evaluated on aggregate accuracy across per-\nception benchmarks, with far less attention to how stable\ntheir performance is across tasks, domains, and evaluation\nfactors. This accuracy-centric focus yields a limited and\nsometimes misleading picture of multimodal perception ca-\npability. In this paper, we take a step toward systematically\nstudying perception stability and analyzing how it scales\nacross pre-training, post-training, and inference. We be-\ngin by decomposing 11 perception benchmarks into 6 core\nabilities and evaluating 18 MLLMs with two stability met-\nrics that measure ranking volatility and performance disper-\nsion across heterogeneous subtasks. Our findings show that\nperception stability is a fundamental yet long-overlooked\ndi"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Motivation and overview of our study. Left: Best/worst models swap across MME [8], MMBench [36], and SeedBench [14] on entity capability, revealing instability that accuracy alone can mask. Right: We study perception stability in MLLMs, beyond accuracy, and reveal a substantial stability gap between open- and closed-source models. Sizes of closed-source models are approximate. Abstract"
+    ],
+    "3": [
+      "Table 1. Decomposing 11 perception benchmarks into 6 perception abilities. We reduce the sample size in large datasets since they have more redundant samples, where →indicates the number of samples before and after reduction. Ability Source",
+      "Table 2. Comparison between our decomposed dataset and existing perception-focused benchmarks. Sample balance refers to the ratio between the highest and lowest sample counts across different capabilities."
+    ],
+    "4": [
+      "Table 3. Accuracy comparison. Accuracy ↑of 18 MLLMs where cells highlighted in green indicate the best performance, and red indicate the worst performance. Model",
+      "Table 4. Dispersion-based variance stability comparison. DVS score ↓of 18 MLLMs , with cells highlighted in red for the highest and green for the lowest scores. Model",
+      "Table 5. Rank-entropy stability comparison. RES score ↓of 18 MLLMs , with cells highlighted in red for the highest and green for the lowest scores. Model"
+    ],
+    "5": [
+      "Figure 2. Performance dynamics in the middle (MID), single-image (SI), and one-vision (OV) stages of LLaVA-OV-7b. Accuracy curves demonstrate consistent improvement across stages, except for OCR tasks, whereas stability curves (DVS) indicate that stability is less prioritized in data preparation. from overfitting single performance rankings. In RES, we",
+      "Figure 3. Monitoring training dynamics of LLaVA-OV-SI. Un- like traditional methods that focus solely on average scores, often obscuring underlying conflicts, we track optimization trends for each specific ability, revealing an ability conflict indicated by a"
+    ],
+    "6": [
+      "Figure 4. Accuracy and stability comparison across AbilityLens’s six perception dimensions, evaluating four state-of-the-art MLLMs alongside models of different LLM scales. 0 10000",
+      "Figure 5. Monitoring the training dynamics of LLaVA-OV-SI using Qwen2-7b (first row), Phi3.5-3.8b (second row), and Gemma2-2b (third row) across six abilities. We find that model size significantly impacts the occurrence of ability conflict.",
+      "Table 6. Accuracy comparison ↑with continuous fine-tuning and model merging methods in improving the weak OCR ability caused by ability conflict. Notably, the final step checkpoint is deemed as the baseline. GPU hours Counting",
+      "Table 7. Stability comparison ↓with continuous fine-tuning and model merging methods in improving the weak OCR ability caused by the ability conflict. GPU hours Counting"
+    ],
+    "7": [
+      "Figure 6. Monitoring training dynamics of LLaVA-OV-SI using original data (first row), 50% original data (second row), and original data reducing 50% structured data (third row) across six abilities. 0 5000",
+      "Figure 7. Monitoring the training dynamics of LLaVA-OV-SI-Qwen2-7b using CLIP-Large (first row) and SigLIP400m (second row) across six abilities. continous fine tuning and model merging. For continuous fine-tuning of LLaVA-OV-SI-Qwen2-7b to enhance weaker"
+    ],
+    "8": [
+      "Figure 8. Test-time scaling via reasoning on GPT-4o and Qwen2.5-VL-72B. Accuracy (%) and stability (%) by ability under four inference settings: Baseline, +Chain-of-Thought (CoT) [35], +self-reflection [28], and +self-consistency [34]. Reasoning yields modest changes in mean accuracy but induces larger, ability-dependent shifts in stability. Observation 4. Targeted fine-tuning and model merg-"
+    ]
+  },
+  "notes_evidence_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

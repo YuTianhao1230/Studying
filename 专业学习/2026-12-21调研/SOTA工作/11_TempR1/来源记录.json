@@ -1,0 +1,78 @@
+{
+  "number": 11,
+  "short_name": "TempR1",
+  "source_id": 12,
+  "folder": "11_TempR1",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "TempR1，CVPR 2026，2756—2767。核验：CVF 主会记录、多任务与时间奖励摘要确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Wu_TempR1_Improving_Temporal_Understanding_of_MLLMs_via_Temporal-Aware_Multi-Task_Reinforcement_CVPR_2026_paper.html"
+  ],
+  "title": "TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_TempR1_Improving_Temporal_Understanding_of_MLLMs_via_Temporal-Aware_Multi-Task_Reinforcement_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_TempR1_Improving_Temporal_Understanding_of_MLLMs_via_Temporal-Aware_Multi-Task_Reinforcement_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 12,
+    "bytes": 1719541,
+    "sha256": "15ee9e1150bbfc539450d100ad222dd75aaf0a703908121471338eb5782ddbe4",
+    "pdf_title": "TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning",
+    "first_page": "TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware\nMulti-Task Reinforcement Learning\nTao Wu1,*\nLi Yang2\nGen Zhan2\nYabin Zhang2\nYiting Liao2\nJunlin Li2\nDeliang Fu2\nLi Zhang2\nLimin Wang1,3, \u00001Nanjing University\n2ByteDance Inc.\n3Shanghai AI Lab\nAbstract\nEnhancing temporal understanding of MLLMs is essen-\ntial for long-form video analysis, supporting tasks such\nas temporal localization and time-sensitive question an-\nswering. While reinforcement learning (RL) has been ex-\nplored for temporal reasoning, existing approaches are of-\nten limited to specific tasks or datasets, hindering general-\nization across diverse temporal scenarios. To address this,\nwe present TempR1, an RL-based method that strengthens\nMLLMs’ temporal comprehension through multi-task train-\ning. We construct a multi-task corpus covering diverse tem-\nporal structures and build upon the Group Relative Policy\nOptimization (GRPO) algorithm for stable cross-task op-\ntimization. Temporal tasks are categorized into three in-\nterval–instance correspondence types, with tailored local-\nization rewards designed for each.\nThis design enables\nTempR1 to capture fine-grained temporal dependencies and\nadapt to different temporal patterns.\nExperiments show\nthat TempR1 achieves state-of-the-art performance on mul-\ntiple benchmarks. Joint optimization across complementary\ntasks further produces strong synergy, improving both gen-\neralization and single-task performance, thereby providing\na scalable paradigm for temporal reasoning in MLLMs.\n1. Introduction\nUnderstanding temporal dynamics and semantics in videos\nis fundamental for comprehensive video comprehension.\nTemporal video understanding encompasses a variety of\ntasks that require models to reason about when and how\nevents occur and evolve over time, such as Temporal\nGrounding (TG) [12, 22], Dense Temporal Grounding\n(DTG) [5, 22], Temporal Action Localization (TAL) [6, 19],\nVideo Highlight Detection (VHD) [23], and Grounded\nVideo Question Answering "
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Wu_TempR1_Improving_Temporal_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 2,
+    "bytes": 132420,
+    "sha256": "b09ac360550c4987351691ddc82399517909b41a71801f17b1135d2753ecf369",
+    "pdf_title": "",
+    "first_page": "TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware\nMulti-Task Reinforcement Learning\nSupplementary Material\nA. More Detailed Formulations of each Task\nTemporal Grounding (TG): Given a video V and a text\nquery that describes an event in the video, the model is re-\nquired to predict a temporal interval where the event occurs.\nFormally, the output O should follow the following format:\nO = <answer>ts to te</answer>, where ts and te de-\nnote the start and end timestamps, respectively.\nDense Temporal Grounding (DTG): In DTG, the model\nmust localize multiple temporal intervals corresponding to\na series of event descriptions within a complex query. The\npredicted temporal intervals and the event descriptions are\nin one-to-one correspondence. The output format is: O =\n<answer>ts1 to te1, ts2 to te2, . . . </answer>.\nVideo Highlight Detection (VHD): This task requires lo-\ncating multiple highlight segments from the video based\non the description of the highlight event.\nThe number\nof highlight segments is uncertain, but they all belong to\nthe same highlight event.\nThe output format is: O =\n<answer>ts1 to te1, ts2 to te2, . . . </answer>.\nGrounded Video Question Answering (GVQA): Given\na video and a question about the video content, the\nmodel must provide both (1) the correct answer op-\ntion and (2) the supporting temporal evidence.\nThis\ntask requires reasoning over multiple time segments that\njustify the answer.\nThe output format is:\nO\n=\n<answer>A</answer><glue>t1\ns to t1\ne, t2\ns to t2\ne, . . .\n</glue>, where A denotes the chosen answer option.\nTemporal Action Localization (TAL): Given a prede-\nfined action label (e.g., “long jump” or “sailing”), the\nmodel needs to localize all temporal intervals in the video\nthat contain that action.\nUnlike TG/DTG, the number\nof instances is not given a priori, so the model must in-\nfer both the instance count and corresponding temporal\nboundaries. The output format is identical to DTG:O =\n<answer>t1\ns to t1\ne, t2\ns to t2\ne, "
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Performance on five temporal understanding tasks. TempR1 achieves the best overall results. telligent video retrieval, human–computer interaction, and"
+    ],
+    "3": [
+      "Figure 2. Overview of the TempR1 framework. We finetune the MLLM on a multi-task training corpus covering five temporal under- standing tasks. Reinforcement learning is applied with rule-based rewards, including format and accuracy rewards, as well as localization rewards for three correspondence types: Type 1 (one-to-one, TG/DTG), Type 2 (many-to-one, VHD/GVQA), and Type 3 (many-to-many, TAL). These rewards jointly optimize the MLLM to achieve accurate and robust temporal prediction."
+    ],
+    "5": [
+      "Table 1. Results on Charades-STA and ActivityNet-Caption for Temporal Grounding (TG), and on QVHighlights for Video Highlight Detection (VHD). TempR1 is compared with both VLP-based expert models and open-source MLLMs. A ✓in the “ZS” column denotes zero-shot inference without using any data from the three datasets, while * indicates models further fine-tuned on each single dataset. s\\ t"
+    ],
+    "6": [
+      "Table 2. Results on Dense Temporal Grounding (DTG), Grounded Video Question Answering (GVQA), and Temporal Action Localization (TAL). Our TempR1 consistently outperforms prior VLP models and RL-based MLLM methods.",
+      "Figure 3. Comparison with the Qwen2.5-VL-7B base model and supervised fine-tuning (SFT) results on general video benchmarks. 4.2. Benchmarks and Evaluation Metrics We evaluate TempR1 on five temporal understanding tasks",
+      "Table 3. Ablation study on the design of Type-3 temporal local- ization reward for the TAL task on ActivityNet-v1.3. all five temporal understanding tasks and randomly sample the data batch at each training step. For samples within a"
+    ],
+    "7": [
+      "Table 4. Ablation study of different reinforcement learning algorithms for temporal understanding. We compare DAPO, GSPO, and GRPO under the same multi-task training setting. Results show that GSPO and GRPO achieve better performance than DAPO on most tasks. Task Charades (TG)",
+      "Table 5. Ablation of multi-task reinforcement learning across five temporal tasks. Each row shows the training task combination, while evaluation is performed on all tasks. Adding complementary tasks progressively improves overall performance. plex tasks, including DTG, GVQA, and TAL. It achieves 59.8 mIoU on ActivityNet [22] for DTG, comparable to"
+    ],
+    "8": [
+      "Figure 4. Qualitative result comparisons. (a) Comparison of two matching strategies for localization reward in the TAL task, showing that the DP-based method yields more accurate interval alignment. (b) Comparison of TempR1 and VideoChat-R1 on NExTGQA, where TempR1 provides more precise visual evidence localization. narios, demonstrating its ability to establish finer corre-"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

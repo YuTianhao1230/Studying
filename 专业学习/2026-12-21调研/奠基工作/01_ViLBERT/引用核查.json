@@ -1,0 +1,67 @@
+{
+  "url": "https://api.crossref.org/works?query.title=ViLBERT%3A+Pretraining+Task-Agnostic+Visiolinguistic+Representations+for+Vision-and-Language+Tasks&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:11.515272+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "Measuring Task-Agnostic Training Data Influence Across Language Model Pretraining"
+      ],
+      "DOI": "10.52202/087202-0086",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "publisher": "COLM (Conference on Language Modeling)",
+      "container-title": [
+        "Third Annual Conference on Language Modeling (COLM 2026)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Image as a Foreign Language: BEIT Pretraining for Vision and Vision-Language Tasks"
+      ],
+      "DOI": "10.1109/cvpr52729.2023.01838",
+      "is-referenced-by-count": 600,
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2023 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Structured Comprehensive Textual Representations for Medical Vision-Language Pretraining"
+      ],
+      "DOI": "10.1109/aiccsa66935.2025.11315275",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            19
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2025 IEEE/ACS 22nd International Conference on Computer Systems and Applications (AICCSA)"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

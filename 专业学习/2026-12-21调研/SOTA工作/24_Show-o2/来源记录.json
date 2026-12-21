@@ -1,0 +1,91 @@
+{
+  "number": 24,
+  "short_name": "Show-o2",
+  "source_id": 25,
+  "folder": "24_Show-o2",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "Show-o2，NeurIPS 2025。核验：官方 Main Conference Track、3D VAE、双路表征与 flow matching 确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/43e8fd8b9581faa71a6a61602bc28435-Abstract-Conference.html",
+    "https://arxiv.org/abs/2506.15564"
+  ],
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2506.15564",
+    "file": "原文.pdf",
+    "pages": 22,
+    "bytes": 4329976,
+    "sha256": "081494e8e7aea985cf943c04f46ae2405eec16acfe15ef7e89b95f346a43ccc4",
+    "pdf_title": "Show-o2: Improved Native Unified Multimodal Models",
+    "first_page": "Show-o2: Improved Native Unified Multimodal Models\nJinheng Xie1 Zhenheng Yang2 Mike Zheng Shou1∗\n1 Show Lab, National University of Singapore\n2 ByteDance\nAbstract\nThis paper presents improved native unified multimodal models, i.e., Show-o2, that\nleverage autoregressive modeling and flow matching. Built upon a 3D causal varia-\ntional autoencoder space, unified visual representations are constructed through\na dual-path of spatial (-temporal) fusion, enabling scalability across image and\nvideo modalities while ensuring effective multimodal understanding and gener-\nation. Based on a language model, autoregressive modeling and flow matching\nare natively applied to the language head and flow head, respectively, to facilitate\ntext token prediction and image/video generation. A two-stage training recipe is\ndesigned to effectively learn and scale to larger models. The resulting Show-o2\nmodels demonstrate versatility in handling a wide range of multimodal understand-\ning and generation tasks across diverse modalities, including text, images, and\nvideos. Code and models are released at https://github.com/showlab/Show-o.\n1\nIntroduction\nLarge language models (LLMs) [107,133] have achieved unprecedented performance levels, fueled\nby extensive web-scale text resources, substantial computational power, and billions of parameters.\nIn the multimodal domain, large multimodal models (LMMs) [7, 29, 56] and visual generative\nmodels [37, 88, 125], have also demonstrated exceptional capabilities in tasks such as general-\npurpose visual question answering and text-to-image/video generation. Given their success, unified\nmultimodal models (UMMs) [102,120,128] have been investigated to unify multimodal understanding\nand generation within a single model or system. In addition to multimodal understanding capability,\nthis line of approaches seeks to simultaneously cultivate multimodal understanding and generation\nabilities in the model/system through pre-training, fine-tuning, or connecting tailo"
+  },
+  "title": "Show-o2: Improved Native Unified Multimodal Models",
+  "version_history": "Submission history From: Jinheng Xie [ view email ] [v1] Wed, 18 Jun 2025 15:39:15 UTC (3,888 KB) [v2] Fri, 20 Jun 2025 08:39:17 UTC (3,888 KB) [v3] Mon, 22 Sep 2025 01:24:29 UTC (3,893 KB)",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14
+  ],
+  "captions": {
+    "2": [
+      "Table 1: Comparative analysis of selected unified multimodal models based on the type of visual representations and unified modeling for multimodal understanding and generation. In this context, native und. & gen. refers to the direct decoding of output sequences into texts, images, and videos, as opposed to serving as conditions for decoding using external pre-trained decoders like Stable"
+    ],
+    "4": [
+      "Figure 1: Our approach begins by encoding input texts, images, and videos into continuous em- beddings and visual latents. The visual latents are processed through a dual-path extraction and spatial (-temporal) fusion mechanism to construct unified visual representations that are scalable for both multimodal understanding and generation, image and video modalities. These text embeddings"
+    ],
+    "5": [
+      "Table 2: Trainable components and datasets in the training stages. Trainable Components Datasets # Image-Text"
+    ],
+    "7": [
+      "Table 3: Evaluation on multimodal understanding benchmarks. # Params. indicates the number of parameters of base LLM. * indicates the method uses two distinct models or sets of parameters for multimodal understanding and generation, respectively. † indicates the Show-o2 models fine- tuned using video understanding data. Und. indicates “understanding”. Results in gray indicate the",
+      "Table 4: Evaluation on video understanding benchmarks. # Params. denotes the number of parameters in the base LLM, while # Frames represents the maximum number of video frames used during training and inference. Und. stands for understanding. † marks the Show-o2 models that have been fine-tuned on video understanding data. All results are reported in terms of zero-shot accuracy."
+    ],
+    "8": [
+      "Table 5: Evaluation on the GenEval [41] benchmark. Gen. denotes “generation”. # Params. indicates the number of parameters of base LLM. # Data. indicates the number of image-text pairs used for visual generation during training. * means the method uses two distinct models for multimodal understanding and generation, respectively. Obj.: Object. Attri.: Attribute. Our results are obtained",
+      "Table 6: Evaluation on the DPG-Bench [45] benchmark. Gen. denotes “generation”. # Params. indicates the number of parameters of base LLM. # Data. indicates the number of image-text pairs used for visual generation during training. Type",
+      "Table 7: Overall quantitative comparison of different methods on OneIG-Bench. Gen. denotes “generation”. # Params. indicates the number of parameters of base LLM. # Data. indicates the number of image-text pairs used for visual generation during training. Type",
+      "Fig. 2 to illustrate that our model can generate high-quality and realistic images. Video Generation. We compare our model with the text-to-video and image-to-video generation models in Tables 8 and 9. One can observe that with only 2B parameters, our model outperforms models such as Show-1, Emu3, and VILA-U with more than 6B parameters. Besides, our model"
+    ],
+    "9": [
+      "Figure 2: Multimodal understanding and generation examples. 9"
+    ],
+    "10": [
+      "Table 8: Comparison with text-to-video models on the VBench [48] benchmark. # Params. indicates the number of total parameters for video generation including the base LLM and flow head. QS: Quality Score, SS: Semantic Score, SC: Subject Consistency, BC: Background Consistency, TF: Temporal Flickering, MS: Motion Smoothness, DD: Dynamic Degree, AQ: Aesthetic Quality, IQ:",
+      "Table 9: Comparison with image-to-video models on the VBench [48] benchmark. Models I2V Subject",
+      "Table 10: Impact of spatial (-temporal) fu- sion. MME−p ↑ GQA ↑"
+    ],
+    "11": [
+      "Table 11: Effect of CFG guidance and inference steps. CFG guidance Inference steps GenEval",
+      "Table 12: Effect of training stages. Stage-1 Stage-2 GenEval",
+      "Table 12 provides the effect of training stages on the generation performance on the GenEval and DPG-Bench benchmarks. One can observe that stage-2 training consistently and significantly improves both metrics, which validates the importance of the",
+      "Table 13: Impact of training recipe on text-only performance. One-stage training denotes full- parameter-co-training on image-text pairs and the text-only RefinedWeb [87] data. Note that the curated multimodal understanding data consists of text-only instructional data. We perform the evaluation under the same setting using the lm-evaluation-harness tool.",
+      "Table 13 shows that our models effectively preserve language knowledge and achieve performance comparable to the original Qwen2.5-1.5B and Qwen2.5-7B Instruct models. In contrast, direct one-stage full-parameter-co-training with textual data such as RefinedWeb results in substantial performance degradation, highlighting the necessity of the two-stage training approach when high-",
+      "Table 14: Impact of image token count on chart, text, and document VQA. Models # Params. # Image tokens"
+    ],
+    "13": [
+      "Table 15: Comparative analysis of selected unified multimodal models based on the utilization of visual representations and type of unified modeling for multimodal understanding and generation. In this context, native und. & gen. refers to the direct decoding of output sequences into texts, images, and videos, as opposed to serving as conditions for decoding using external pre-trained decoders like"
+    ],
+    "14": [
+      "Figure 3: Text-to-video and image-to-video generation examples. 14"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11
+  ],
+  "notes_status": "complete"
+}

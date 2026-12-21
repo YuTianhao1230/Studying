@@ -1,0 +1,88 @@
+{
+  "number": 3,
+  "short_name": "OpenVision_2",
+  "source_id": 4,
+  "folder": "03_OpenVision_2",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "OpenVision 2，CVPR 2026，39164—39174。核验：CVF 主会记录、目标简化与训练时间／显存数字确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OpenVision_2_A_Family_of_Generative_Pretrained_Visual_Encoders_for_CVPR_2026_paper.html"
+  ],
+  "title": "OpenVision 2: A Family of Generative Pretrained Visual Encoders for Multimodal Learning",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_OpenVision_2_A_Family_of_Generative_Pretrained_Visual_Encoders_for_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_OpenVision_2_A_Family_of_Generative_Pretrained_Visual_Encoders_for_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 11,
+    "bytes": 3494476,
+    "sha256": "b5c004c53288069ce96600059a1d665147aefd5b989015c380f1292f6a27d8a5",
+    "pdf_title": "OpenVision 2: A Family of Generative Pretrained Visual Encoders for Multimodal Learning",
+    "first_page": "OpenVision 2\n: A Family of Generative Pretrained Visual Encoders for\nMultimodal Learning\nYanqing Liu1 Xianhang Li1 Letian Zhang1 Zirui Wang2 Zeyu Zheng3 Yuyin Zhou1 Cihang Xie1\n1University of California, Santa Cruz\n2Apple\n3University of California, Berkeley\nProject Page: https://ucsc-vlaa.github.io/OpenVision2\nModel Training: https://github.com/UCSC-VLAA/OpenVision\nOOM!!\nTrainable\ncontrast\nImage\nEncoder\nText Encoder\nText\nDecoder\nSynthetic Caption (Full)\nThe image features an adorable orange tabby kitten with a compact and fluffy body perched on a wooden ledge. Its fur is a warm orange \ncolor, paired with a white chin, chest, and paws, creating a striking contrast. The kitten‘s eyes are large, round, and a soft shade of orange \nor brown, giving it an inquisitive expression. The ears of the kitten are perked up, indicating alertness, and they catch the sunlight, making \nthem appear slightly translucent. The wooden ledge is weathered and light-colored, adding to the overall charm of the scene. \nOpenVision\nOpenVision 2\nSynthetic Caption\n(partial)\nThe image features …  creating \na striking contrast.\nWeb Caption\nAn orange cat that is sitting on a \nledge.\nImage\nEncoder\nText\nDecoder\nOpenVision\nOpenVision 2\nTraining Speed\nFLOPs per image\nMemory\nLarge batch size\nPerformance\n!!!\n!!!!!\nTextVQA\nChartQA\nOCR\nMME\nSEED\nSQA\nGQA\nPOPE\nOpenVision - L/14\nOpenVision 2 – L/14\nLarge batch size\nFigure 1. Left panel: The changes made in OpenVision 2. Right Panel: The benefits brought by OpenVision 2.\nAbstract\nThis paper provides a simplification on OpenVision’s ar-\nchitecture and loss design for enhancing its training ef-\nficiency. Following the prior vision-language pretraining\nworks CapPa and AIMv2, as well as modern multimodal de-\nsigns like LLaVA, our changes are straightforward: we re-\nmove the text encoder—and therefore the contrastive loss—\nretaining only the captioning loss as a purely generative\ntraining signal.\nWe name this new version OpenVision\n2. The initial results are promising"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Liu_OpenVision_2_A_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 2,
+    "bytes": 1568184,
+    "sha256": "604aa0c73ca92d1a8ea55320dc86bbaa182a5645719393d975077829a027f7d9",
+    "pdf_title": "",
+    "first_page": "OpenVision 2\n: A Family of Generative Pretrained Visual Encoders for\nMultimodal Learning\nSupplementary Material\n1. Additional Experimental Results\nTable 1. Generalization across Qwen2.5 [17] backbones.\nLLM Backbone\nVision Encoder\nParam\nRes. TextVQA\nChartQA OCRBench\nMME\nSEED SQA GQA\nPOPE\nQwen2.5-0.5B-Instruct\nOpenVision 2\n0.5B\n224\n41.5\n11.0\n257\n1045/294\n55.0\n58.5\n53.8\n86.3\nQwen2.5-1.5B-Instruct\nOpenVision 2\n1.5B\n224\n52.5\n12.7\n292\n1401/276\n67.8\n69.1\n59.4\n86.5\nQwen2.5-7B-Instruct\nOpenAI-CLIP-L [14]\n7B\n224\n54.5\n15.3\n167\n1540/348\n55.4\n68.6\n59.4\n84.8\nQwen2.5-7B-Instruct\nOpenVision 2\n7B\n224\n58.1\n15.8\n325\n1533/320\n66.5\n69.5\n62.9\n87.2\nLlama3-8B [13]\nOpenVision 2\n8B\n224\n59.0\n13.7\n327\n1460/312\n69.3\n76.5\n62.6\n87.1\nTable 2. Linear probing on ImageNet-1K and Places365.\nModel\nData\nObjective\nIN-1K\nPlaces\nOpenAI CLIP-L [14]\nWIT-400M\nContrastive\n82.6\n57.2\nOpenCLIP-L [5]\nDC-1B (Raw) [3]\nContrastive\n84.6\n58.2\nOpenVision 2-L\nDC-1B (ReCap) [7]\nGenerative\n85.2\n60.8\n1.1. Generalization Across LLM Backbones\nTo further evaluate cross-architecture generalization beyond\nLLaVA-style settings, we integrate OpenVision 2 with the\nQwen2.5 family [17]. As shown in Table 1, performance\nscales consistently with the language model size from 0.5B\nto 7B. Under the same Qwen2.5-7B backbone, OpenVi-\nsion 2 substantially outperforms OpenAI-CLIP-L on sev-\neral multimodal benchmarks, including OCRBench [10]\nand TextVQA [15], demonstrating robust transfer across\nLLM backbones.\n1.2. Linear Probing on General Vision Tasks\nWe additionally evaluate OpenVision 2 using linear prob-\ning on ImageNet-1K [1] and Places365 [18]. As shown in\nTable 2, OpenVision 2 improves over OpenCLIP-L on both\nobject recognition and scene recognition using the same un-\nderlying image collection. The improvement on Places365\nis particularly notable, suggesting that the generative objec-\ntive with synthetic captions yields strong general-purpose\nvisual representations across diverse domains.\n1.3. Architecture and Efficiency Details\nOpenVi"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Left panel: The changes made in OpenVision 2. Right Panel: The benefits brought by OpenVision 2. Abstract This paper provides a simplification on OpenVision’s ar- chitecture and loss design for enhancing its training ef-"
+    ],
+    "3": [
+      "Figure 2. Generative pretraining pipeline of OpenVision 2. Roughly two-thirds of visual tokens are masked before the decoder generates captions, removing the contrastive learning. caption. Together, these two components substantially in-",
+      "Figure 2, depicts the generative-only training paradigm of OpenVision 2. Differences from CapPa [54] OpenVision 2 embraces the caption-only philosophy pioneered by CapPa, yet di-"
+    ],
+    "4": [
+      "Table 1. Comparison of OpenVision 2 with existing CLIP variants under the LLaVA-1.5 framework. OpenVision 2 consistently outper- forms both prior CLIP baselines and OpenVision, with clear gains on OCR-related tasks. Method Vision Encoder",
+      "Table 2. Comparison of OpenVision 2 with existing CLIP variants under the Open-LLaVA-Next framework. OpenVision 2 achieves competitive or better results across model scales, surpassing prior CLIP baselines and OpenVision. Method Vision Encoder"
+    ],
+    "5": [
+      "Table 3. Training efficiency of OpenVision variants on TPU v4-512. OpenVision 2 achieves faster training and lower computational cost across model sizes. Model Backbone",
+      "Table 4. Peak memory usage (GB, measured per TPU chip) of OpenVision variants on TPU v4-64 under increasing batch sizes. Open- Vision 2 supports larger batches with significantly lower memory footprint. Model Resolution",
+      "Table 1 and Table 2. LLaVA-1.5 results. As shown in Table 1, OpenVision 2 achieves performance comparable to or better than Open- Vision models, while being significantly more efficient in"
+    ],
+    "6": [
+      "Table 5. Training efficiency comparison on ViT-L/14 @224, measured on TPU v4-64. We report wall-clock training time (hours) and indicate whether CLIPA optimization or masked-token strategy is applied. Method CLIPA Opt.",
+      "Figure 3. Scaling under equal compute. OpenVision 2 im- proves efficiency over OpenVision and achieves further gains through higher resolution, larger model capacity, and longer train- ing within the same compute budget.",
+      "Figure 3 presents equal- compute comparisons between the original OpenVision and the more efficient OpenVision 2, along with three scaling directions enabled by the saved compute. Starting"
+    ],
+    "7": [
+      "Table 6. Ablation study of OpenVision 2 trained with different caption types. Alt-text: raw web alt-text; ReCap-DataComp-1B: synthetic captions generated by MLLM without conditioning on alt-text; ReCap-DataComp-1B v2: synthetic captions generated by MLLM with both image and alt-text as input. Caption Type",
+      "Table 7. Ablation study of OpenVision 2 with different image token keep ratios. A higher keep ratio retains more vision tokens as captioning conditions, while a lower keep ratio masks more tokens. Keep Ratio Text VQA",
+      "Table 8, when increasing the maximum caption length from 16 to 128 tokens, OpenVision 2 maintains stable or even improved performance across most benchmarks, particu- larly on text-intensive tasks such as OCR-Bench and SEED."
+    ],
+    "8": [
+      "Table 8. Ablation study of OpenVision 2 with different maximum caption lengths (measured in tokens). Longer captions improve text- intensive benchmarks, indicating that generative pretraining scales better with increasing textual complexity than contrastive methods. Max Tokens Text VQA"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

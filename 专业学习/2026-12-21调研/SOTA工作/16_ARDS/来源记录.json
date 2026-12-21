@@ -1,0 +1,123 @@
+{
+  "number": 16,
+  "short_name": "ARDS",
+  "source_id": 17,
+  "folder": "16_ARDS",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "ARDS，NeurIPS 2025。核验：官方 Main Conference Track、脆弱子群与数据选择摘要确认。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0d77ccb50a558035f19089096f933e8e-Abstract-Conference.html"
+  ],
+  "download_status": "ok",
+  "title": "Data Selection Matters: Towards Robust Instruction Tuning of Large Multimodal Models",
+  "discovered_pdf_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/0d77ccb50a558035f19089096f933e8e-Paper-Conference.pdf"
+  ],
+  "pdf": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0d77ccb50a558035f19089096f933e8e-Paper-Conference.pdf",
+    "file": "原文.pdf",
+    "pages": 39,
+    "bytes": 3144209,
+    "sha256": "de714b6d0c93f099a16d7e000e0bfa00013e2d78d959b3780b6486dd40d18136",
+    "pdf_title": "",
+    "first_page": "Data Selection Matters: Towards Robust Instruction\nTuning of Large Multimodal Models\nXu Yang1\nChen Liu† 1\nYing Wei† 2\n1 City University of Hong Kong\n2 Zhejiang University\nxyang337-c@my.cityu.edu.hk\nchen.liu@cityu.edu.hk\nying.wei@zju.edu.cn\nAbstract\nSelecting a compact subset of visual instruction–following data has emerged as\nan effective way to align large multimodal models with human intentions while\navoiding the high cost of full-dataset training. Yet we observe that both full-data\ntraining and existing state-of-the-art data selection methods tend to inherit underly-\ning dataset biases such as position bias and spurious correlations, leading to biased\nmodel behaviors. To address this issue, we introduce ARDS, a robustness-aware\ntargeted visual instruction-selection framework that explicitly mitigates these weak-\nnesses, sidestepping the need for access to downstream data or time-consuming\ngradient computation. Specifically, we first identify the worst-case evaluation sub-\ngroups through visual and textual task-specific perturbations. The robust training\nmixture is then constructed by prioritizing samples that are semantically closer to\nthese subgroups in a rich multimodal embedding space. Extensive experiments\ndemonstrate that ARDS substantially boosts both robustness and data efficiency for\nvisual instruction tuning. We also showcase that the robust mixtures produced with\na smaller model transfer effectively to larger architectures. Our code and selected\ndatasets that have been demonstrated transferable across models are available at\nhttps://github.com/xyang583/ARDS.\n1\nIntroduction\nLarge multimodal models (LMMs) [23, 9, 30, 123, 64, 115, 75] have garnered significant attention\ndue to their strong zero-shot capabilities, enabling a wide range of applications in real-world scenarios.\nVisual instruction tuning [64] has proven effective in enhancing these models’ abilities to follow user\ninstructions and reason deeply based on visual cues. Recent efforts have demons"
+  },
+  "figure_table_pages": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    38
+  ],
+  "captions": {
+    "2": [
+      "Figure 1: (a) Illustration of biased behaviors exhibited by LMMs. (b) Robustness of visual-instruction- tuned LLaVA-1.5-7B on a multimodal task (left) and LLaVA-1.5-13B on a pure-text task (right) under symbol and permutation attacks. The results highlight a significant decline in accuracy due to underlying dataset biases, and catastrophic forgetting further amplifies the vulnerability. Our curated"
+    ],
+    "3": [
+      "Table 1, existing state-of-the-art data selection methods can be categorized based on the information proxy, objective and dependence on targeted downstream task [86, 7]. Based on gradient-based influence function [49, 85, 82], LESS [107] introduces a targeted instruction selection framework, modifying the gradient inner product with cosine similarity to select high-quality subsets responsible",
+      "Table 1: Comparisons of existing visual instruction-following data selection methods with large multimodal models. Information Proxy indicates the representation used to compute the information measure. Objective means the selection goal emphasized when ranking samples. Task-Aware Selection denotes methods explicitly target a specific task. Downstream-Data-free marks no downstream-task"
+    ],
+    "4": [
+      "Figure 2. In Sec. 4.1, we present the whole of our data selection pipeline. Then we detail each step of our proposed method in Sec. 4.2. 4.1 Overview"
+    ],
+    "5": [
+      "Figure 2: ARDS Pipeline: (1) Conversation Vector Database: ARDS begins with extracting token embeddings for each conversation and then aggregates the substantial information within the conversation based on attention scores. (2) Worst-case Evaluation Subgroups: The hierarchical clustering is performed in the embedding space. The perturbation is applied to find representative"
+    ],
+    "7": [
+      "Table 2: Zero-shot robust accuracies (%, ↑) against spurious correlation and position bias. ARDS and the baselines select the same size of training data for the visual instruction tuning of LLaVA-1.5 (7B) [63] with the same training configurations. SA: symbol attack. PA: permutation attack. For each evaluation task, results surpassing Full method are highlighted in bold and the optimal result achieved among all curated training",
+      "Table 3: Cross-Architecture-Scale Transferability. Our robust training mixture curated via LLaVA-1.5 (7B) generalizes effectively to larger architectures, inducing strong robustness improvement when trained on selected data for LLaVA-1.5(13B). Proxy"
+    ],
+    "8": [
+      "Figure 3: Robust Accuracies (↑) across differ- ent sizes of training mixture used for visual in- struction tuning of LLaVA-1.5 on ScienceQA and SEED-Bench benchmarks. Robustness is evalu-",
+      "Table 4: Zero-shot robust accuracies (%, ↑) against visual spurious correlation. Selection Data",
+      "Table 5: Ablation study results comparing conversation vector variants. Conversation Data ScienceQA"
+    ],
+    "9": [
+      "Table 6: Ablation study results comparing different components for worst-case evaluation subgroups. LLaVA-1.5 (7B) is utilized as the proxy and target model for all methods. Worst-case Evaluation Subgroup Data",
+      "Table 7: Data selection clock time comparison. All experiments are conducted on 8 Nvidia RTX A6000 GPUs. Stage1: Warmup training of the proxy model. Stage2: Gradient store or conver-"
+    ],
+    "27": [
+      "Table 8: Hyperparameters of visual instruction tuning (a) LLaVA-1.5 (7B) Hyperparameter Finetune"
+    ],
+    "28": [
+      "Table 9: Hyper-paraemter studies of ARDS. (a) Effect of different warmup configurations for the proxy models. (b) Effect of cluster size in ARDS. (c) Effect of subgroup budget. ⋆denotes our choice. (a) Warmup Training",
+      "Table 10: Ablation study comparing different score aggregation strategies for robust data selection. LLaVA-1.5 (7B) is utilized as the proxy and target model for all methods. Score Aggregation Data",
+      "Table 11: Ablation study comparing different perturbations for constructing worst-case evaluation subgroups. LLaVA-1.5 (7B) is utilized as the proxy and target model for all methods. Textual Visual"
+    ],
+    "29": [
+      "Figure 4: Zero-shot robust accuracy (↑) across varying training mixture sizes for visual instruction tuning of LLaVA-1.5 on the ScienceQA, SEED-Bench, MMBench-EN, MMBench-CN, A-OKVQA benchmarks. Our method consistently improves robustness across scales. 29"
+    ],
+    "30": [
+      "Table 12: Robustness comparison between Full-model and LoRA [41] visual instruction tuning for LLaVA-1.5 (7B) on the full dataset. Selection Data",
+      "Table 13, our curated robust training mixture consistently enhances average performance across OOD tasks for visual instruction tuning, outperforming both full-data training and previous state-of-the-art data selection strategies.",
+      "Table 13: Zero-shot robust accuracies (%, ↑) against spurious correlation and position bias on additional benchmarks. Results are reported on the text-only SocialIQA and two visual mathematical reasoning benchmarks, MathVista and DynaMath. Selection Method"
+    ],
+    "31": [
+      "Table 14: Comparison of data selection methods on open-ended generation capability. Selection Method Data Percentage TextVQA",
+      "Table 15: Transferability across large multimodal architectures. The robust data mixture curated with Vicuna-based LLaVA-1.5 (7B) transfers effectively to other architectures, including LLaVA-1.6-Mistral (7B) and Qwen2.5-VL-Instruct (7B), yielding consistent robustness improvements across visual instruction tuning and post-training settings."
+    ],
+    "32": [
+      "Table 16, our ARDS maintains the highest robust accuracy across all scenarios, demonstrating that ARDS effectively prioritizes training examples that confer transferable robustness.",
+      "Table 16: Transferable robustness under image corruptions. SA: symbol attack, PA: permutation attack. IC: image corruption. Selection Data",
+      "Table 17: Transferable robustness under unseen attacks. PA: permutation attack, SA1: unseen symbol attack (S/N/V/F), SA2: unseen symbol attack (U/I/O/P). WCS: incorporate our worst-case evaluation subgroups during data selection. Selection Method",
+      "Table 18: Performance comparisons of different selection methods under the data augmentation during visual instruction tuning. The proxy model and target models are LLaVA-1.5 (7B). SA: symbol attack, PA: permutation attack, SA1: unseen symbol attack (S/N/V/F), SA2: unseen symbol attack (U/I/O/P)."
+    ],
+    "33": [
+      "Figure 5: Comparison of multimodal and text-only task performance under different training data scales. As the training subset grows and includes more vision-heavy data, multimodal performance improves while text-only performance degrades, indicating modality-driven forgetting. H.9"
+    ],
+    "34": [
+      "Table 19: Comparison results in dynamic data availability settings. ARDS∗, which constructs worst-case evaluation subgroups with access to only 10% of the training data, remains effective in improving robustness and outperforms LESS and COINCIDE, the latter of which performs clustering over the full dataset. Selection Method",
+      "Table 20: Zero-shot robust accuracies (%, ↑) against spurious correlation and position bias on Vision-Flan training dataset. Selection Method Selection Ratio"
+    ],
+    "35": [
+      "Figure 6: Robustness of LLaVA-1.5 (7B) on the GQA benchmark under diverse input variations. J.1 Analysis on the Relationship Between Data Vulnerability and Gradient Magnitude We begin by exploring the relationship between data vulnerability and gradient magnitude. Intuitively,"
+    ],
+    "38": [
+      "Table 21: Selection overlap between gradient-based selection (LESS) and feature-based selection (ARDS) on ScienceQA. Higher overlap indicates stronger alignment between feature and gradient spaces. Selection Ratio"
+    ]
+  },
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    25
+  ],
+  "notes_status": "complete"
+}

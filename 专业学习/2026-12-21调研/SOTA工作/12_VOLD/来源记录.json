@@ -1,0 +1,75 @@
+{
+  "number": 12,
+  "short_name": "VOLD",
+  "source_id": 13,
+  "folder": "12_VOLD",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "VOLD，CVPR 2026，26209—26218。核验：CVF 主会记录、文本教师与冷启动对齐摘要确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.html"
+  ],
+  "title": "VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 10,
+    "bytes": 1109615,
+    "sha256": "62bf477a793787a6baa0e489b570b44bdc8029715c46d355406c5956b659c406",
+    "pdf_title": "VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation",
+    "first_page": "VOLD: Reasoning Transfer from LLMs to Vision-Language Models\nvia On-Policy Distillation\nWalid Bousselham1,2,\nHilde Kuehne1,2,3,\nCordelia Schmid4\n1Tuebingen AI Center,\n2University of Tuebingen,\n3MIT-IBM Watson AI Lab,\n4Inria, ´Ecole Normale Sup´erieure, CNRS, PSL Research University\nAbstract\nTraining vision-language models (VLMs) for complex\nreasoning remains a challenging task, i.a.\ndue to the\nscarcity of high-quality image-text reasoning data. Con-\nversely, text-based reasoning resources are abundant and\nscalable, but it is still an open question how to leverag-\ning them for VLM reasoning. To address this problem, we\npropose VOLD, a framework to transfer reasoning capa-\nbilities from text-only teacher models to VLM student mod-\nels. To this end, VOLD combines reinforcement learning via\nGroup Relative Policy Optimization (GRPO) with on-policy\ndistillation, which allows the student reasoning traces to\nbe guided by the teacher model, resulting in a signiﬁcant\ngain over using GRPO alone. We further show that a cold-\nstart alignment is essential for an effective transfer during\nthe online training phase in this scenario and that without\nsufﬁcient distributional alignment between teacher and stu-\ndent, on-policy distillation fails to provide meaningful guid-\nance. We evaluate VOLD across four diverse benchmarks,\nMMMU-Pro, MathVision, MathVista, and LogicVista and\nshow that VOLD outperforms the baseline model and im-\nproves over the state of the art by a margin. Our ablation\nfurther shows the importance of a cold-start alignment via\nSFT for on-policy distillation with a text-only teacher. 1\n1. Introduction\nThe remarkable success of text-based reasoning models can\nbe attributed in part to their ability to leverage vast quanti-\nties of text-based reasoning traces for bootstrapping. As a\nresult, there is growing interest within the research commu-\nnity in exploring how such reasoning capabilities might be\nextended to other modalities, notably vision. However, the\nacquisition"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Bousselham_VOLD_Reasoning_Transfer_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 4,
+    "bytes": 392613,
+    "sha256": "4d03df8aa0a248a623ff501e55ce5f4212cbed30c09b8f526eb468da0686a6ec",
+    "pdf_title": "",
+    "first_page": "VOLD: Reasoning Transfer from LLMs to Vision-Language Models\nvia On-Policy Distillation\nSupplementary Material\nFigure 4. Sufﬁcient Policy Alignment is Crucial for On-Policy Distillation. This ﬁgure illustrates that the beneﬁt of our uniﬁed objective\ndepends on the quality of the initial alignment from Stage 1. Models with short SFT phases (light blue) are poorly aligned with the teacher\nand fail to beneﬁt from its guidance. As the alignment improves with more SFT steps (darker blue), the student can better leverage the\non-policy distillation signal, unlocking signiﬁcant performance gains over the GRPO-only baseline (red).\n6. Implementation details\nDetailed training hyperparameters for both stages of the\nVOLD framework are provided in Table 4. SFT exper-\niments were conducted using 32 A100 GPUs and RL on\n4 A100 GPUs, with gradient accumulation to achieve the\nspeciﬁed effective batch sizes.\n7. More Ablations\n7.1. Impact of Cold Start\nTo understand when on-policy distillation becomes bene-\nﬁcial and how SFT duration affects subsequent RL train-\ning effectiveness, we evaluate different cold start check-\npoints from various stages of teacher-trace SFT on MoT-\nTeacher-8B. We apply identical RL training with on-policy\ndistillation to checkpoints saved at SFT steps 500, 1000,\n1500, 2000, 2500, 3000, 3500, and 4000. Figure 4 shows\nthe resulting training dynamics for both validation accu-\nracy on Geo3K (left) and training reward (right), where\nthe color gradient represents different starting checkpoints:\nlight red corresponds to 500 SFT steps, progressing through\ndarker reds to black representing 4000 SFT steps.\nThe\nyellow curve shows the GRPO-only baseline starting from\nthe 4000-step checkpoint.\nEarly SFT checkpoints (light\nred, e.g., step 500) initially perform worse than the base\nmodel and show no beneﬁt from distillation, indicating that\nminimal teacher-trace exposure is insufﬁcient for distribu-\ntional alignment. Performance progressively improves as\nSFT training continu"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "2": [
+      "Figure 1. Visual Reasoning Examples. (left) The base model fails the task due to a ﬂawed geometric assumption. (center) The base model trained with SFT+RL only-on text outlines a valid plan but uses an incorrect formula, leading to a wrong answer. (right) The model trained with SFT+RL and guided by on-policy distillation from a teacher LLM successfully navigates the problem. It demonstrates ﬂexible reasoning by considering and then discarding a difﬁcult approach in favor of a more direct and correct one."
+    ],
+    "4": [
+      "Figure 2. VOLD training pipeline: VOLD is a two-stage process to instill reasoning capabilities into a student VLM using a text-only teacher. (Stage 1), the student’s policy is aligned with the teacher’s via SFT on a corpus of teacher-generated reasoning traces. (Stage 2), the student is trained with a uniﬁed on-policy objective that leverages the same rollouts to compute both a sparse reward for RL(GRPO) and a dense distillation loss against the teacher. This combined signal enhances reasoning without requiring any vision-based reasoning"
+    ],
+    "6": [
+      "Table 1. Comparison of state-of-the-art approaches on multimodal reasoning benchmarks: VOLD achieves a competitive perfor- mance while training exclusively on text data, outperforming baselines that use images during ﬁne-tuning. This can be seen as a indicator that distillation based on text-only teachers can also improve systems beyond text, such as multimodal reasoning models. Baselines marked with ‡ were trained on portions of the evaluation set."
+    ],
+    "7": [
+      "Table 2. Policy Alignment Ablation: demonstrates the critical role of aligning the student with the teacher’s output distribution. We compare our full method, which uses teacher-generated SFT data for alignment, against variants trained on the original MoT dataset, creating a policy mismatch. The results show that without proper alignment, on-policy distillation provides no additional beneﬁt. Components",
+      "Table 3. Component Analysis of VOLD : This table isolates the contribution of each component in our two-stage framework. We show performance after SFT-only, after adding RL (GRPO), and with our full uniﬁed objective. While Stage 1 SFT aligns the policy, it temporarily degrades performance due to unﬁltered teacher traces. Stage 2, which combines RL with on-policy distillation, provides the largest performance gains, demonstrating that both components are essential for optimal reasoning."
+    ],
+    "8": [
+      "Figure 3. Learning dynamics: We visualize the validation accuracy as well as text-only training reward during training, comparing the proposed VOLD setup with the regular GRPO training. The results in both cases show a signiﬁcant gain by the proposed method. (left): Accuracy on the visual Geo3K dataset. (right): Reward on the text-only orz-57k training data. tional cost of generating the initial training corpus."
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

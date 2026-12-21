@@ -1,0 +1,64 @@
+{
+  "paper": {
+    "n": 19,
+    "key": "LDM",
+    "arxiv": "2112.10752",
+    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+    "venue": "CVPR 2022（初稿2021）",
+    "year": 2021,
+    "group": "文本到图像与扩散生成基础"
+  },
+  "queried_at": "2026-12-21T09:26:47.824110+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2112.10752",
+  "pdf_url": "https://arxiv.org/pdf/2112.10752",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": 19473,
+  "citation_status": "标题及年份匹配Crossref登记记录；不等于全网引用数",
+  "arxiv_http_status": 200,
+  "citation_title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+  "citation_date": "2021/12/20",
+  "citation_pdf_url": "https://arxiv.org/pdf/2112.10752",
+  "citation_arxiv_id": "2112.10752",
+  "pdf_pages": 45,
+  "pdf_bytes": 40842586,
+  "pdf_sha256": "46ede043a8dc07ca1f0f445620523fe1ad8b2436bd83856a3835612a47e9f79e",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20220414002310Z",
+    "modDate": "D:20220414002310Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:40.736411+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=High-Resolution+Image+Synthesis+with+Latent+Diffusion+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_doi": "10.1109/cvpr52688.2022.01042",
+  "citation_metadata": {
+    "title": [
+      "High-Resolution Image Synthesis with Latent Diffusion Models"
+    ],
+    "DOI": "10.1109/cvpr52688.2022.01042",
+    "is-referenced-by-count": 19473,
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          6
+        ]
+      ]
+    },
+    "publisher": "IEEE",
+    "container-title": [
+      "2022 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    ],
+    "type": "proceedings-article"
+  },
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

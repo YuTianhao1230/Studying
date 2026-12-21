@@ -1,0 +1,58 @@
+{
+  "url": "https://api.crossref.org/works?query.title=Align+before+Fuse%3A+Vision+and+Language+Representation+Learning+with+Momentum+Distillation&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:33.217905+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "Define–Align–Fuse: Dual-Stream EEG-Vision Alignment using Hierarchical CLIP Representation"
+      ],
+      "DOI": "10.1109/bci69045.2026.11435103",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            23
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2026 14th International Conference on Brain-Computer Interface (BCI)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "Vision language representation learning"
+      ],
+      "DOI": "10.32657/10356/169546",
+      "is-referenced-by-count": 12,
+      "publisher": "Nanyang Technological University",
+      "type": "dissertation"
+    },
+    {
+      "title": [
+        "Medical Vision-Language Representation Learning with Cross-Modal Multi-Teacher Contrastive Distillation"
+      ],
+      "DOI": "10.1109/icassp48485.2024.10447344",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            14
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

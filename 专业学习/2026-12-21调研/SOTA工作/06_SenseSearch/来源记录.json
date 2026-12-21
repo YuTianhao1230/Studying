@@ -1,0 +1,83 @@
+{
+  "number": 6,
+  "short_name": "SenseSearch",
+  "source_id": 7,
+  "folder": "06_SenseSearch",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "SenseSearch，CVPR 2026，26508—26517。核验：CVF 主会记录、工具种类与 BN-GSPO 摘要确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.html"
+  ],
+  "title": "SenseSearch: Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 10,
+    "bytes": 2212302,
+    "sha256": "02462b5efb861c2ec5a91122d880fb6fc54f05c0ed951d21b4e27f5e09259fac",
+    "pdf_title": "SenseSearch: Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning",
+    "first_page": "SenseSearch: Empowering Vision-Language Models with High-Resolution\nAgentic Search-Reasoning via Reinforcement Learning\nYong Xien Chng1,2*\nTao Hu1,3*\nWenwen Tong1*\nXueheng Li1,3\nJiandong Chen1\nHaojia Yu1\nJiefan Lu1\nHewei Guo1\nHanming Deng1\nChengjun Xie3\nGao Huang2B\nLewei Lu1B\n1SenseTime Research\n2Tsinghua University\n3University of Science and Technology of China\nb) HR-MMsearch Benchmark\na) SenseSearch\nc) Overall Performance\nTool: Text Search,\nquery: “castore founding year”\nHow many years separate the founding year of the company \nindicated by the black logo on the lower left of the racer's \nsuit and the racer's birth year?\n<think> First, I need to identify the company name indicated that I must zoom in to \nsee the logo clearly. I will utilize the image crop tool. </think>\nTool: Image Crop,\nbbox: [0.35, 0.45, 0.38, 0.48]\n<think> Next, I need to use image search to identify this racer. </think>\nTool: Image Search,\nimage: <image>\n<think> then I need to search Max Verstappen birth year </think>\nTool: Text Search,\nquery“ “Max Verstappen birth”\n<think> I found the company was founded in 2015 and the driver was born in 1997. \n2015 minus 1997 is 18. </think> <answer> 18 </answer>\nTitle 1: Max Verstappen \n💪What a performace\nThumbnail 1: \n… Max Verstappen was born on September \n30, 1997, in Hasselt, Belgium …\n<think> now I can see clearly that the company is castore. I will search to find out \nthe founding year of castore. </think>\n…\nCastore was founded by Tomas and Philip \nBeahon and incorporated on July 5, 2015…\nFigure 1. Overview of SenseSearch. (a) SenseSearch tackles the challenging visual task by leveraging an integrated suite of text search,\nimage search, and image crop tools within the reasoning process. (b) Our proposed HR-MMSearch benchmark characterized by the high-\nresolution images, knowledge-intensive question and diverse scenes. (c) Comparison of VLMs on the search-oriented benchmarks.\nAbstract\nVision-Language Models (VLMs) are limited by static\nknowledge and i"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Chng_SenseSearch_Empowering_Vision-Language_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 12,
+    "bytes": 2412578,
+    "sha256": "7514f1b342d411163269c3e73a0af477697596eca4aa62a72b074833c88ade02",
+    "pdf_title": "",
+    "first_page": "SenseSearch: Empowering Vision-Language Models with High-Resolution\nAgentic Search-Reasoning via Reinforcement Learning\nAppendix\nYong Xien Chng1,2*\nTao Hu1,3*\nWenwen Tong1*\nXueheng Li1,3\nJiandong Chen1\nHaojia Yu1\nJiefan Lu1\nHewei Guo1\nHanming Deng1\nChengjun Xie3\nGao Huang2B\nLewei Lu1B\n1SenseTime Research\n2Tsinghua University\n3University of Science and Technology of China\n1. Additional Details on Training Data\nIn this section, we provide more details on the training data\nused for both the cold-start supervised fine-tuning (SFT)\nphase and the reinforcement learning (RL) phase.\n1.1. Cold-Start SFT Data\nThe Cold-start SFT dataset is constructed to equip the\nmodel with foundational capabilities in tool usage and rea-\nsoning. As visualized in the main text, we apply a rigor-\nous filtering and synthesis pipeline to three primary data\nsources:\n• FVQA [10]: Starting from the original training set of\n4,849 samples, we identify \"hard\" samples where the base\nmodel frequently failed. After trajectory synthesis and\nvalidation, we retain 1,115 high-quality trajectories for\nSFT.\n• Pixel-Reasoner Corpus [8]: We leverage the warm-start\ncorpus containing 7.85k samples. Through our filtering\nprocess, we select approximately 2,000 samples that best\ndemonstrate pixel-level reasoning capabilities.\n• Curated Expert Data:\nTo specifically enhance the\nmodel’s proficiency in complex visual scene with multi-\nstep tool invocations, we manually construct the training\nsubset comprising 200 intricate reasoning trajectories.\nThis process yields a total of approximately 3,315 high-\nquality samples for the cold-start SFT phase.\n1.2. Reinforcement Learning Data\nFor the RL phase, we utilize a larger and more diverse\ndataset to generalize the model’s reasoning and tool-use\npolicies. The RL training set comprises:\n• FVQA (Remaining): The subset of the FVQA training\nset not used for SFT, consisting of 3,695 samples.\n• DeepEyes-4K [6]: We utilize 4,000 samples from the\nDeepEyes-4K training set to reinforce "
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    4,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Overview of SenseSearch. (a) SenseSearch tackles the challenging visual task by leveraging an integrated suite of text search, image search, and image crop tools within the reasoning process. (b) Our proposed HR-MMSearch benchmark characterized by the high- resolution images, knowledge-intensive question and diverse scenes. (c) Comparison of VLMs on the search-oriented benchmarks. Abstract"
+    ],
+    "4": [
+      "Figure 2. The illustration of SenseSearch RL training pipeline. SenseSearch adaptively invokes the image search, text search and image crop tools in the multi-turn reasoning process to obtain the final answer. The policy VLM is optimized by the BN-GSPO algorithm, driven by the format reward and answer reward. First, we expand the available toolset beyond text and im-"
+    ],
+    "6": [
+      "Figure 3. Cold-start data generation pipeline. It consists of data mining, trajectory synthesis and quality verification. fine-grained perception and search-reasoning capabilities of VLM agents. This dataset consists of 305 4K-resolution images curated from 8 diverse, high-impact domains, cov-"
+    ],
+    "7": [
+      "Table 1. Performance on search-oriented benchmarks under Direct Answer, RAG Workflow, and Agentic Model workflows. Model Average MMSearch HR-MMSearch FVQA-test InfoSeek SimpleVQA LiveVQA MAT-Search Direct Answer"
+    ],
+    "8": [
+      "Table 2. Performance on visual understanding benchmarks. Model Size V*",
+      "Table 3. Effectiveness of Proposed BN-GSPO. Method MMSearch V* Bench",
+      "Table 4. Impact of different data distribution on RL performance. Search Perception MMSearch",
+      "Figure 4. Analysis of tool use behavior. Top: Distribution of tool calls across different benchmarks. Bottom Left: The tool use num- ber in different benchmarks. Bottom Right: Evolution of tool call frequency in the RL training process, indicating that SenseSearch"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

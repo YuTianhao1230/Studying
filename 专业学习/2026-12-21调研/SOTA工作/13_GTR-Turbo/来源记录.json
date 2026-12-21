@@ -1,0 +1,90 @@
+{
+  "number": 13,
+  "short_name": "GTR-Turbo",
+  "source_id": 14,
+  "folder": "13_GTR-Turbo",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "GTR-Turbo，CVPR 2026，26476—26486。核验：CVF 主会记录、checkpoint 教师及成本数字确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.html"
+  ],
+  "title": "GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 11,
+    "bytes": 716200,
+    "sha256": "978650ae3c7bbd01cb67238e9b95222a3365ed2997e2cced6063ba36bceeb5e9",
+    "pdf_title": "GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training",
+    "first_page": "GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher\nfor Agentic VLM Training\nTong Wei1†\nYijun Yang2∗\nChanghao Zhang1\nJunliang Xing1‡\nYuanchun Shi1\nZongqing Lu3\nDeheng Ye2‡\n1Tsinghua University\n2Tencent Hunyuan\n3Peking University\n{wt22,zhangcha25}@mails.tsinghua.edu.cn, yijun.steven.yang@gmail.com,\n{jlxing,shiyc}@tsinghua.edu.cn, zongqing.lu@pku.edu.cn, dericye@tencent.com\nAbstract\nMulti-turn reinforcement learning (RL) for multi-modal\nagents built upon vision–language models (VLMs) is ham-\npered by sparse rewards and long-horizon credit assignment.\nRecent methods densify the reward by querying a teacher\nthat provides step-level feedback, e.g., Guided Thought\nReinforcement (GTR) [50] and On-Policy Distillation [25],\nbut rely on costly, often privileged models as the teacher,\nlimiting practicality and reproducibility.\nWe introduce\nGTR-Turbo, a highly efficient upgrade to GTR that\nmatches its performance without training on or querying\nan expensive teacher model.\nSpecifically, GTR-Turbo\nmerges the weights of checkpoints produced during ongoing\nRL training and then uses the resulting merged model as\na “free” teacher to guide subsequent RL via supervised\nfine-tuning or soft logit distillation. This design removes\ndependence on privileged VLMs (e.g., GPT or Gemini),\nmitigates the “entropy collapse” observed in prior work,\nand maintains stable training. Across diverse visual agentic\ntasks, GTR-Turbo improves the accuracy of the baseline\nmodel by 10–30% while reducing wall-clock training time\nby 50% and compute cost by 60% relative to GTR.\n1. Introduction\nVision-language models (VLMs) have evolved beyond sim-\nple static multi-modal question-answering systems, demon-\nstrating the capability to perceive, reason, and act au-\ntonomously in interactive environments to achieve specific\ngoals. Reinforcement learning with verifiable outcome re-\nwards (RLVR) [37] enables such models to be fine-tuned di-\nrectly through verifiable reward signals provided by the envi-\nronment dynam"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Wei_GTR-Turbo_Merged_Checkpoint_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 5,
+    "bytes": 839592,
+    "sha256": "fb13bc6e6aabcaa9f01d7840fad96c3bdb0cd787985a79c625e5e20fcbfa625c",
+    "pdf_title": "",
+    "first_page": "A. Pseudocodes\nWe present the GTR-Turbo pseudocodes, both for the SFT and KL thought guidance variants.\nAlgorithm 1 Training Procedure of GTR-Turbo (SFT)\n1: Input: Environment env, agent model πθ0, Replay buffer size B, update epoch K\n2: C ←[πθ0]\n▷Checkpoint buffer\n3: D ←∅\n▷Thought dataset\n4: for k = 0 to K −1 do\n5:\nB ←∅\n▷On-policy RL data buffer\n6:\nObtain π(k)\nmerged by merging all checkpoints in C\n▷Eqn. 3\n7:\not = env.reset()\n8:\nwhile |B| < B do\n9:\nGenerate (tht, at) using πθk given ot\n10:\nGenerate ( ˆtht, ˆat) using π(k)\nmerged given ot\n▷Reference thought\n11:\nrt, ot+1 = env.step(at)\n12:\nB ←B ∪(ot, at, rt, ot+1)\n13:\nD ←D ∪(ot, ˆtht)\n14:\nSample mini-batch b from B, d from D\n15:\nCompute LPPO with b\n16:\nCompute LSFT with d\n▷Eqn. 2\n17:\nθk+1 = arg minθ(LPPO + LSFT)\n▷Eqn. 5\n18:\nC ←C ∪πθk+1\n19: Output: πθK\nAlgorithm 2 Training Procedure of GTR-Turbo (KL)\n1: Input: Environment env, agent model πθ0, Replay buffer size B, update epoch K\n2: C ←[πθ0]\n▷Checkpoint buffer\n3: for k = 0 to K −1 do\n4:\nB ←∅\n▷On-policy RL data buffer\n5:\nObtain π(k)\nmerged by merging all checkpoints in C\n▷Eqn.3\n6:\not = env.reset()\n7:\nwhile |B| < B do\n8:\nGenerate (tht, at) using πθk given ot\n9:\nCalculate RevKL\n\u0010\nπθk, π(k)\nmerged; tht\n\u0011\n▷Eqn. 6\n10:\nrt, ot+1 = env.step(at)\n11:\nB ←B ∪\n\u0010\not, at, rt −β · RevKL\n\u0010\nπθk, π(k)\nmerged; tht\n\u0011\n, ot+1\n\u0011\n12:\nSample mini-batch b from B\n13:\nCompute LPPO with b\n14:\nθk+1 = arg minθ LPPO\n15:\nC ←C ∪πθk+1\n16: Output: πθK\nIn GTR-Turbo (KL), β controls the contribution of the reserve KL term within the reward. Throughout this paper, we use\nthe default setting of β = 1.\n"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "3": [
+      "Figure 1. Illustration of the original GTR framework [50]. It uses a multi-modal API model as the corrector, such as GPT or Gemini, to evaluate and refine the agent’s reasoning content (i.e., thought tht) at each RL step, which is costly, time-consuming, and",
+      "Table 1. Training time and token usage of the GTR framework. Experiments to train the LLaVA-v1.6-mistral-7B model for 15,000 steps on the Points24 task, using different models as the corrector. * - The corrector model fails to provide valid thought guidance."
+    ],
+    "4": [
+      "Figure 2. The performance comparison of the merged check- point and the current checkpoint on Points24. We adopt the Qwen2.5-VL-7B as the base model and highlight that model merg- ing leads to a stronger and more stable agent π(k)",
+      "Figure 3 (b) and Equation 6, given the thought output, we compute the reverse KL between the agent and the teacher, average over all tokens, and take its negative value as an aux- iliary reward for PPO updates, which is a required approach"
+    ],
+    "5": [
+      "Figure 3. Overview of the GTR-Turbo framework. Beyond the GTR training of VLM agents (Figure 1), GTR-Turbo stores historical check- points and merges them into a teacher model (blue region), and then incorporates the PPO update (orange region) with thought guidance by minimizing either SFT loss (green region) or KL divergence (purple region), enabling flexible, scalable, and self-guided agentic RL training. 0",
+      "Figure 4. Training curves on the Points24 game environment. While GTR benefits from external knowledge in the early stage, our GTR-Turbo framework is also able to maintain a rational reasoning process and ultimately achieves the best overall performance. All curves are smoothed for better readability. All experiments employ",
+      "Table 2. Evaluation result of different models on the Points24 task. GTR-Turbo significantly outper- forms other RL training methods and commercial models in both success rate (SR) and episode return",
+      "Figure 4 demonstrates the training curves of all methods. RL4VLM suffers from thought collapse, where the outputs become repetitive, incoherent, and templated. Con- 26480"
+    ],
+    "6": [
+      "Figure 5. Comparison of training curves in the ALFWorld environment. Without relying on any powerful external models, GTR-Turbo achieves com- parable performance purely through its own explo-",
+      "Table 3. Comparison of success rates across different models in the ALFWorld environment. We present the peak performance in the training curve for RL methods. GTR-Turbo achieves the same task success rate compared to GTR with significantly less training time and lower computational cost, maintaining excellent performance",
+      "Table 4 provides a com- parison of the overhead across training methods. The cost estimates include only the additional expenses required to implement each training mechanism and exclude the base",
+      "Table 4. Computation Time and Cost Comparison. GTR-Turbo has comparable or even superior performance to GTR with signif- icantly shorter training time and lower monetary cost. Reported costs account only for additional overhead (excluding the base cost"
+    ],
+    "7": [
+      "Figure 6. Comparison with other self- improvement baselines. The advantage over static-model KL regularization shows the ne-",
+      "Figure 7. Comparing different ranges of guidance. Guiding full responses, including both the thoughts and actions simultaneously, is less effective, primarily because it limits",
+      "Figure 8. Performance comparison with and without TIES merging. The results demonstrate the robustness of TIES in the merging process, effectively enhancing the",
+      "Figure 9, such KL estimation can grow increasingly negative, pushing the agent further away from the teacher. Several approaches can resolve this issue. The simplest method is to clip the negative part or take its absolute value."
+    ],
+    "8": [
+      "Figure 9. Comparison among different KL estimation methods. All methods with non-negative output can achieve increased performance. The clipping method yields the best results, as it controls the magnitude of the KL value, leading to finer-grained updates and improved stability. The slightly lower result of forward KL proves the mode-seeking advantage of reverse KL. 0",
+      "Figure 10. Comparing different weights assignment methods. Simple SMA already yields strong performance. A balanced choice of α is critical for realizing the benefit of EMA. Results in Figure 9 demonstrate that all non-negative"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

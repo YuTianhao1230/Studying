@@ -1,0 +1,89 @@
+{
+  "number": 21,
+  "short_name": "Cornstarch",
+  "source_id": 22,
+  "folder": "21_Cornstarch",
+  "venue": "ICML 2026",
+  "status": "正式会刊",
+  "source_description": "Cornstarch，ICML 2026 regular。核验：OpenReview 当前标题与 “Accept (regular)” 确认；早期 ModalGlue 名称、24×A40 合成负载及评审答辩补充实验已读取。 正文保存作者实验室的ICML 2026公开PDF；OpenReview的原始投稿版下载返回403，未保存。",
+  "source_urls": [
+    "https://openreview.net/forum?id=CWisSpoJF9",
+    "https://openreview.net/attachment?id=CWisSpoJF9&name=originally_submitted_PDF",
+    "https://symbioticlab.org/publications/"
+  ],
+  "download_status": "ok",
+  "pdf": {
+    "url": "https://symbioticlab.org/publications/files/cornstarch:icml26/cornstarch-icml26.pdf",
+    "file": "原文.pdf",
+    "pages": 15,
+    "bytes": 542003,
+    "sha256": "1bd9ed0e0f0900c9c318f4d16fb5d5fc5cbf6b9ef86c693de1153bc733fe3761",
+    "pdf_title": "Efficient Distributed MLLM Training with Cornstarch",
+    "first_page": "Efficient Distributed MLLM Training with Cornstarch\nInsu Jang 1 Runyu Lu 1 Nikhil Bansal 1 Ang Chen 1 Mosharaf Chowdhury 1\nAbstract\nMultimodal large language models (MLLMs) ex-\ntend the capabilities of large language models\n(LLMs) by combining heterogeneous model archi-\ntectures to handle diverse modalities like images\nand audio. However, this inherent heterogeneity\nin MLLM model structure and data types makes\nmakeshift extensions to existing LLM training\nframeworks unsuitable for efficient MLLM train-\ning, especially in distributed training.\nIn this paper, we present Cornstarch, an efficient\ndistributed MLLM training framework that con-\ntemplates MLLM’s unique characteristics in both\nmodel and data parallelization. Cornstarch in-\ntroduces frozen-aware pipeline parallelism and\nworkload-balanced context parallelism to improve\nMLLM training throughput. Our extensive evalu-\nation shows that Cornstarch outperforms state-of-\nthe-art solutions by 2.26× on average in terms of\nMLLM training throughput.\nCornstarch is an open-source project available on\nGithub 1.\n1. Introduction\nMultimodal large language models (MLLMs) aim to ex-\ntend LLMs’ reasoning capabilities to perform complex\ntasks across various data modalities, such as images and\naudio (Wang et al., 2024; Lin et al., 2024a;b; Chen et al.,\n2024b; Xu et al., 2021; Radford et al., 2023; Chu et al.,\n2024; AI, 2024; Chen et al., 2024a; Zhu et al., 2024; Zhang\net al., 2024; Tong et al., 2024; Liu et al., 2023; 2024a; Abdin\net al., 2024). While MLLMs can be trained from scratch\nlike traditional LLMs, they are more commonly constructed\nby integrating pretrained modality-specific encoders with\nlanguage models (Liu et al., 2024a; Zhao et al., 2024). Each\n1University of Michigan. Correspondence to: Insu Jang <insu-\njang@umich.edu>.\nProceedings of the 43 rd International Conference on Machine\nLearning, Seoul, South Korea. PMLR 306, 2026. Copyright 2026\nby the author(s).\n1https://github.com/cornstarch-org/Cornstarch\nmodality’s inp"
+  },
+  "title": "Efficient Distributed MLLM Training with Cornstarch",
+  "figure_table_pages": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    14,
+    15
+  ],
+  "captions": {
+    "3": [
+      "Figure 1. The impact of frozen status to the backward pass and the balance of pipeline stages. A VLM with Siglip (Encoder) and Llama-3.2 1b (LLM) is used. between pipeline stages breaks, leading to slower execution.",
+      "Figure 2. Balanced context parallelism optimized for LLMs. It is not applicable to MLLMs. sign is based on ring context parallelism (Liu et al., 2024b), which has proven to be inefficient in large scale training and"
+    ],
+    "4": [
+      "Figure 3. Two-step (inter-GPU and intra-GPU) workload balanced context parallelism. block can be computed by counting the number of colored blocks rowwise. In Figure 3a, for example, the workloads"
+    ],
+    "6": [
+      "Figure 4. Bitfield attention mask representation. 4.1. Implementation of Pipeline Stage Partitioning Cornstarch assigns each layer a per-layer cost from Sec- tion 3.1 and partitions the model into K contiguous pipeline"
+    ],
+    "7": [
+      "Table 1. Modality (LLM, vision, and audio) configurations. Model Arch. Model",
+      "Figure 5. End-to-end performance comparison of Cornstarch and baselines with various model configurations. vision encoder, audio encoder, and LLM, respectively (e.g., MLLM-SML combines a small vision encoder, a medium",
+      "Figure 5. When models are small enough (e.g., MLLM-SSS in Figure 5a), FSDP shows reasonably good performance. However, as model size increases, FSDP’s performance drops significantly due to intensive communication over-"
+    ],
+    "8": [
+      "Table 2. Model forward and backward execution time breakdown parallelized with and without frozen status awareness. Model Frozen",
+      "Table 2 presents the results. For brevity, we only show a few model configurations with encoders being colocated. Without frozen status-awareness, partitioning is done based on the assumption of all parameters being trainable, which",
+      "Table 3. Execution time of a single attention layer and entire LLM with 64k sequence length using various context parallelization policies. Time (ms)",
+      "Table 3 shows the results of a single attention layer and the entire LLM with various context parallelization policies. We only show the results of LLM-L, as the same patterns are observed in other model sizes. Cornstarch shows the"
+    ],
+    "9": [
+      "Figure 6. CU activity analysis with various context parallelization policies running a single attention layer of LLM-L. Each line represents one GPU.",
+      "Table 4. Cornstarch and DCP comparison using Lambda attention pattern. Time is in milliseconds. Seq length 32k",
+      "Table 4 shows the result of a single attention layer with lambda attention pattern. See Appendix F for other pat- terns’ result. With shorter sequence length, DCP shows better performance than Cornstarch. This is because Corn-",
+      "Table 5. End-to-end training time on Cornstarch and DCP. Seq Length Time (s)",
+      "Table 5 shows a full iteration time of Llama3-1b model (planning + 1 forward + 1 backward). DCP suffers from significant planning overhead to find the optimal compu- tation schedule. Cornstarch’s heuristic token assignment"
+    ],
+    "14": [
+      "Table 6 lists the supported models in Cornstarch at the time of writing. However, Cornstarch is not limited to these models; those in the table are just the ones we have tested.",
+      "Table 6. Supported models in Cornstarch. Modality Model Names LLM",
+      "Figure 7. Various attention masks used in MLLM training. C. Attention Patterns We use three different types of attention patterns in our evaluation. Figure 7 illustrates these patterns. Modality",
+      "Figure 8 shows context parallelism results with smaller se- quence lengths than 64k. Similar patterns as in Table 3 are observed. Intra-GPU balance balances workloads of long sequences across SMs within each GPU. While inter-GPU"
+    ],
+    "15": [
+      "Figure 8. Workload-balanced context parallelism with different sequence lengths.",
+      "Table 7. Model execution time with inter-GPU balancing + using multiple CUDA streams. Time (ms) Causal",
+      "Table 8. Causal. Seq length 32k 64k",
+      "Table 9. Causal blockwise. Seq length 32k 64k",
+      "Figure 9. CU activity analysis with inter-GPU balancing + multiple CUDA streams.",
+      "Table 10. Shared questions. Seq length 32k 64k"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "notes_status": "complete"
+}

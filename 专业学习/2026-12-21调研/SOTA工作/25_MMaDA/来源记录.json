@@ -1,0 +1,114 @@
+{
+  "number": 25,
+  "short_name": "MMaDA",
+  "source_id": 26,
+  "folder": "25_MMaDA",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "MMaDA，NeurIPS 2025。核验：官方 Main Conference Track、统一扩散、CoT 与 UniGRPO 确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/caa934a507a952698d54efb24845fc4b-Abstract-Conference.html",
+    "https://arxiv.org/abs/2505.15809"
+  ],
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2505.15809",
+    "file": "原文.pdf",
+    "pages": 37,
+    "bytes": 18257584,
+    "sha256": "40b39c820dc1e3d0c54d975c495eeda52c81bce7e70e0725dd75df70b02f9308",
+    "pdf_title": "MMaDA: Multimodal Large Diffusion Language Models",
+    "first_page": "MMaDA: Multimodal Large Diffusion Language Models\nLing Yang1,4∗†,\nYe Tian2∗,\nBowen Li2,\nXinchen Zhang3,\nKe Shen4,\nYunhai Tong2,\nMengdi Wang1\n1Princeton University\n2Peking University 3Tsinghua University 4ByteDance Seed\n∗Equal Contribution\nAbstract\nWe introduce MMaDA, a novel class of multimodal diffusion foundation models designed to achieve\nsuperior performance across diverse domains such as textual reasoning, multimodal understanding,\nand text-to-image generation. The approach is distinguished by three key innovations: (i) MMaDA\nadopts a unified diffusion architecture with a shared probabilistic formulation and a modality-\nagnostic design, eliminating the need for modality-specific components. This architecture ensures\nseamless integration and processing across different data types. (ii) We implement a mixed long\nchain-of-thought (CoT) fine-tuning strategy that curates a unified CoT format across modalities.\nBy aligning reasoning processes between textual and visual domains, this strategy facilitates cold-\nstart training for the final reinforcement learning (RL) stage, thereby enhancing the model’s ability\nto handle complex tasks from the outset. (iii) We propose UniGRPO, a unified policy-gradient-\nbased RL algorithm specifically tailored for diffusion foundation models. Utilizing diversified\nreward modeling, UniGRPO unifies post-training across both reasoning and generation tasks,\nensuring consistent performance improvements. Experimental results demonstrate that MMaDA-8B\nexhibits strong generalization capabilities as a unified multimodal foundation model. It surpasses\npowerful models like LLaMA-3-7B and Qwen2-7B in textual reasoning, outperforms Show-o\nand SEED-X in multimodal understanding, and excels over SDXL and Janus in text-to-image\ngeneration. These achievements highlight MMaDA ’s effectiveness in bridging the gap between\npretraining and post-training within unified diffusion architectures, providing a comprehensive\nframework for future research and devel"
+  },
+  "title": "MMaDA: Multimodal Large Diffusion Language Models",
+  "version_history": "Submission history From: Ling Yang [ view email ] [v1] Wed, 21 May 2025 17:59:05 UTC (23,479 KB) [v2] Thu, 25 Sep 2025 02:40:45 UTC (23,479 KB)",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "captions": {
+    "2": [
+      "Table 1 Specific design choices employed by different unified multimodal foundation model families, including their core loss functions. The next-token prediction loss is defined as LNTP = Exi [−log Pθ(xi | x<i)], representing the standard negative log-likelihood of generating the next token xi conditioned on its preceding context x<i. The training objective for continuous diffusion models is given by LDiff-cont = Et,x0∼q(x0),ϵ∼N (0,I),c"
+    ],
+    "3": [
+      "Figure 1 Qualitative comparison across three tasks (more results in section C and section D.). algorithm (UniGRPO) tailored for multimodal generation. This approach leverages diversified reward modeling to enhance the model’s ability to perform complex reasoning and maintain factual consistency in generation."
+    ],
+    "4": [
+      "Figure 2 An overview of MMaDA pipeline. generation modeling tasks. Unified Probabilistic Formulation for Pretraining Recent unified multimodal frameworks aim to"
+    ],
+    "9": [
+      "Table 2 Evaluation on Multimodal Understanding Benchmarks. Model POPE↑ MME↑"
+    ],
+    "10": [
+      "Table 3 Evaluation on Image Generation Benchmarks. Model Wise (Cultural)",
+      "Table 2 reports the multimodal understanding performance of our method on standard benchmarks, including POPE, MME, Flickr30k, VQAv2, GQA, and MMMU. For outputs from MMaDA that contain reasoning traces, we use the final answer as the prediction. Compared with dedicated understanding-only models such as LLaVA-v1.5, InstructBLIP, and Qwen-VL-Chat, our model achieves comparable or superior results across",
+      "Table 3 presents the evaluation results on text-to-image generation benchmarks. Our model achieves the highest performance in both CLIP Score and ImageReward across generation-only and unified models, attributed to the UniGRPO training stage with rewards explicitly aligned to these metrics. Furthermore, our method demonstrates superior compositionality and object counting capabilities on GenEval, benefiting from"
+    ],
+    "12": [
+      "Table 4 Evaluation on LLM Benchmarks. Model Arch MMLU",
+      "table 4 details the language modeling performance of MMaDA across a range of benchmarks, encompassing general tasks such as MMLU, ARC-C, and TruthfulQA, as well as mathematical tasks including GSM8K, MATH, and GPQA. Despite being trained on limited task-specific tokens and solely open-source text data, MMaDA achieves comparable performance compared to strong baselines such as Qwen2-7B and LLaMA3-8B"
+    ],
+    "14": [
+      "table 5, after Stage 1, our model still lags behind most baselines. In Stage 2, Mixed Long-CoT fine-tuning substantially enhances the model’s reasoning capabilities, particularly in mathematical and geometric domains. In Stage 3, UniGRPO further improves performance, allowing the model to achieve results comparable to state-of-the-art methods across various tasks, including mathematical reasoning, geometric problem-solving,",
+      "Figure 3 Comparison of different masking strate- gies on GSM8K reward trends during training. Effect of General Masking Strategy To evaluate the",
+      "Figure 4 Comparison of different random mask- ing strategies on GSM8K reward trends during training. Effect of Uniformly Random masking"
+    ],
+    "15": [
+      "Figure 5 Qualitative Illustration of Synergy Across Modalities.",
+      "Table 5 Ablations on Mixed Long-CoT fine-tuning and UniGRPO Model GSM8K MATH500",
+      "Figure 6 Key Performance Metrics Across Three Tasks. Throughout the joint training process, we observe a clear synergy across the three task categories—text generation,"
+    ],
+    "16": [
+      "Table 6 Generation performance of MMaDA under different denoising steps. * Metrics: CLIP Score for image generation and multimodal understanding, MMLU accuracy for text generation. Task Denoising Steps",
+      "Figure 7 Inpainting Task Extension. A notable advantage of diffusion-based models is their natu- ral ability to perform inpainting and extrapolation without requiring additional fine-tuning. This stems from the fact"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17
+  ],
+  "notes_status": "complete",
+  "additional_original_example_pages": [
+    11,
+    13,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ]
+}

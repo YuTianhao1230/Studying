@@ -1,0 +1,49 @@
+{
+  "paper": {
+    "n": 9,
+    "key": "CoCa",
+    "arxiv": "2205.01917",
+    "title": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
+    "venue": "TMLR 2022",
+    "year": 2022,
+    "group": "对齐、融合与生成预训练"
+  },
+  "queried_at": "2026-12-21T09:26:50.848750+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2205.01917",
+  "pdf_url": "https://arxiv.org/pdf/2205.01917",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
+  "citation_date": "2022/05/04",
+  "citation_pdf_url": "https://arxiv.org/pdf/2205.01917",
+  "citation_arxiv_id": "2205.01917",
+  "pdf_pages": 19,
+  "pdf_bytes": 4092626,
+  "pdf_sha256": "ebb8ecad1667502a8e016241b499b2479e296d59c7df06abdedb5cb51d26457b",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "",
+    "author": "",
+    "subject": "",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20220615001505Z",
+    "modDate": "D:20220615001505Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:41.824431+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=CoCa%3A+Contrastive+Captioners+are+Image-Text+Foundation+Models&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。",
+  "venue_verification": {
+    "venue": "Transactions on Machine Learning Research",
+    "date": "08/2022",
+    "evidence": "保存原文页眉 Published in Transactions on Machine Learning Research (08/2022)",
+    "source_url": "https://arxiv.org/pdf/2205.01917"
+  }
+}

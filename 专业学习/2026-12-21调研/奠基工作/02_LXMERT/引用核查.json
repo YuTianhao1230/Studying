@@ -1,0 +1,67 @@
+{
+  "url": "https://api.crossref.org/works?query.title=LXMERT%3A+Learning+Cross-Modality+Encoder+Representations+from+Transformers&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "queried_at": "2026-12-21T09:29:13.963602+00:00",
+  "status_code": 200,
+  "items": [
+    {
+      "title": [
+        "LXMERT: Learning Cross-Modality Encoder Representations from Transformers"
+      ],
+      "DOI": "10.18653/v1/d19-1514",
+      "is-referenced-by-count": 1645,
+      "published": {
+        "date-parts": [
+          [
+            2019
+          ]
+        ]
+      },
+      "publisher": "Association for Computational Linguistics",
+      "container-title": [
+        "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)"
+      ],
+      "type": "proceedings-article"
+    },
+    {
+      "title": [
+        "GEXMERT: Geometrically enhanced cross-modality encoder representations from transformers inspired by higher-order visual percepts"
+      ],
+      "DOI": "10.1016/j.patcog.2024.111047",
+      "is-referenced-by-count": 4,
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            2
+          ]
+        ]
+      },
+      "publisher": "Elsevier BV",
+      "container-title": [
+        "Pattern Recognition"
+      ],
+      "type": "journal-article"
+    },
+    {
+      "title": [
+        "GERT: Graph Encoder Representations from Transformers"
+      ],
+      "DOI": "10.1109/aicit62434.2024.10730028",
+      "is-referenced-by-count": 0,
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            20
+          ]
+        ]
+      },
+      "publisher": "IEEE",
+      "container-title": [
+        "2024 3rd International Conference on Artificial Intelligence and Computer Information Technology (AICIT)"
+      ],
+      "type": "proceedings-article"
+    }
+  ]
+}

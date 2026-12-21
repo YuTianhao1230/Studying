@@ -1,0 +1,85 @@
+{
+  "number": 26,
+  "short_name": "Bifrost-1",
+  "source_id": 27,
+  "folder": "26_Bifrost-1",
+  "venue": "NeurIPS 2025",
+  "status": "正式会刊",
+  "source_description": "Bifrost-1，NeurIPS 2025。核验：官方 Main Conference Track、patch 级 CLIP latent 与扩散桥接确认。 本文件保存作者公开 arXiv 版本，正式会刊信息来自前列官方记录；不声称与出版版逐字一致。",
+  "source_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/hash/651516f9bc689d5508285f0784c0d90b-Abstract-Conference.html",
+    "https://arxiv.org/abs/2508.05954"
+  ],
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2508.05954",
+    "file": "原文.pdf",
+    "pages": 19,
+    "bytes": 5002014,
+    "sha256": "4092ed2dbb232799172a8e257e7537a2eec19ee66ae176802b9c12b041337cbc",
+    "pdf_title": "Bifrost-1: Bridging Multimodal LLMs and Diffusion Models with Patch-level CLIP Latents",
+    "first_page": "Bifrost-1: Bridging Multimodal LLMs and Diffusion\nModels with Patch-level CLIP Latents\nHan Lin1\nJaemin Cho1\nAmir Zadeh2\nChuan Li2\nMohit Bansal1\n1UNC Chapel Hill\n2Lambda\nAbstract\nThere is growing interest in integrating high-fidelity visual synthesis capabilities\ninto large language models (LLMs) without compromising their strong reasoning\ncapabilities. Existing methods that directly train LLMs or bridge LLMs and\ndiffusion models usually suffer from costly training since the backbone LLMs have\nnot seen image representations during pretraining. We present BIFROST-1, a unified\nframework that bridges pretrained multimodal LLMs (MLLMs) and diffusion\nmodels using patch-level CLIP image embeddings as latent variables, which are\nnatively aligned with the MLLM’s CLIP visual encoder. These patch-level image\nembeddings are integrated into the diffusion model with a lightweight adaptation\nof its ControlNet. To retain the original multimodal reasoning capabilities of\nMLLMs, we equip the MLLM with a visual generation branch initialized from the\noriginal MLLM parameters when predicting the patch-level image embeddings. By\nseamlessly integrating pretrained MLLMs and diffusion models with patch-level\nCLIP latents, our framework enables high-fidelity controllable image generation\nwith significant training efficiency. Our experiments demonstrate that BIFROST-1\nachieves comparable or better performance than previous methods in terms of visual\nfidelity and multimodal understanding, with substantially lower compute during\ntraining. We also provide comprehensive ablation studies showing the effectiveness\nof our design choices. Project page: https://bifrost-1.github.io.\n1\nIntroduction\nHumans can naturally process and generate multimodal information such as language, vision, and\nsound. This ability stems from our integrated cognitive system capable of reasoning, organization, and\nexpression. Inspired by this, building a unified AI system that supports both multimodal understanding\nand gener"
+  },
+  "title": "Bifrost-1: Bridging Multimodal LLMs and Diffusion Models with Patch-level CLIP Latents",
+  "version_history": "Submission history From: Han Lin [ view email ] [v1] Fri, 8 Aug 2025 02:38:47 UTC (4,347 KB)",
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14
+  ],
+  "captions": {
+    "2": [
+      "Figure 1: Comparison of different approaches in using LLM for image generation. (a) Single architecture handling both text and image tokens into the LLM/MLLM. (b) Bridging LLM and Diffusion model with a 1D sequence (image tokens or text tokens). (c) BIFROST-1 (ours), which bridges MLLM with diffusion models with 2D image tokens aligned with MLLM embeddings."
+    ],
+    "4": [
+      "Figure 2: Overview of BIFROST-1. BIFROST-1 equips the backbone MLLM with a visual generation branch, which is a trainable copy of a pretrained MLLM parameters (i.e., QKV, MLP, normalization layers) and a newly added vision head (i.e., a linear layer). The visual generation branch outputs patch-level CLIP latents, which are then downsampled and reshaped into 2D (HxW), provided to"
+    ],
+    "5": [
+      "Figure 3: Attention mask. X-axis is input and Y-axis is output. Latent ControlNet. To effectively guide diffusion"
+    ],
+    "6": [
+      "Table 1: Comparison of different architectures for bridging LLMs and diffusion models in image generation on ImageNet 256×256. Method FID↓"
+    ],
+    "7": [
+      "Table 1, 2D learnable query tokens hurt performance in all 4 metrics, indicating that learning to align representations between MLLM and diffusion from scratch requires much more computation than our patch-level CLIP latent. Patch-level CLIP latents vs. VAE latents.",
+      "Table 1, using VAE features significantly slows down learning. Additionally, this highlights that by leveraging a pretrained diffusion model as the image renderer, BIFROST-1 effectively reduces the burden on the MLLM side to directly generate high-quality images. MLLM’s native visual encoder vs. non-aligned external visual encoder.",
+      "Table 1, our latent ControlNet achieves better image generation quality (FID, sFID, IS), demonstrating its superior efficiency and effectiveness. 5.2 Image Reconstruction with Patch-level CLIP Latent"
+    ],
+    "8": [
+      "Figure 4: Image reconstruction scores with different numbers of 2D CLIP latent tokens used within BIFROST-1 on ImageNet for around one training epoch (∼26K steps). Results indicate that using more tokens achieves better data efficiency. Real Image",
+      "Figure 5: Visual samples for image reconstruction with different numbers of patch-level CLIP tokens generated from MLLM. The Latent ControlNet models with varying numbers of tokens are trained for only 1 epoch on the ImageNet training split. Scaling the number of CLIP latent tokens."
+    ],
+    "9": [
+      "Figure 6: Image reconstruction results. Latent ControlNet in BIFROST-1 is only trained on ImageNet training split for 3 epochs.",
+      "Table 2: Comparison with state-of-the-art methods on multimodal understanding benchmarks. Method Base (M)LLM MME-P↑"
+    ],
+    "10": [
+      "Table 3: Comparison with state-of-the-art methods on multimodal generation benchmarks. Method Base (M)LLM Train Steps×B.S.",
+      "Figure 7: Qualitative comparision with state-of-the-art methods for image generation on MJHQ30k [35] benchmark. 5.4"
+    ],
+    "11": [
+      "Table 4: Inference clock time and image generation quality with different VLM decoding steps. # Decoding Steps 64 (default) 32"
+    ],
+    "14": [
+      "Figure 8: Visualization examples from MJHQ30k dataset. 14"
+    ]
+  },
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "notes_status": "complete"
+}

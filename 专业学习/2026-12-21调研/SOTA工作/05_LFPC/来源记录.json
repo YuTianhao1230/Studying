@@ -1,0 +1,88 @@
+{
+  "number": 5,
+  "short_name": "LFPC",
+  "source_id": 6,
+  "folder": "05_LFPC",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "LFPC，CVPR 2026，25938—25947。核验：CVF 主会记录确认；进一步读取 information gap 与 crop 替换分析。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.html",
+    "https://arxiv.org/html/2603.27494v1"
+  ],
+  "title": "Learning to Focus and Precise Cropping:A Reinforcement Learning Framework with Information Gaps and Grounding Loss for MLLMs",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 10,
+    "bytes": 2573351,
+    "sha256": "fcf0080911a4175570b0c04a24ee78ae90462a696afec1d5a6a4d99e18eb608c",
+    "pdf_title": "Learning to Focus and Precise Cropping:A Reinforcement Learning Framework with Information Gaps and Grounding Loss for MLLMs",
+    "first_page": "Learning to Focus and Precise Cropping: A Reinforcement Learning\nFramework with Information Gaps and Grounding Loss for MLLMs\nXuanpu Zhao1,2\nZhentao Tan3\nDianmo Sheng1,2\nTianxiang Chen1,2\nYao Liu3\nYue Wu3\nTao Gong1,2* Qi Chu1,2\nNenghai Yu1,2\n1School of Cyber Science and Technology, University of Science and Technology of China\n2Anhui Province Key Laboratory of Digital Security\n3Independent Researcher\nzhaoxuanpu@mail.ustc.edu.cn\nzhentaotan5@gmail.com\ntgong@ustc.edu.cn\nAbstract\nTo enhance the perception and reasoning capabilities\nof multimodal large language models in complex visual\nscenes, recent research has introduced agent-based work-\nflows. In these works, MLLMs autonomously utilize image\ncropping tool to analyze regions of interest for question an-\nswering. While existing training strategies, such as those\nemploying supervised fine-tuning and reinforcement learn-\ning, have made significant progress, our empirical analy-\nsis reveals a key limitation. We demonstrate the model’s\nstrong reliance on global input and its weak dependence on\nthe details within the cropped region. To address this is-\nsue, we propose a novel two-stage reinforcement learning\nframework that does not require trajectory supervision. In\nthe first stage, we introduce the “Information Gap” mech-\nanism by adjusting the granularity of the global image.\nThis mechanism trains the model to answer questions by\nfocusing on cropped key regions, driven by the informa-\ntion gain these regions provide. The second stage further\nenhances cropping precision by incorporating a ground-\ning loss, using a small number of bounding box annota-\ntions. Experiments show that our method significantly en-\nhances the model’s attention to cropped regions, enabling it\nto achieve state-of-the-art performance on high-resolution\nvisual question-answering benchmarks. Our method pro-\nvides a more efficient approach for perceiving and reason-\ning fine-grained details in MLLMs. Code is available at:\nhttps://github.com/XuanPu-Z/LF"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Zhao_Learning_to_Focus_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 7,
+    "bytes": 12406643,
+    "sha256": "d1282f4a2fb214266b4056a577c7e3633533520ce7031fe0896ab32f1ac58b7f",
+    "pdf_title": "",
+    "first_page": "Learning to Focus and Precise Cropping: A Reinforcement Learning\nFramework with Information Gaps and Grounding Loss for MLLMs\nSupplementary Material\n8. Training Dynamics Analysis\nIn this section, we visualize and analyze evolution of several\nkey metrics during the ﬁrst and second stages of training.\n8.1. Stage-I\nTo analyze the model’s behavior during the ﬁrst stage of\ntraining, we present the evolution of four key metrics for\nboth the BaseLine and our Stage-I Model with Info Gap in\nFigure 5. These metrics are: the total reward, the number\nof tool calls (Tool Call Num), the Intersection over Union\n(IoU) of predicted crop regions with ground truth, and the\noverlap ratio (Overlap), which measures the proportion of\nground-truth region covered by the model’s predicted crops.\nReward. As shown in the ‘Reward’ plots, the BaseLine\nmodel (Figure 5 (a)) exhibits a faster initial increase in re-\nward. We attribute this to uncompressed images in its train-\ning set, which present a simpler learning task. Critically,\nboth models eventually converge to a similar reward level.\nThis demonstrates that the introduction of the information\ngap compels Stage-I to achieve a comparable performance\nlevel on more challenging (compressed) data, demonstrat-\ning the model’s effective utilization of the crop.\nTool Calls. The ‘Tool Call Num’ for both models increases\nrapidly and then stabilizes.\nNotably, the Stage-I Model\n(Figure 5 (b)) converges to a higher number of tool calls.\nWe hypothesize this is because the compressed input image\nnecessitates more exploratory crops to gather sufﬁcient in-\nformation to answer the question. This behavior conﬁrms\nthat the Stage-I Model learns to actively utilize the tool to\nattend to relevant image regions.\nIoU. The ‘IoU’ metric, which evaluates the precision of the\ncropped regions, shows no signiﬁcant improvement for ei-\nther model throughout the training process. This suggests\nthat without an explicit grounding reward, the model is not\nincentivized to reﬁne "
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "2": [
+      "Figure 1. Reasoning example for RL-based methods. In example (a), the model crops the region correctly but still fails to answer the color of the logo. While in example (b), the model confuses the sign with a telephone booth even after zooming in. ior indicates that the model is often performing a perfunc- tory tool call for cropping, rather than genuinely leveraging"
+    ],
+    "3": [
+      "Figure 2. Testing pipeline of agentic-based MLLMs. 1) Ground Truth Cropped Region: Replacing the bound- ing boxes predicted by MLLM with ground truth bounding boxes creates a “perfect” high-resolution cropped region."
+    ],
+    "4": [
+      "Table 1. Evaluation results with different cropped region settings. on the cropped region, we downsample the full input image to a maximum of 1,024 tokens, while the cropped region are still extracted from the original, high-resolution image."
+    ],
+    "5": [
+      "Figure 3. Framework of the proposed two-stage training method. answer can be derived from it, thereby highlighting its im- portance. However, a critical challenge arises from the in- formation balance in the complete image. If the complete"
+    ],
+    "6": [
+      "Figure 4. Training data distribution in Stage-I 5. Experiment 5.1. Setups Training Details. We train Qwen2.5-VL-7B-Instruct on 8"
+    ],
+    "7": [
+      "Table 2. Comparison with other models. Our method achieves SOTA performance on HR-Bench 8K, HR-Bench 4K and V ∗benchmarks. this, we imposed an upper limit of 12 dialogue turns. If the model reached this maximum turn count without producing a final answer, we classified the attempt as incorrect."
+    ],
+    "8": [
+      "Table 3. Effectiveness of two-stage training strategy. The best result is indicated in bold. Model HR-Bench 8k HR-Bench 4k",
+      "Table 4. Effectiveness of different designs on the second training stage. Original Data means training the model with the data from the same source used in the first stage. VP Data denotes the VisualProb datasets. The setting of VP Data & L1 Reward is denoted as Stage-II. Model HR-Bench 8k",
+      "Table 5. Acc delta of replacing the cropped images with ground truth or random noise on the three benchmarks. most challenging benchmark test, HR-Bench 8k. Effect of L1 Reward. While using VisualProb data can",
+      "Table 6. Our method processes complete images with a maximum of 1,024 visual tokens, whereas the others utilize up to 16,384. tokens). Due to the significantly smaller number of visual tokens, our method also demonstrates a substantial advan-"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

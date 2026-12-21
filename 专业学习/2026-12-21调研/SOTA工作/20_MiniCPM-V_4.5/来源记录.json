@@ -1,0 +1,77 @@
+{
+  "number": 20,
+  "short_name": "MiniCPM-V_4.5",
+  "source_id": 21,
+  "folder": "20_MiniCPM-V_4.5",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "MiniCPM-V 4.5，CVPR 2026，11704—11715。核验：CVF 主会记录、3D-Resampler 与 VideoMME 比较数字确认。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.html"
+  ],
+  "title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and Training Recipe",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 12,
+    "bytes": 2450992,
+    "sha256": "4fbd859a997731c4720c243b53424508793414d196f90a4aa57bb3c3d52ddb84",
+    "pdf_title": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and Training Recipe",
+    "first_page": "MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data and Training\nRecipes\nTianyu Yu 1\nZefan Wang 1\nChongyi Wang 2\nFuwei Huang 2\nWenshuo Ma 2\nZhihui He 2\nTianchi Cai 2\nWeize Chen 1\nYuxiang Huang 1\nRanchi Zhao 2\nBokai Xu 2\nJunbo Cui 2\nYingjing Xu 2\nLiqing Ruan 2\nLuoyuan Zhang 2\nHanyu Liu 2\nJingkun Tang 2\nHongyuan Liu 2\nQining Guo 2\nWenhao Hu 2\nBingxiang He 1\nJie Zhou 2\nJie Cai 2\nJi Qi 2\nZonghao Guo 2\nChi Chen 2\nGuoyang Zeng 2\nYuxuan Li 1\nGanqu Cui 4\nNing Ding 1\nXu Han 1\nYuan Yao 1,3*\nZhiyuan Liu 1∗\nMaosong Sun 1∗\n1 Tsinghua University\n2 ModelBest\n3 Shanghai Qi Zhi Institute\n4 Shanghai AI Laboratory\nyiranytianyu@gmail.com\nyaoyuanthu@gmail.com\nMiniCPM-V 4.5 Code and Model\nAbstract\nMultimodal Large Language Models (MLLMs) are under-\ngoing rapid progress and represent the frontier of AI de-\nvelopment. However, their training and inference efficiency\nhave emerged as a core bottleneck in making MLLMs more\naccessible and scalable.\nTo address the challenges, we\npresent MiniCPM-V 4.5, an 8B parameter model designed\nfor high efficiency and strong performance. We introduce\nthree core improvements in model architecture, data strat-\negy and training method: a unified 3D-Resampler model\narchitecture for highly compact encoding over images and\nvideos, a unified learning paradigm for document knowl-\nedge and text recognition without heavy data engineer-\ning, and a hybrid reinforcement learning strategy for pro-\nficiency in both short and long reasoning modes. Compre-\nhensive experimental results in OpenCompass evaluation\nshow that MiniCPM-V 4.5 surpasses widely used propri-\netary models such as GPT-4o-latest, and significantly larger\nopen-source models such as Qwen2.5-VL 72B. Notably, the\nstrong performance is achieved with remarkable efficiency.\nFor example, on the widely adopted VideoMME benchmark,\nMiniCPM-V 4.5 surpasses Qwen2.5-VL 7B by +2.8, using\njust 46.7% GPU memory and 8.7% inference time.\n1. Introduction\nMultimodal Large Language Models (MLLMs) [1–3, 5, 12,\n19, 20,"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Yu_MiniCPM-V_4.5_Cooking_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 4,
+    "bytes": 3943329,
+    "sha256": "7ac4f1462be6873e0299de4126173f93a815f4790c0317f1618c1a15d5d1ccce",
+    "pdf_title": "",
+    "first_page": "MiniCPM-V 4.5: Cooking Efﬁcient MLLMs via Architecture, Data and Training\nRecipes\nSupplementary Material\nA. Implementation Details\nDuring GRPO training, each batch consists of 128 prompts\nwith 8 responses each, and a max response length of 8192\ntokens to support detailed reasoning. Rollouts use a tem-\nperature of 1.0, with 50% of prompts assigned to long rea-\nsoning mode. We remove the thinking process of long rea-\nsoning rollouts before pass them to the reward model to\novercome the out-of-distribution problem, since the reward\nmodel has not been trained on long reasoning samples. We\nuse a ﬁxed learning rate of 1 ⇥10−6 throughout RL. In\nthe RLAIF-V [96] stage, we use a global batch size of 256,\nlearning rate of 1 ⇥10−6, and β = 0.1 for 400 steps.\nB. Training Data\nB.1. Pre-training Data\nThe summarization of out pre-training data is shown in Ta-\nble 7.\nImage Caption Data. We combine large-scale public\ndatasets (LAION-2B [70], COYO [8], etc.) with curated\nChinese image-text pairs crawled from the web. We ﬁlter\nout low-resolution images and remove irrelevant image-text\npairs with CLIP [67]. To enrich alt-text descriptions, we\nemploy a Capsfusion-based [95] re-captioning process on a\nsubset to generate ﬂuent and factually complete captions. In\nthis way, we formulate the valuable world knowledge in raw\ncaptions into more ﬂuent natural language. We employ an\nMLLM to tag images with concept labels and ensure a bal-\nanced distribution across languages and long-tail concepts.\nImage-Text Interleaved Data. Sourced from Common\nCrawl [1], OmniCorpus [43] and MINT-1T [2], image-text\ninterleaved data is crucial for in-context learning and multi-\nimage understanding capabilities. We apply ﬁltering to en-\nsure quality, removing samples with broken images or im-\nbalanced image-text ratios. We further use relevance ﬁl-\ntering to ensure meaningful multimodal associations, and\nemploy knowledge density ﬁltering to select a high-quality\nsubset for the ﬁnal decay phase of pre-training.\nOCR "
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    3,
+    4,
+    7,
+    8
+  ],
+  "captions": {
+    "3": [
+      "Figure 1. An overview of the MiniCPM-V 4.5 architecture. The model processes diverse visual inputs, such as high-resolution images and high-frame-rate videos. After the image partitioning and video packing processes, these inputs are encoded by a visual encoder and then fed into the unified 3D-Resampler. This module efficiently compresses both image and video features into a compact token sequence (achieving up to 16× compression rate for images and an additional 6× for videos), which is then processed by the LLM decoder. The"
+    ],
+    "4": [
+      "Figure 2. Unified learning paradigm for document knowledge and OCR via dynamic visual corruption. We create a spectrum of training tasks through varied corruption levels: low corruption preserves readability to learn robust OCR, high corruption forces the model to perform contextual inference, and moderate corruption requires integrated inference from visual clues and context. Parser output on the right side shows that the external parser incorrectly put captions before corresponding images, making them invisible when the model is"
+    ],
+    "7": [
+      "Table 1. Single-image understanding evaluation results across diverse vision-language benchmarks. The best performance is marked in bold.",
+      "Table 2. Multi-image and video understanding evaluation results across diverse vision-language benchmarks. The best performance is marked in bold. Benchmark abbreviations: V-MME = Video- MME (without subtitles). ∗We evaluate officially released check-",
+      "Figure 3, combining both rule-based and probability-based rewards (VR + PR) consistently and substantially outper- forms the rule-only approach, while also yielding stable training patterns with respect to response length and en-"
+    ],
+    "8": [
+      "Table 3. Inference efficiency on 8 A100 GPUs. Best results are marked in bold. Training Eval with Long Reasoning",
+      "Table 4. Ablation of hybrid reinforcement learning. We report RL training token cost and performance on OpenCompass. 100 200",
+      "Figure 3. Ablation results of adding probability-based reward. We report OpenCompass scores, response length and entropy on dif- ferent training steps. Method",
+      "Table 5. Ablation of unified learning paradigm. We report results on knowledge-intensive, document understanding, and text recog- nition benchmarks. a meaningful learning signal for the general reasoning data",
+      "Table 6. Ablation of the 3D-Resampler. We report scores on VideoMME. w/ sub: using subtitles during evaluation; w/o sub:"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}

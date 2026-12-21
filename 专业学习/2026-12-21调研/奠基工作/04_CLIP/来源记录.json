@@ -1,0 +1,43 @@
+{
+  "paper": {
+    "n": 4,
+    "key": "CLIP",
+    "arxiv": "2103.00020",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "venue": "ICML 2021",
+    "year": 2021,
+    "group": "对比学习与无检测器预训练"
+  },
+  "queried_at": "2026-12-21T09:26:50.518987+00:00",
+  "arxiv_url": "https://arxiv.org/abs/2103.00020",
+  "pdf_url": "https://arxiv.org/pdf/2103.00020",
+  "version_note": "下载时arXiv提供的作者公开完整版本；不是自动认定为出版社排版版。",
+  "citation_count": null,
+  "citation_status": "本次Crossref前三条结果未取得标题与初稿/正式会刊年份匹配的计数；计数留空，不代表0次引用。",
+  "arxiv_http_status": 200,
+  "citation_title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "citation_date": "2021/02/26",
+  "citation_pdf_url": "https://arxiv.org/pdf/2103.00020",
+  "citation_arxiv_id": "2103.00020",
+  "pdf_pages": 48,
+  "pdf_bytes": 6813639,
+  "pdf_sha256": "6478b6e571a7d6fcd846d8ef77bfd60c285f1986abb8f475eedc43de403074f5",
+  "pdf_metadata": {
+    "format": "PDF 1.5",
+    "title": "Learning Transferable Visual Models From Natural Language Supervision",
+    "author": "Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, Ilya Sutskever",
+    "subject": "Proceedings of the International Conference on Machine Learning 2020",
+    "keywords": "",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.21",
+    "creationDate": "D:20210302022406Z",
+    "modDate": "D:20210302022406Z",
+    "trapped": "",
+    "encryption": null
+  },
+  "citation_query_date": "2026-12-21T09:29:19.134317+00:00",
+  "citation_source": "Crossref REST API / is-referenced-by-count",
+  "citation_query_url": "https://api.crossref.org/works?query.title=Learning+Transferable+Visual+Models+From+Natural+Language+Supervision&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+  "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+}

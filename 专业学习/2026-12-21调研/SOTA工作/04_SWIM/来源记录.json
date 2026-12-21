@@ -1,0 +1,94 @@
+{
+  "number": 4,
+  "short_name": "SWIM",
+  "source_id": 5,
+  "folder": "04_SWIM",
+  "venue": "CVPR 2026",
+  "status": "正式会刊",
+  "source_description": "SWIM，CVPR 2026，36814—36827。核验：CVF 主会记录确认；进一步读取 arXiv 方法与分析。",
+  "source_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_See_What_I_Mean_Aligning_Vision_and_Language_Representations_for_CVPR_2026_paper.html",
+    "https://arxiv.org/html/2605.18018v1"
+  ],
+  "title": "See What I Mean: Aligning Vision and Language Representations for Video Fine-grained Object Understanding",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_See_What_I_Mean_Aligning_Vision_and_Language_Representations_for_CVPR_2026_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_See_What_I_Mean_Aligning_Vision_and_Language_Representations_for_CVPR_2026_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 14,
+    "bytes": 3069692,
+    "sha256": "7b855ccd6769012ea304972226259cc6cd979b671ec65ae588abe0e945f1933b",
+    "pdf_title": "See What I Mean: Aligning Vision and Language Representations for Video Fine-grained Object Understanding",
+    "first_page": "See What I Mean: Aligning Vision and Language Representations\nfor Video Fine-grained Object Understanding\nBoyuan Sun1,2\nBowen Yin1,2\nYuanming Li2\nXihan Wei2\nQibin Hou1,3*\n1VCIP, CS, Nankai University\n2Tongyi Lab, Alibaba Group\n3NKIARI, Shenzhen Futian\nAbstract\nWe present SWIM (See What I Mean), a novel training\nstrategy that aligns vision and language representations to\nenable fine-grained object understanding solely from tex-\ntual prompts. Unlike existing approaches that require ex-\nplicit visual prompts, such as masks or points, SWIM lever-\nages mask supervision only during training to guide cross-\nmodal attention, allowing the model to automatically at-\ntend to the user-specified object at inference. Our cross-\nattention analysis of pretrained multimodal large language\nmodels (MLLMs) reveals a systematic discrepancy: At-\ntribute words produce sharp, localized activations in the\nvisual modality, whereas object nouns yield diffuse and\nscattered patterns due to semantic reference bias and dis-\ntributed high-level representations.\nTo address this mis-\nalignment, we construct NL-Refer, an enriched dataset,\nin which each object mask is paired with a precise natu-\nral language referring expression. SWIM extracts multi-\nlayer cross-attention maps from object nouns and enforces\nspatial consistency with ground-truth masks. Experimen-\ntal results demonstrate that SWIM substantially improves\ntext–visual alignment and achieves superior performance\nover visual-prompt-based methods on fine-grained object\nunderstanding benchmarks. The code and data are avail-\nable at https://github.com/HumanMLLM/SWIM.\n1. Introduction\nWith the rapid development of large language models [48,\n78, 79], multimodal large language models (MLLMs) [1,\n62, 70, 75, 109] that can jointly reason over visual\nand textual modalities have recently achieved remarkable\nprogress. Benefiting from large-scale pretraining on mas-\nsive multimodal datasets [28, 37, 45, 105], general-purpose\nMLLMs [38, 60, 112] have demo"
+  },
+  "supplement": {
+    "url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Sun_See_What_I_CVPR_2026_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 1,
+    "bytes": 152716,
+    "sha256": "8740c4ad816d9203416de840d6a4445a6848581a1ef305df36ee0dcab21a5bd9",
+    "pdf_title": "",
+    "first_page": "Table 7. GamePoint@K comparison.\nMethod\nGamePoint@K-1 GamePoint@K-5 GamePoint@K-10 GamePoint@K-50 GamePoint@K-100\nQwen2.5-VL-7B\n0.330\n0.328\n0.331\n0.330\n0.329\nSWIM\n0.373\n0.375\n0.374\n0.373\n0.374\nAppendix\nA. Benchmarks\nFor completeness, we provide detailed descriptions of the\ngeneral benchmarks used in the main paper.\nActivityNet-QA [3] is a large-scale video question\nanswering benchmark constructed from the ActivityNet\ndataset. It contains human-annotated question–answer pairs\nfocusing on action-related content, with an average video\nduration of about 2 minutes. The questions are designed\nto require understanding of dynamic scenes and temporal\nsequences rather than static visual cues.\nVideoMME [20] collects videos from a wide range\nof domains, including sports, documentaries, instructional\ncontent, and entertainment. Video durations vary from min-\nutes to hours, making it one of the most comprehensive and\nchallenging benchmarks for holistic video understanding.\nThe diversity in topic, style, and duration tests a model’s\nability to handle long-context reasoning and adapt to varied\nvisual–text scenarios.\nMVBench [35] is a multi-choice video understand-\ning benchmark comprising 20 distinct tasks.\nEach task\npresents a multiple-choice question targeting temporal com-\nprehension, covering scenarios such as event ordering,\ncause–effect reasoning, motion tracking, and activity pre-\ndiction. These tasks require sophisticated temporal reason-\ning and understanding of dynamic content that cannot be\nsolved by analyzing a single frame, thereby evaluating a\nmodel’s capability to integrate information across time.\nTogether, these benchmarks provide a diverse evalua-\ntion landscape: ActivityNet-QA and VideoMME empha-\nsize broad video understanding with varying domain cover-\nage and length, whereas MVBench focuses on fine-grained\ntemporal reasoning across multiple types of challenges.\nB. More Experimental Analysis\nB.1. GamePoint@K\nWe further evaluate retrieval accuracy using Game-\nPoi"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    14
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. Pattern comparison between classical fine-grained model and SWIM. Our SWIM extracts object from pure natural language, requiring no visual prompt or any extra modules. grained object understanding abilities.",
+      "Fig. 1(a). While these approaches can successfully identify target objects through explicit visual cues, their complex designs depend on extra visual inputs, increase complex- ity, and diverge from the way users most naturally interact"
+    ],
+    "2": [
+      "Figure 2. Visual comparisons of cross-attention maps for object nouns and attribute words between Qwen2.5-VL [2] and SWIM. The attribute words tied with low-level texture exhibit sharp and localized attention over correct regions, whereas the object nouns corresponding to high-level semantic concepts result in diffuse activations. This discrepancy motivates our explicit supervision strategy in SWIM. is a direct indicator of multimodal interaction [16, 54, 83],"
+    ],
+    "3": [
+      "Figure 3. Training pipeline of SWIM. Explicitly supervision is applied on cross-attention between object noun and visual tokens, enable accurate fine-grained object grounding from pure neutral text prompts at inference without any extra visual prompt. LLMs [11, 18, 22, 42, 46, 61] to tackle a wide range of tasks [30, 69, 107]. Beyond image-based approaches [40,"
+    ],
+    "5": [
+      "Table 1. Performance comparisons on fine-grained VideoRefer-Bench-D and VideoRefer-Bench-Q. The best results are bold and the second-best results are underlined. VideoRefer-Bench-Q VideoRefer-Bench-D",
+      "Table 2. Performance comparisons on general video benchmarks. Method MVBench VideoMME ActivityNet VideoLLaMA2 [12]"
+    ],
+    "6": [
+      "Table 3. Ablation study of attention layer selection among different layer number and layer index. Layer Number Layer Index VideoRefer-D",
+      "Table 4. Ablation study of attention layer fusion methods on VideoRefer-Bench-D. Prod. denotes element-wise product. Fusion",
+      "Table 5. Ablation study of attention loss function used in SWIM on VideoRefer-Bench-D. Loss Subject"
+    ],
+    "7": [
+      "Figure 4. Scalablity of SWIM. The performance of SWIM scales consistently with the increase in data scale. 4.3.2. Effect of Attention Layer Fusion We further study how attention maps extracted from multi-",
+      "Tab. 5, compared to alternatives such as mIoU, Focal, and Dice losses, binary cross-entropy (BCE) consistently yields superior overall performance. This advantage can be at- tributed to the sparsity inherent in attention maps extracted",
+      "Table 6. GamePoint@P between Qwen2.5-VL and SWIM. This metric measures the visual region with the highest cross-attention score falls within the specified object mask. Method"
+    ],
+    "8": [
+      "table in the video. The biscuit is a round, flat piece of bread with a light, soft texture. It is placed on a wooden tray and appears to be freshly baked, as it has a golden-brown crust and a lighter,",
+      "Figure 5. Qualitative comparisons between SWIM and Qwen2.5-VL [2]. suggests SWIM achieves sharper and more focused atten- tion peaks on the target object, raising coverage across all top-P settings, and overcoming the diffuse attention pat-",
+      "Fig. 5 indicates that SWIM’s outputs align more closely with the objects mentioned in the prompts. AP AUC",
+      "Figure 6. Quantitative comparison of fine-grained text–visual alignment metrics. Evaluation includes AP, AUC, NSS, and Pre- cision. SWIM consistently outperforms the Qwen2.5-VL baseline"
+    ],
+    "14": [
+      "Table 7. GamePoint@K comparison. Method GamePoint@K-1 GamePoint@K-5 GamePoint@K-10 GamePoint@K-50 GamePoint@K-100 Qwen2.5-VL-7B",
+      "Table 8. Performance comparisons on VideoRefer-Bench-D. ∗de- notes incorporating synonym-based noise. VideoRefer-Bench-D Method"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    1
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    14
+  ],
+  "notes_status": "complete"
+}

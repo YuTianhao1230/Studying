@@ -1,0 +1,109 @@
+{
+  "number": 27,
+  "short_name": "Scaling_Laws",
+  "source_id": 28,
+  "folder": "27_Scaling_Laws",
+  "venue": "arXiv；作者声明 NeurIPS 2026 spotlight，官方未复核",
+  "status": "前沿候选",
+  "source_description": "Scaling Laws for Multimodal Data Mixtures，arXiv 2610.14423，v4。核验：方法摘要与作者 NeurIPS 2026 spotlight 声明确认；官方录用未完成复核。",
+  "source_urls": [
+    "https://arxiv.org/abs/2610.14423"
+  ],
+  "title": "Scaling Laws for Multimodal Data Mixtures",
+  "version_history": "Submission history From: Ayush Kumar Tarun [ view email ] [v1] Sat, 10 Oct 2026 00:42:37 UTC (1,389 KB) [v2] Tue, 3 Nov 2026 15:28:11 UTC (1,396 KB) [v3] Sun, 8 Nov 2026 00:42:27 UTC (1,388 KB) [v4] Sun, 6 Dec 2026 08:02:58 UTC (1,388 KB)",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2610.14423v4",
+    "file": "原文.pdf",
+    "pages": 27,
+    "bytes": 1626678,
+    "sha256": "8acbb06d1769a17767cf687f2799e878f919b45c3618a1491352d1bfacdb2231",
+    "pdf_title": "Scaling Laws for Multimodal Data Mixtures",
+    "first_page": "Scaling Laws for Multimodal Data Mixtures\nAditi Khandelwal1,∗,†\nAyush K. Tarun2,∗,†\nYixuan Xu3\nImanol Schlag3\nGolnoosh Farnadi1\nSiva Reddy1\nLuke Zettlemoyer4\nAntoine Bosselut2\n1MILA - Quebec AI Institute, McGill University\n2EPFL\n3ETH\n4University of Washington\nAbstract\nFrontier AI systems are increasingly natively multimodal, jointly pretrained on\nmultiple modalities, such as text, vision, and audio. However, the scientific under-\nstanding of the multimodal data mixtures used to pretrain these systems — how\nmuch of each modality to mix, and at what potential interference cost to the others\n— is largely absent or gatekept. In this work, we derive data mixing scaling laws\nfor three modalities: text, vision, and audio. Multimodal Large Language Models\n(MLLMs) increasingly adopt Mixture-of-Experts (MoE) architectures, as MoEs\nscale efficiently and partially limit cross-modal interference. We therefore use\nMoEs to conduct 268 experiments ranging from 457M to 8.3B parameters, on up to\n150 billion tokens. Our work leads to multiple actionable insights into multimodal\ndata mixing for training MLLMs. First, compute optima are modality-specific:\naudio modality is model-heavy, favoring scaling parameters over tokens, while\ntext and vision require balanced scaling of model size and data. Second, repeating\nvision or audio data beyond 2x yields negligible benefits. Finally, cross-modal\ninteractions are highly asymmetric: vision strongly interferes with audio, whereas\naudio’s interference with learning text and vision is negligible. Overall, we provide\na principled foundation for understanding the multimodal data mixtures needed to\ntrain frontier MLLMs.\n1\nIntroduction\nFrontier AI systems are increasingly natively multimodal [15, 47, 43, 39]. Yet details of how these\nsystems are trained remain largely opaque, kept behind closed doors as trade secrets. Public scaling\nrecipes [25, 19] are therefore often insufficient for practitioners training multimodal systems, where\npretraining int"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    2,
+    3,
+    7,
+    8,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "captions": {
+    "2": [
+      "Figure 1: Predicted loss curves and observed values for OOD training scales and regimes: (i) Val Scratch: a 12.6B-A3.8B MoE trained for 200B tokens (185B text, 7.5B vision, 7.5B audio); (ii) Val non-text-heavy CPT: continual pretraining (CPT) of a text-only 8.3B-A2.6B MoE on 50B tokens (10B text, 20B (unique 10B×2) each vision and audio); and (iii) Val text-heavy CPT: CPT of text-only"
+    ],
+    "3": [
+      "Figure 2: Validation loss as a function of model size for text+vision (left) and text+audio (right) training at 100B total tokens, averaged across modality-specific evaluation sets. Solid curves cor- respond to training with 5B–25B unique non-text tokens; dashed purple curves repeat 5B unique tokens 2–5 times. At every model scale, repeating data 5× underperforms training on roughly 15B"
+    ],
+    "7": [
+      "Table 1 reports the irreducible loss Em, the fitted scaling exponents (αm, βm), and the induced compute-optimal exponents (a = βm/(αm + βm), b = αm/(αm + βm)), assuming C ∝N × D, Nopt ∝Ca and Dopt ∝Cb). Vision has the highest scaling exponents in our setup, with αvis = 0.50 and βvis = 0.51 — both about 50% above the corresponding text values (αtext = βtext = 0.34) and",
+      "Table 1: Fitted scaling-law exponents for each modality in comparison to prior art: Chinchilla [19] and TGL [59] for text, NMM [53] for vision, and SODA [36] for audio. We report the irreducible loss Em, the scaling exponents αm, βm, and the induced compute-optimal exponents a, b. Modality / Reference"
+    ],
+    "8": [
+      "Figure 3: (Left) Cross-Modal Transfer Matrix of directional log-transfer coefficients vk→m; positive values (blue) indicate synergistic transfer and negative values (red) indicate interference. (Middle, Right) Marginal worth of each successive epoch for audio and vision, expressed as a fraction of one unique-data epoch. Repetition beyond two epochs yields steeply diminishing returns: by the third"
+    ],
+    "18": [
+      "Figure 4: Validation loss as a function of (left) training tokens D at fixed model sizes and (right) total parameter count N at fixed dataset sizes. Text has the lowest irreducible loss Em, while vision has the highest. Vision also exhibits large fitted scaling exponents for both data and model scale, indicating steep improvements with both additional data (βvision) and model parameters (αvision).",
+      "Figure 5. Across both models and all three modalities (text, audio, vision), the combination of 1× LR with 2× BS consistently achieves the lowest or close to the lowest loss. Smaller batch sizes (0.5×) degrade performance, while increasing to 2× yields stable improvements, suggesting benefits from reduced",
+      "Table 2 shows the exact sizes of the models. Each of our experiments is run on 64 Nvidia-GH200 GPUs with 96GB VRAM each, and the full sweep of 268 runs amounts to ∼300k GH200-hours of compute. We use the Megatron-LM [52] framework to train our models. In our preliminary experiments, we saw that micro batch sizes (MBS) greater than 1 lead to a non-trivial speedup,"
+    ],
+    "19": [
+      "Figure 5: Training losses across different multipliers of optimum learning rates (LR) and batch sizes (BS) obtained using Step Law [28]. dmodel = 384 and dmodel = 2048 denote the smallest and largest models studied in our work, respectively. The predicted learning rate by Step Law is the best for our case as well, but the optimal batch size is twice the predicted value. It is very close to the best, if not",
+      "Table 2: Hidden size and parameter counts (millions) for all the models used in this study. The active and total parameter count only consists of the non-embedding parameters. Model hyperparameters other than the hidden dimension (dmodel) are mentioned in Section 3. dmodel"
+    ],
+    "20": [
+      "Table 3: Training hyperparameters for different models. Model labels follow the (TOTAL PARAMS)- A(ACTIVE PARAMS) convention with both counts including untied embeddings. EP, MBS, and GBS denote the size of the expert parallel group, micro batch size, and the global batch size, respectively. Model hyperparameters other than the hidden dimension (dmodel) are mentioned in Section 3."
+    ],
+    "21": [
+      "Figure 6: Validation loss as a function of model size for the text+vision repetition experiments at 100B total training tokens, on the text-only evaluation set (left) and averaged across the two vision evaluation sets (right). Solid green curves vary the unique-vision-token budget from 5B to 25B; dashed purple curves repeat a fixed 5B unique-vision budget 2–5 times. Text loss is essentially"
+    ],
+    "22": [
+      "Figure 7: Validation loss as a function of model size for the text+audio repetition experiments at 100B total training tokens, on the text-only evaluation set (left) and averaged across the audio evaluation sets (right). Solid red curves vary the unique-audio-token budget from 5B to 25B; dashed purple curves repeat a fixed 5B unique-audio budget 2–5 times. As with vision, text loss is essentially unaffected by",
+      "Figure 8: Validation loss as a function of model size for the vision–audio interference experiments under a fixed 150B-token budget with text held constant at 100B. The remaining 50B tokens are traded between vision and audio in five splits (45B/5B, 41.5B/8.5B, 37.5B/12.5B, 33B/17B, 25B/25B), running from vision-dominant (green) to audio-dominant (red). Panels show loss on the text-only"
+    ],
+    "23": [
+      "Table 4: Refits across four interpolation leave-one-out holdouts (M2, M3, M4, M5, with the extremes M1 (smallest) and M6 (largest) always included in training). The Joint-fit column in (a) reports coefficients from the fit on all configurations (M1-M6), while Leave-one-scale-out coefficient estimates are averaged over the four leave-one-out folds and reported as mean ± standard deviation."
+    ],
+    "24": [
+      "Table 5: Coefficients under random-subset resampling: five independent refits, each on a random 90% subset of the fitted configurations. The Joint-fit column reports coefficients fit on the full data. Random-subset Refit estimates are averaged over five 90% subsamples of runs and reported as mean ± standard deviation. Coefficients that contain zero within one standard deviation of the average",
+      "Table 7 ablates each of the three modeling components — cross-modal transfer, capacity dilution, and repetition saturation — by refitting the law with that component removed on the full training set. Removing repetition saturation increases the overall RMSElog by 49.4% and capacity dilution by 38.4%; removing cross-modal transfer has little effect on average",
+      "Table 9 also compares the above law variants across extrapolation regimes (along with a directional- capacity variant discussed in the next section). Leaving out any component performs comparably across regimes R2, R3, and R4, but the full law is much better (8.27% vs 10.55%, 9.96%, 9.30%) in R1 when only M1 and M2 runs are used to fit the laws."
+    ],
+    "25": [
+      "Table 6: Refits under training extrapolation regimes. Columns R{x-1} (train M1-x) denote the regime where runs corresponding to models M1, M2, ... Mx are used for fitting, whereas the Joint-fit column reports coefficients from the fit on all configurations (M1-M6). The metrics in (b) are validated using M6 runs only (the most distant out-of-sample scale), so the four regimes are directly comparable.",
+      "Table 10 shows the results on out-of-domain datapoints. All the obtained loss values are very close (< 2.6% error) to their predicted values, barring the test loss in non-text-heavy CPT (6.73% error). As visible in Figure 9, the text loss increases sharply for the CPT runs, but the non-text-heavy run does not get enough text tokens for the loss to stabilize, unlike the text-heavy CPT run. We hypothesize"
+    ],
+    "26": [
+      "Table 7: Component ablations of the joint fit on the full training set. The “∆vs Full” column shows the relative increase in overall RMSElog when the corresponding component is removed. k denotes the parameters to fit in the resulting scaling law. Per-modality RMSElog and the overall maximum relative error, both computed on the fitted set, are shown for context. The full law achieves the",
+      "Table 8: RMSElog and maximum relative errors (%) for the directional-capacity variant of our scaling law: a separate ck→m for each (source, target) pair instead of one cm per target in Eq. 2. We use the same training extrapolation regimes as Table 6 where R{x-1} (train M1-x) denote the regime where runs corresponding to models M1, M2, ... Mx are used for fitting, and the metrics are computed",
+      "Table 9: Metrics on the held-out M6 scale across the four training extrapolation regimes (R1: train M1-2, R2: train M1-3, R3: train M1-4, R4: train M1-5). Five variants of our law are compared: the full law, three variants with each modeling component individually removed, and the directional- capacity variant. Lower is better in every column. Under these extrapolation regimes, we observe that"
+    ],
+    "27": [
+      "Figure 9: The overall training loss and the text-only loss for (i) Continual run 1: Continual pretraining (CPT) on a text-only checkpoint trained with 100B tokens. The continual training mixture consists of 10B text, 20B vision (10B repeated twice), and 20B audio (10B repeated twice), (ii) Continual Run 2: Continual pretraining on the same checkpoint as (i) with 40B text, 5B vision, and 5B audio.",
+      "Table 10: Predicted vs. observed validation loss on three held-out runs. Predictions use the fitted coefficients from Table 1 and Section 5. No parameters are re-tuned on these runs, and 8/9 losses are predicted to within 2.51%. Modality",
+      "Table 11: Mean per-layer Jensen–Shannon divergence between the expert-assignment distributions of two modalities, for every model scale. Mixture labels give the token split between the two modalities present in training. Values near zero indicate that the two modalities route to the same experts in the same proportions; the scale is normalized to [0, 1]. Barring the smallest model M1, all the"
+    ]
+  },
+  "notes_evidence_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "notes_status": "complete"
+}

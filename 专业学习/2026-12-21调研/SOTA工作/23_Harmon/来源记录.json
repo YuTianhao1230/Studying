@@ -1,0 +1,92 @@
+{
+  "number": 23,
+  "short_name": "Harmon",
+  "source_id": 24,
+  "folder": "23_Harmon",
+  "venue": "ICCV 2025",
+  "status": "正式会刊",
+  "source_description": "Harmon，ICCV 2025，17739—17750。核验：CVF 主会记录、MAR 共享表征与三阶段训练确认。",
+  "source_urls": [
+    "https://www.openaccess.thecvf.com/content/ICCV2025/html/Wu_Harmonizing_Visual_Representations_for_Unified_Multimodal_Understanding_and_Generation_ICCV_2025_paper.html"
+  ],
+  "title": "Harmonizing Visual Representations for Unified Multimodal Understanding and Generation",
+  "discovered_pdf_urls": [
+    "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Harmonizing_Visual_Representations_for_Unified_Multimodal_Understanding_and_Generation_ICCV_2025_paper.pdf",
+    "https://www.openaccess.thecvf.com/content/ICCV2025/papers/Wu_Harmonizing_Visual_Representations_for_Unified_Multimodal_Understanding_and_Generation_ICCV_2025_paper.pdf"
+  ],
+  "pdf": {
+    "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Harmonizing_Visual_Representations_for_Unified_Multimodal_Understanding_and_Generation_ICCV_2025_paper.pdf",
+    "file": "原文.pdf",
+    "pages": 12,
+    "bytes": 9805249,
+    "sha256": "0fa7c34d6a0e4fdbc9af9e1224a303b3c169031a1c1ddc9f3d5bd5e33090aafb",
+    "pdf_title": "Harmonizing Visual Representations for Unified Multimodal Understanding and Generation",
+    "first_page": "Harmonizing Visual Representations for\nUnified Multimodal Understanding and Generation\nSize Wu1\nWenwei Zhang2\nLumin Xu3\nSheng Jin4\nZhonghua Wu5\nQingyi Tao5\nWentao Liu4\nWei Li1\nChen Change Loy1\n1 S-Lab, Nanyang Technological University\n2 Shanghai AI Laboratory Research\n3 The Chinese University of Hong Kong\n4 SenseTime Research and Tetras.AI\n5 SenseTime Research\nsize001@e.ntu.edu.sg\n{wei.l,ccloy}@ntu.edu.sg\nFigure 1. An overview of image generation and understanding examples. All results are obtained by the proposed Harmon-1.5B, which\nuses a shared visual encoder for both tasks.\nAbstract\nUnifying visual understanding and generation within a sin-\ngle multimodal framework remains a significant challenge,\nas the two inherently heterogeneous tasks require repre-\nsentations at different levels of granularity.\nCurrent ap-\nproaches that utilize vector quantization (VQ) or varia-\ntional autoencoders (VAE) for unified visual representa-\ntion prioritize intrinsic imagery features over semantics,\ncompromising understanding performance. In this work,\nwe take inspiration from masked image modelling (MIM)\nthat learns rich semantics via a mask-and-reconstruct pre-\ntraining and its successful extension to masked autoregres-\nsive (MAR) image generation. A preliminary study on the\nMAR encoder’s representation reveals exceptional linear\nprobing accuracy and precise feature response to visual\nconcepts, which indicates MAR’s potential for visual under-\nstanding tasks beyond its original generation role. Based\non these insights, we present Harmon, a unified autoregres-\nsive framework that harmonizes understanding and genera-\ntion tasks with a shared MAR encoder. Through a three-\nstage training procedure that progressively optimizes un-\nderstanding and generation capabilities, Harmon achieves\nstate-of-the-art image generation results on the GenEval,\nMJHQ30K and WISE benchmarks while matching the per-\nformance of methods with dedicated semantic encoders\n(e.g., Janus) on image understanding b"
+  },
+  "supplement": {
+    "url": "https://www.openaccess.thecvf.com/content/ICCV2025/supplemental/Wu_Harmonizing_Visual_Representations_ICCV_2025_supplemental.pdf",
+    "file": "补充材料.pdf",
+    "pages": 8,
+    "bytes": 11690330,
+    "sha256": "475748e7d8c5b1f9cf09bad2079c5729b27c4ef2d382446701355fc168c06977",
+    "pdf_title": "",
+    "first_page": "Supplementary Material of Harmonizing Visual Representations for\nUnified Multimodal Understanding and Generation\nSize Wu1\nWenwei Zhang2\nLumin Xu3\nSheng Jin4\nZhonghua Wu5\nQingyi Tao5\nWentao Liu4\nWei Li1\nChen Change Loy1\n1 S-Lab, Nanyang Technological University\n2 Shanghai AI Laboratory Research\n3 The Chinese University of Hong Kong\n4 SenseTime Research and Tetras.AI\n5 SenseTime Research\nsize001@e.ntu.edu.sg\n{wei.l,ccloy}@ntu.edu.sg\nS1. MAR\nIn this section, we provide more details of MAR [17].\nModel Details.\nThe MAR models in\n[17] follow the\nencoder-decoder architecture of MAE [12], and are trained\non ImageNet1K [6] for image generation. Class embed-\ndings are fed into the MAR encoder for class-conditional\ngeneration. An extra null embedding representing an empty\nclass is also included for unconditional generation. In Har-\nmon, we discard class embeddings and only use the null\nembeddings in MAR’s forward pass (referred to as buffer\nembeddings in the main text). As a generation model, MAR\nfollows the common practice [24–26] to compress images\ninto VAE latents before feeding to MAR’ encoder.\nFor\nbrevity, we omit the VAE part in our illustration of Harmon.\nPotential for Understanding & Generation. We provide\nmore visualization results in Figure S1 to unveil the MAR’s\npotential for both visual understanding and generation. The\nfeature activations in the second row of Figure S1 indicate\nthat the MAR encoder has grasped essential visual concepts\nin its generative training. Then we map the encoder features\nback to image contents using the MAR decoder. It is note-\nworthy this operation is performed in a zero-shot manner\nas the MAR is trained for predicting unseen patches instead\nof pixel-level recovery. The results in the third row of Fig-\nure S1 suggest the MAR encoder’s representation also con-\ntains intrinsic imagery features that are necessary for visual\ngeneration.\nS2. Training Data\nWe provide details of out training data, including data\nsources and re-captioning process"
+  },
+  "download_status": "ok",
+  "figure_table_pages": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "captions": {
+    "1": [
+      "Figure 1. An overview of image generation and understanding examples. All results are obtained by the proposed Harmon-1.5B, which uses a shared visual encoder for both tasks. Abstract Unifying visual understanding and generation within a sin-"
+    ],
+    "2": [
+      "Figure 2. Linear probing and feature visualization (using Grad- CAM++ [7]) provide crucial insights into the suitability of repre- sentations learned by VQGAN, VAE, and MAR models for serv- ing as the visual encoder in a unified multimodal framework.",
+      "Figure 3. We propose Harmon, a unified framework with a shared MAR encoder for image generation and understanding tasks. develop a richer semantic representation of visual data via a simple mask-and-reconstruct pretext task. This learning"
+    ],
+    "4": [
+      "Figure 4. The overall framework of Harmon. (a) Image generation is performed in the masked autoregressive manner. (b) Image un- derstanding is formulated as image-conditioned text autoregression. The MAR encoder is shared by both tasks. represents the buffer embedding and"
+    ],
+    "5": [
+      "Table 1. Detailed hyperparameters in training. Data ratio refers to the ratio of text data, image-to-text data, and text-to-image data. Setting Stage I Stage II"
+    ],
+    "6": [
+      "Table 2. Evaluation of image understanding capabilities on multimodal question-answering benchmarks. Und. Only stands for models trained for image understanding only. † means employing a separate semantic encoder. Type Model",
+      "Table 3. Text-to-image generation on MSCOCO-30K and MJHQ- 30K. FID is used as the metric for both benchmarks. Gen. Only stands for models trained for image generation only. Type"
+    ],
+    "7": [
+      "Table 4. Evaluation of text-to-image generation on GenEval benchmark. Gen. Only stands for models trained for image generation only. Type Method Single Obj.",
+      "Figure 5. Qualitative comparison between Show-o (1.3B), Janus-Pro (1.5B) and our Harmon-1.5B on text-to-image generation. The text below each image represents the generation prompt, with key terms guiding the generation highlighted in orange. Best viewed on screen. cluding VQGAN, VAE and MAR, which are trained by generative losses. Additonally, we include a semantic en-"
+    ],
+    "8": [
+      "Table 5. Choices of visual encoders for understanding. ‘Acc’ represents the top-5 linear probing accuracy on ImageNet [21]. # Encoder Acc↑",
+      "Table 6. Ablation study on the effects of the three training stages. # Stage POPE↑",
+      "Table 7. Ablation study on the effect of image resolution in stage III. # Resolution POPE↑",
+      "Figure 6. Ablation study on the mutual effect between under- standing and generation supervision. Our shared encoding design brings performance gains on image generation (b) while maintain-"
+    ]
+  },
+  "supplement_figure_table_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes_status": "complete"
+}
