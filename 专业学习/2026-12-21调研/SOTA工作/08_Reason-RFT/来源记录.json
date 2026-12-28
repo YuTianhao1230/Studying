@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://arxiv.org/pdf/2503.20752",
-    "file": "原文.pdf",
+    "file": "Reason-RFT： Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models.pdf",
     "pages": 51,
     "bytes": 9732280,
     "sha256": "0f6a8787aa1a789f74b5d23b5bc4444c2ec24f59cca0cc0e1e3d0d09e4affaf7",
@@ -172,5 +172,12 @@
     9,
     29
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Reason-RFT： Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Reason-RFT： Reinforcement Fine-Tuning for Visual Reasoning of Vision Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

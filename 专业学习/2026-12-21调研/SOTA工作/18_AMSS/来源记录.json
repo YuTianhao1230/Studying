@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://jiangqy.github.io/publications/12.TPAMI2025_AMSS/TPAMI2025_AMSS.pdf",
-    "file": "原文.pdf",
+    "file": "Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks.pdf",
     "pages": 14,
     "bytes": 2553954,
     "sha256": "95f17d0da421ccbc43aeba2cd0e175e3871f392a70f02a5c281718fe1467d671",
@@ -33,12 +33,12 @@
   "download_status": "ok",
   "preprint": {
     "url": "https://arxiv.org/pdf/2404.08347",
-    "file": "早期预印本_2024.pdf",
     "pages": 17,
     "bytes": 2732308,
     "sha256": "10a8b0ae7e2c871fede67937e19dbbf0c70b7b09a03b6e6f7e31372bc936ac44",
     "pdf_title": "",
-    "first_page": "1\nLearning to Rebalance Multi-Modal Optimization\nby Adaptively Masking Subnetworks\nYang Yang, Hongpeng Pan, Qing-Yuan Jiang, Yi Xu, and Jinghui Tang\nAbstract—Multi-modal learning aims to enhance performance by unifying models from various modalities but often faces the “modality\nimbalance” problem in real data, leading to a bias towards dominant modalities and neglecting others, thereby limiting its overall\neffectiveness. To address this challenge, the core idea is to balance the optimization of each modality to achieve a joint optimum.\nExisting approaches often employ a modal-level control mechanism for adjusting the update of each modal parameter. However, such\na global-wise updating mechanism ignores the different importance of each parameter. Inspired by subnetwork optimization, we\nexplore a uniform sampling-based optimization strategy and find it more effective than global-wise updating. According to the findings,\nwe further propose a novel importance sampling-based, element-wise joint optimization method, called Adaptively Mask Subnetworks\nConsidering Modal Significance (AMSS). Specifically, we incorporate mutual information rates to determine the modal significance and\nemploy non-uniform adaptive sampling to select foreground subnetworks from each modality for parameter updates, thereby\nrebalancing multi-modal learning. Additionally, we demonstrate the reliability of the AMSS strategy through convergence analysis.\nBuilding upon theoretical insights, we further enhance the multi-modal mask subnetwork strategy using unbiased estimation, referred\nto as AMSS+. Extensive experiments reveal the superiority of our approach over comparison methods.\nIndex Terms—Multi-Modal Learning, Modality Imbalance, Subnetwork Optimization\n✦\n1\nINTRODUCTION\nI\nN the real world, object can always be characterized by\nmultiple modalities. For example, in action recognition,\none can integrate data from video, audio, and motion sen-\nsors to identify various human actions [1]. Similarly, i"
+    "first_page": "1\nLearning to Rebalance Multi-Modal Optimization\nby Adaptively Masking Subnetworks\nYang Yang, Hongpeng Pan, Qing-Yuan Jiang, Yi Xu, and Jinghui Tang\nAbstract—Multi-modal learning aims to enhance performance by unifying models from various modalities but often faces the “modality\nimbalance” problem in real data, leading to a bias towards dominant modalities and neglecting others, thereby limiting its overall\neffectiveness. To address this challenge, the core idea is to balance the optimization of each modality to achieve a joint optimum.\nExisting approaches often employ a modal-level control mechanism for adjusting the update of each modal parameter. However, such\na global-wise updating mechanism ignores the different importance of each parameter. Inspired by subnetwork optimization, we\nexplore a uniform sampling-based optimization strategy and find it more effective than global-wise updating. According to the findings,\nwe further propose a novel importance sampling-based, element-wise joint optimization method, called Adaptively Mask Subnetworks\nConsidering Modal Significance (AMSS). Specifically, we incorporate mutual information rates to determine the modal significance and\nemploy non-uniform adaptive sampling to select foreground subnetworks from each modality for parameter updates, thereby\nrebalancing multi-modal learning. Additionally, we demonstrate the reliability of the AMSS strategy through convergence analysis.\nBuilding upon theoretical insights, we further enhance the multi-modal mask subnetwork strategy using unbiased estimation, referred\nto as AMSS+. Extensive experiments reveal the superiority of our approach over comparison methods.\nIndex Terms—Multi-Modal Learning, Modality Imbalance, Subnetwork Optimization\n✦\n1\nINTRODUCTION\nI\nN the real world, object can always be characterized by\nmultiple modalities. For example, in action recognition,\none can integrate data from video, audio, and motion sen-\nsors to identify various human actions [1]. Similarly, i",
+    "local_file_retained": false
   },
   "figure_table_pages": [
     2,
@@ -91,5 +91,13 @@
     11,
     12
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

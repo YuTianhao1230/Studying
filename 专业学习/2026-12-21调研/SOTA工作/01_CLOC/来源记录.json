@@ -17,7 +17,7 @@
   "download_status": "ok",
   "pdf": {
     "url": "https://arxiv.org/pdf/2410.02746",
-    "file": "原文.pdf",
+    "file": "Contrastive Localized Language-Image Pre-Training.pdf",
     "pages": 16,
     "bytes": 9746263,
     "sha256": "7728d9df89bf65fdae9d36e7f8918b291f8dd302294292952f29751ab2da249d",
@@ -69,5 +69,12 @@
     14,
     15
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Contrastive Localized Language-Image Pre-Training.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Contrastive Localized Language-Image Pre-Training.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

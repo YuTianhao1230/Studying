@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Understanding_the_Role_of_Hallucination_in_Reinforcement_Post-Training_of_Multimodal_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models.pdf",
     "pages": 10,
     "bytes": 2594517,
     "sha256": "4b0248b67822792848422702d76f574ee768c99ef1f000bc218ee5cc27bd028c",
@@ -76,5 +76,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

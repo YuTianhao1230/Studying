@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "MiniCPM-V 4.5： Cooking Efficient MLLMs via Architecture, Data, and Training Recipe.pdf",
     "pages": 12,
     "bytes": 2450992,
     "sha256": "4fbd859a997731c4720c243b53424508793414d196f90a4aa57bb3c3d52ddb84",
@@ -73,5 +73,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "MiniCPM-V 4.5： Cooking Efficient MLLMs via Architecture, Data, and Training Recipe.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "MiniCPM-V 4.5： Cooking Efficient MLLMs via Architecture, Data, and Training Recipe.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

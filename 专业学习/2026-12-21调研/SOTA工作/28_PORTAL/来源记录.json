@@ -13,7 +13,7 @@
   "version_history": "Submission history From: Fabian Gröger [ view email ] [v1] Tue, 13 Oct 2026 15:53:53 UTC (707 KB)",
   "pdf": {
     "url": "https://arxiv.org/pdf/2610.18598",
-    "file": "原文.pdf",
+    "file": "Rethinking Projector Training in Multimodal LLMs.pdf",
     "pages": 32,
     "bytes": 1233395,
     "sha256": "e6679247eb22fbfeef22e0448cca9778f45fdfd3c94a07f81168caabbe93bd8e",
@@ -108,5 +108,12 @@
     10,
     14
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Rethinking Projector Training in Multimodal LLMs.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Rethinking Projector Training in Multimodal LLMs.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

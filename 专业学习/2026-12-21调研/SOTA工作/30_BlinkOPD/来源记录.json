@@ -14,7 +14,7 @@
   "version_history": "Submission history From: Tangzheng Lian [ view email ] [v1] Thu, 12 Nov 2026 07:11:20 UTC (1,859 KB) [v2] Fri, 11 Dec 2026 14:13:33 UTC (1,855 KB)",
   "pdf": {
     "url": "https://arxiv.org/pdf/2611.16402v2",
-    "file": "原文.pdf",
+    "file": "Teach with Blinks： Breaking Linguistic Momentum in On-Policy Distillation for Fine-Grained Multimodal Perception.pdf",
     "pages": 23,
     "bytes": 2398171,
     "sha256": "b838055b6e0aa3f03748fdeacae6a359c556e24a24ae8ddff7e05ad114894e68",
@@ -112,5 +112,12 @@
     13,
     18
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Teach with Blinks： Breaking Linguistic Momentum in On-Policy Distillation for Fine-Grained Multimodal Perception.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Teach with Blinks： Breaking Linguistic Momentum in On-Policy Distillation for Fine-Grained Multimodal Perception.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

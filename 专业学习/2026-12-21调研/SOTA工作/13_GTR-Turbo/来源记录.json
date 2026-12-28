@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "GTR-Turbo： Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training.pdf",
     "pages": 11,
     "bytes": 716200,
     "sha256": "978650ae3c7bbd01cb67238e9b95222a3365ed2997e2cced6063ba36bceeb5e9",
@@ -86,5 +86,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "GTR-Turbo： Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "GTR-Turbo： Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

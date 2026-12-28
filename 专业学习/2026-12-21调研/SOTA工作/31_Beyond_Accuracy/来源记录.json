@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Chen_Beyond_Accuracy_An_Empirical_Study_of_Perception_Stability_in_Multimodal_CVPRF_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "Beyond Accuracy： An Empirical Study of Perception Stability in Multimodal Large Language Models.pdf",
     "pages": 10,
     "bytes": 1304321,
     "sha256": "f22095814bf9319857de006e51831442aeea2caa14600b534aaeab05c2a6a61d",
@@ -74,5 +74,12 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Beyond Accuracy： An Empirical Study of Perception Stability in Multimodal Large Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Beyond Accuracy： An Empirical Study of Perception Stability in Multimodal Large Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

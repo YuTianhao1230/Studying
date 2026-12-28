@@ -13,7 +13,7 @@
   ],
   "pdf": {
     "url": "https://link.springer.com/content/pdf/10.1007/s11263-025-02693-z.pdf",
-    "file": "原文.pdf",
+    "file": "Parameter-Efficient Fine-Tuning via Meta-Regularizer.pdf",
     "pages": 15,
     "bytes": 1377395,
     "sha256": "8d6f9b14507eaab3be6aecf14b3365364dcefa1fa208d684be931b3b89ed52b9",
@@ -75,5 +75,12 @@
     12,
     13
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Parameter-Efficient Fine-Tuning via Meta-Regularizer.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Parameter-Efficient Fine-Tuning via Meta-Regularizer.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

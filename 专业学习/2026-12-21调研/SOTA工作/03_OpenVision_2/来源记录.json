@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_OpenVision_2_A_Family_of_Generative_Pretrained_Visual_Encoders_for_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "OpenVision 2： A Family of Generative Pretrained Visual Encoders for Multimodal Learning.pdf",
     "pages": 11,
     "bytes": 3494476,
     "sha256": "b5c004c53288069ce96600059a1d665147aefd5b989015c380f1292f6a27d8a5",
@@ -84,5 +84,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "OpenVision 2： A Family of Generative Pretrained Visual Encoders for Multimodal Learning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "OpenVision 2： A Family of Generative Pretrained Visual Encoders for Multimodal Learning.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

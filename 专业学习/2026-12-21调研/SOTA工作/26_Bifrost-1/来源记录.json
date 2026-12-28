@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://arxiv.org/pdf/2508.05954",
-    "file": "原文.pdf",
+    "file": "Bifrost-1： Bridging Multimodal LLMs and Diffusion Models with Patch-level CLIP Latents.pdf",
     "pages": 19,
     "bytes": 5002014,
     "sha256": "4092ed2dbb232799172a8e257e7537a2eec19ee66ae176802b9c12b041337cbc",
@@ -81,5 +81,12 @@
     9,
     10
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Bifrost-1： Bridging Multimodal LLMs and Diffusion Models with Patch-level CLIP Latents.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Bifrost-1： Bridging Multimodal LLMs and Diffusion Models with Patch-level CLIP Latents.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

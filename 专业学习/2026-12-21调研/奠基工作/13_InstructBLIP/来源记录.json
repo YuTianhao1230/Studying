@@ -59,5 +59,78 @@
     "type": "proceedings-article"
   },
   "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
-  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。",
+  "citation_evidence": {
+    "url": "https://api.crossref.org/works?query.title=InstructBLIP%3A+Towards+General-purpose+Vision-Language+Models+with+Instruction+Tuning&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+    "queried_at": "2026-12-21T09:29:19.725882+00:00",
+    "status_code": 200,
+    "items": [
+      {
+        "title": [
+          "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning"
+        ],
+        "DOI": "10.52202/075280-2142",
+        "is-referenced-by-count": 838,
+        "published": {
+          "date-parts": [
+            [
+              2023
+            ]
+          ]
+        },
+        "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+        "container-title": [
+          "Advances in Neural Information Processing Systems 36"
+        ],
+        "type": "proceedings-article"
+      },
+      {
+        "title": [
+          "Visual Instruction Tuning towards General-Purpose Multimodal Large Language Model: A Survey"
+        ],
+        "DOI": "10.1007/s11263-025-02572-7",
+        "is-referenced-by-count": 17,
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              8,
+              30
+            ]
+          ]
+        },
+        "publisher": "Springer Science and Business Media LLC",
+        "container-title": [
+          "International Journal of Computer Vision"
+        ],
+        "type": "journal-article"
+      },
+      {
+        "title": [
+          "ViFT: Towards Visual Instruction-Free Fine-tuning for Large Vision-Language Models"
+        ],
+        "DOI": "10.18653/v1/2025.findings-emnlp.547",
+        "is-referenced-by-count": 1,
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "publisher": "Association for Computational Linguistics",
+        "container-title": [
+          "Findings of the Association for Computational Linguistics: EMNLP 2025"
+        ],
+        "type": "proceedings-article"
+      }
+    ]
+  },
+  "original_pdf_file": "InstructBLIP： Towards General-purpose Vision-Language Models with Instruction Tuning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "InstructBLIP： Towards General-purpose Vision-Language Models with Instruction Tuning.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

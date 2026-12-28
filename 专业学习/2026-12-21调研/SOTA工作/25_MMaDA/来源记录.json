@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://arxiv.org/pdf/2505.15809",
-    "file": "原文.pdf",
+    "file": "MMaDA： Multimodal Large Diffusion Language Models.pdf",
     "pages": 37,
     "bytes": 18257584,
     "sha256": "40b39c820dc1e3d0c54d975c495eeda52c81bce7e70e0725dd75df70b02f9308",
@@ -110,5 +110,12 @@
     35,
     36,
     37
-  ]
+  ],
+  "original_pdf_file": "MMaDA： Multimodal Large Diffusion Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "MMaDA： Multimodal Large Diffusion Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

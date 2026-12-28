@@ -59,5 +59,75 @@
     "type": "proceedings-article"
   },
   "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
-  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。",
+  "citation_evidence": {
+    "url": "https://api.crossref.org/works?query.title=Flamingo%3A+a+Visual+Language+Model+for+Few-Shot+Learning&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+    "queried_at": "2026-12-21T09:29:45.395744+00:00",
+    "status_code": 200,
+    "items": [
+      {
+        "title": [
+          "Flamingo: A Visual Language Model for Few-Shot Learning"
+        ],
+        "DOI": "10.52202/068431-1723",
+        "is-referenced-by-count": 1788,
+        "published": {
+          "date-parts": [
+            [
+              2022
+            ]
+          ]
+        },
+        "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+        "container-title": [
+          "Advances in Neural Information Processing Systems 35"
+        ],
+        "type": "proceedings-article"
+      },
+      {
+        "title": [
+          "Vision-Language In-Context Learning Driven Few-Shot Visual Inspection Model"
+        ],
+        "DOI": "10.5220/0013088100003912",
+        "is-referenced-by-count": 0,
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "publisher": "SCITEPRESS - Science and Technology Publications",
+        "container-title": [
+          "Proceedings of the 20th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications"
+        ],
+        "type": "proceedings-article"
+      },
+      {
+        "title": [
+          "Vision-Language In-Context Learning Driven Few-Shot Visual Inspection Model"
+        ],
+        "DOI": "10.32388/3fv7xu",
+        "is-referenced-by-count": 1,
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              2,
+              19
+            ]
+          ]
+        },
+        "publisher": "Qeios Ltd",
+        "type": "posted-content"
+      }
+    ]
+  },
+  "original_pdf_file": "Flamingo： a Visual Language Model for Few-Shot Learning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Flamingo： a Visual Language Model for Few-Shot Learning.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

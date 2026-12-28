@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://arxiv.org/pdf/2506.14907",
-    "file": "原文.pdf",
+    "file": "PeRL： Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning.pdf",
     "pages": 19,
     "bytes": 8155170,
     "sha256": "c74066daa72a33038d730edd87d33927c019b45c7809fc7d1cd49eb46ed854e7",
@@ -79,5 +79,12 @@
     8,
     9
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "PeRL： Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "PeRL： Permutation-Enhanced Reinforcement Learning for Interleaved Vision-Language Reasoning.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

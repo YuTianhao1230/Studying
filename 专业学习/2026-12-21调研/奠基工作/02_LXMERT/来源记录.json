@@ -59,5 +59,79 @@
     "type": "proceedings-article"
   },
   "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
-  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。",
+  "citation_evidence": {
+    "url": "https://api.crossref.org/works?query.title=LXMERT%3A+Learning+Cross-Modality+Encoder+Representations+from+Transformers&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+    "queried_at": "2026-12-21T09:29:13.963602+00:00",
+    "status_code": 200,
+    "items": [
+      {
+        "title": [
+          "LXMERT: Learning Cross-Modality Encoder Representations from Transformers"
+        ],
+        "DOI": "10.18653/v1/d19-1514",
+        "is-referenced-by-count": 1645,
+        "published": {
+          "date-parts": [
+            [
+              2019
+            ]
+          ]
+        },
+        "publisher": "Association for Computational Linguistics",
+        "container-title": [
+          "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)"
+        ],
+        "type": "proceedings-article"
+      },
+      {
+        "title": [
+          "GEXMERT: Geometrically enhanced cross-modality encoder representations from transformers inspired by higher-order visual percepts"
+        ],
+        "DOI": "10.1016/j.patcog.2024.111047",
+        "is-referenced-by-count": 4,
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              2
+            ]
+          ]
+        },
+        "publisher": "Elsevier BV",
+        "container-title": [
+          "Pattern Recognition"
+        ],
+        "type": "journal-article"
+      },
+      {
+        "title": [
+          "GERT: Graph Encoder Representations from Transformers"
+        ],
+        "DOI": "10.1109/aicit62434.2024.10730028",
+        "is-referenced-by-count": 0,
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              9,
+              20
+            ]
+          ]
+        },
+        "publisher": "IEEE",
+        "container-title": [
+          "2024 3rd International Conference on Artificial Intelligence and Computer Information Technology (AICIT)"
+        ],
+        "type": "proceedings-article"
+      }
+    ]
+  },
+  "original_pdf_file": "LXMERT： Learning Cross-Modality Encoder Representations from Transformers.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "LXMERT： Learning Cross-Modality Encoder Representations from Transformers.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

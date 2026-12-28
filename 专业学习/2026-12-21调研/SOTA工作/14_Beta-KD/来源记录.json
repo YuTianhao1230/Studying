@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_Uncertainty-Aware_Knowledge_Distillation_for_Multimodal_Large_Language_Models_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models.pdf",
     "pages": 11,
     "bytes": 2787958,
     "sha256": "8a2670c60861a35ecbdd91fd09ee5f3247198a935e93ee847a9c6c50557903dd",
@@ -68,5 +68,12 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Chng_SenseSearch_Empowering_Vision-Language_Models_with_High-Resolution_Agentic_Search-Reasoning_via_Reinforcement_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "SenseSearch： Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning.pdf",
     "pages": 10,
     "bytes": 2212302,
     "sha256": "02462b5efb861c2ec5a91122d880fb6fc54f05c0ed951d21b4e27f5e09259fac",
@@ -79,5 +79,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "SenseSearch： Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "SenseSearch： Empowering Vision-Language Models with High-Resolution Agentic Search-Reasoning via Reinforcement Learning.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

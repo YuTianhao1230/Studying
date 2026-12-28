@@ -60,5 +60,80 @@
     "type": "book-chapter"
   },
   "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
-  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。",
+  "citation_evidence": {
+    "url": "https://api.crossref.org/works?query.title=UNITER%3A+UNiversal+Image-TExt+Representation+Learning&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+    "queried_at": "2026-12-21T09:29:16.213665+00:00",
+    "status_code": 200,
+    "items": [
+      {
+        "title": [
+          "UNITER: UNiversal Image-TExt Representation Learning"
+        ],
+        "DOI": "10.1007/978-3-030-58577-8_7",
+        "is-referenced-by-count": 1409,
+        "published": {
+          "date-parts": [
+            [
+              2020
+            ]
+          ]
+        },
+        "publisher": "Springer International Publishing",
+        "container-title": [
+          "Lecture Notes in Computer Science",
+          "Computer Vision – ECCV 2020"
+        ],
+        "type": "book-chapter"
+      },
+      {
+        "title": [
+          "Adversarial Representation Learning for Text-to-Image Matching"
+        ],
+        "DOI": "10.1109/iccv.2019.00591",
+        "is-referenced-by-count": 221,
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              10
+            ]
+          ]
+        },
+        "publisher": "IEEE",
+        "container-title": [
+          "2019 IEEE/CVF International Conference on Computer Vision (ICCV)"
+        ],
+        "type": "proceedings-article"
+      },
+      {
+        "title": [
+          "Joint Image-text Representation Learning for Fashion Retrieval"
+        ],
+        "DOI": "10.1145/3383972.3384048",
+        "is-referenced-by-count": 3,
+        "published": {
+          "date-parts": [
+            [
+              2020,
+              2,
+              15
+            ]
+          ]
+        },
+        "publisher": "ACM",
+        "container-title": [
+          "Proceedings of the 2020 12th International Conference on Machine Learning and Computing"
+        ],
+        "type": "proceedings-article"
+      }
+    ]
+  },
+  "original_pdf_file": "UNITER： UNiversal Image-TExt Representation Learning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "UNITER： UNiversal Image-TExt Representation Learning.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

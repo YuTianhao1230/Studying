@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/0d77ccb50a558035f19089096f933e8e-Paper-Conference.pdf",
-    "file": "原文.pdf",
+    "file": "Data Selection Matters： Towards Robust Instruction Tuning of Large Multimodal Models.pdf",
     "pages": 39,
     "bytes": 3144209,
     "sha256": "de714b6d0c93f099a16d7e000e0bfa00013e2d78d959b3780b6486dd40d18136",
@@ -119,5 +119,12 @@
     10,
     25
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Data Selection Matters： Towards Robust Instruction Tuning of Large Multimodal Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Data Selection Matters： Towards Robust Instruction Tuning of Large Multimodal Models.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

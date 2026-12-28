@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Lu_Why_Does_RL_Generalize_Better_Than_SFT_A_Data-Centric_Perspective_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "Why Does RL Generalize Better Than SFT？ A Data-Centric Perspective on VLM Post-Training.pdf",
     "pages": 11,
     "bytes": 823267,
     "sha256": "ee74345b9cf232f68426b8f086dfdf21aef324556f5112304815fef1f65f69e8",
@@ -78,5 +78,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Why Does RL Generalize Better Than SFT？ A Data-Centric Perspective on VLM Post-Training.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Why Does RL Generalize Better Than SFT？ A Data-Centric Perspective on VLM Post-Training.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

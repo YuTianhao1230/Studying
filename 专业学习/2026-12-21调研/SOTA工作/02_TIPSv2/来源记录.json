@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_TIPSv2_Advancing_Vision-Language_Pretraining_with_Enhanced_Patch-Text_Alignment_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "TIPSv2： Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment.pdf",
     "pages": 11,
     "bytes": 22743789,
     "sha256": "86a15940912e26f07b6d3564ab32256a02b6f610c47da7cc918f9f13d39aedb8",
@@ -91,5 +91,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "TIPSv2： Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "TIPSv2： Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

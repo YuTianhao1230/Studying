@@ -17,7 +17,7 @@
   "download_status": "ok",
   "pdf": {
     "url": "https://arxiv.org/pdf/2411.10928",
-    "file": "原文.pdf",
+    "file": "Learn from Downstream and Be Yourself in Multimodal Large Language Model Fine-Tuning.pdf",
     "pages": 12,
     "bytes": 1922747,
     "sha256": "9e7096fdb68fb1d6f7473d2e202d677e7f5707f098f18e9ccdd98aae335fb1d0",
@@ -67,5 +67,12 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Learn from Downstream and Be Yourself in Multimodal Large Language Model Fine-Tuning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Learn from Downstream and Be Yourself in Multimodal Large Language Model Fine-Tuning.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Learning_to_Focus_and_Precise_CroppingA_Reinforcement_Learning_Framework_with_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "Learning to Focus and Precise Cropping：A Reinforcement Learning Framework with Information Gaps and Grounding Loss for MLLMs.pdf",
     "pages": 10,
     "bytes": 2573351,
     "sha256": "fcf0080911a4175570b0c04a24ee78ae90462a696afec1d5a6a4d99e18eb608c",
@@ -84,5 +84,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Learning to Focus and Precise Cropping：A Reinforcement Learning Framework with Information Gaps and Grounding Loss for MLLMs.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Learning to Focus and Precise Cropping：A Reinforcement Learning Framework with Information Gaps and Grounding Loss for MLLMs.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

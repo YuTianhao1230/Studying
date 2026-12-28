@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_TempR1_Improving_Temporal_Understanding_of_MLLMs_via_Temporal-Aware_Multi-Task_Reinforcement_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "TempR1： Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning.pdf",
     "pages": 12,
     "bytes": 1719541,
     "sha256": "15ee9e1150bbfc539450d100ad222dd75aaf0a703908121471338eb5782ddbe4",
@@ -74,5 +74,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "TempR1： Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "TempR1： Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

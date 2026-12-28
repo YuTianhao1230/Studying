@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Sun_See_What_I_Mean_Aligning_Vision_and_Language_Representations_for_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "See What I Mean： Aligning Vision and Language Representations for Video Fine-grained Object Understanding.pdf",
     "pages": 14,
     "bytes": 3069692,
     "sha256": "7b855ccd6769012ea304972226259cc6cd979b671ec65ae588abe0e945f1933b",
@@ -90,5 +90,13 @@
     8,
     14
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "See What I Mean： Aligning Vision and Language Representations for Video Fine-grained Object Understanding.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "See What I Mean： Aligning Vision and Language Representations for Video Fine-grained Object Understanding.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

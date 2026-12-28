@@ -14,7 +14,7 @@
   "download_status": "ok",
   "pdf": {
     "url": "https://symbioticlab.org/publications/files/cornstarch:icml26/cornstarch-icml26.pdf",
-    "file": "原文.pdf",
+    "file": "Efficient Distributed MLLM Training with Cornstarch.pdf",
     "pages": 15,
     "bytes": 542003,
     "sha256": "1bd9ed0e0f0900c9c318f4d16fb5d5fc5cbf6b9ef86c693de1153bc733fe3761",
@@ -85,5 +85,12 @@
     8,
     9
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Efficient Distributed MLLM Training with Cornstarch.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Efficient Distributed MLLM Training with Cornstarch.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

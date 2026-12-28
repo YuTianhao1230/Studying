@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://arxiv.org/pdf/2503.21776",
-    "file": "原文.pdf",
+    "file": "Video-R1： Reinforcing Video Reasoning in MLLMs.pdf",
     "pages": 17,
     "bytes": 1212647,
     "sha256": "69574ff35e6bf69c726d7afa34b0e0a49074b685b95f5687aff0361d508e2178",
@@ -80,5 +80,12 @@
     8,
     9
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Video-R1： Reinforcing Video Reasoning in MLLMs.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Video-R1： Reinforcing Video Reasoning in MLLMs.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

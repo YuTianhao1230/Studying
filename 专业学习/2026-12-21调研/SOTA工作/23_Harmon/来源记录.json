@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Harmonizing_Visual_Representations_for_Unified_Multimodal_Understanding_and_Generation_ICCV_2025_paper.pdf",
-    "file": "原文.pdf",
+    "file": "Harmonizing Visual Representations for Unified Multimodal Understanding and Generation.pdf",
     "pages": 12,
     "bytes": 9805249,
     "sha256": "0fa7c34d6a0e4fdbc9af9e1224a303b3c169031a1c1ddc9f3d5bd5e33090aafb",
@@ -88,5 +88,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Harmonizing Visual Representations for Unified Multimodal Understanding and Generation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Harmonizing Visual Representations for Unified Multimodal Understanding and Generation.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

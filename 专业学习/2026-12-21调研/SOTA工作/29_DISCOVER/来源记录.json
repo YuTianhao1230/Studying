@@ -13,7 +13,7 @@
   "version_history": "Submission history From: Peyman Gholami [ view email ] [v1] Sun, 8 Nov 2026 05:27:06 UTC (2,789 KB)",
   "pdf": {
     "url": "https://arxiv.org/pdf/2611.11145",
-    "file": "原文.pdf",
+    "file": "DISCOVER： Online Variance-Guided Data Discovery for Budgeted Multimodal GRPO.pdf",
     "pages": 22,
     "bytes": 3349474,
     "sha256": "4b56aea583c7247917cb33dd2c26d51b8c678a1be1669cdafd21abd95cb05c80",
@@ -96,5 +96,12 @@
     10,
     19
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "DISCOVER： Online Variance-Guided Data Discovery for Budgeted Multimodal GRPO.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "DISCOVER： Online Variance-Guided Data Discovery for Budgeted Multimodal GRPO.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

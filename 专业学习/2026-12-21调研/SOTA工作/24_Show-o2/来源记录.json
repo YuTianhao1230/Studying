@@ -12,7 +12,7 @@
   ],
   "pdf": {
     "url": "https://arxiv.org/pdf/2506.15564",
-    "file": "原文.pdf",
+    "file": "Show-o2： Improved Native Unified Multimodal Models.pdf",
     "pages": 22,
     "bytes": 4329976,
     "sha256": "081494e8e7aea985cf943c04f46ae2405eec16acfe15ef7e89b95f346a43ccc4",
@@ -87,5 +87,12 @@
     10,
     11
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "Show-o2： Improved Native Unified Multimodal Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Show-o2： Improved Native Unified Multimodal Models.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

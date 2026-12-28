@@ -16,7 +16,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Xie_MUSE-VL_Modeling_Unified_VLM_through_Semantic_Discrete_Encoding_ICCV_2025_paper.pdf",
-    "file": "原文.pdf",
+    "file": "MUSE-VL： Modeling Unified VLM through Semantic Discrete Encoding.pdf",
     "pages": 12,
     "bytes": 7125751,
     "sha256": "392ea98b4443cd6489f6b0d4d8efa4fa94e8674e6573ac537de20f2ee522df13",
@@ -85,5 +85,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "MUSE-VL： Modeling Unified VLM through Semantic Discrete Encoding.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "MUSE-VL： Modeling Unified VLM through Semantic Discrete Encoding.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }

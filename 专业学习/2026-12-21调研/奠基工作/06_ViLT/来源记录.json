@@ -39,5 +39,81 @@
   "citation_source": "Crossref REST API / is-referenced-by-count",
   "citation_query_url": "https://api.crossref.org/works?query.title=ViLT%3A+Vision-and-Language+Transformer+Without+Convolution+or+Region+Supervision&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
   "citation_api_limit_note": "OpenAlex共享IP日预算耗尽；Semantic Scholar单篇及批量接口均返回429；未取得对应平台全量计数",
-  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。"
+  "citation_matching_rule": "归一化英文标题完全相同，Crossref登记年份属于初稿年份或已确认的正式会刊年份；保留匹配DOI的登记计数，不把其他平台数据混入。",
+  "citation_evidence": {
+    "url": "https://api.crossref.org/works?query.title=ViLT%3A+Vision-and-Language+Transformer+Without+Convolution+or+Region+Supervision&rows=3&select=title%2CDOI%2Cis-referenced-by-count%2Cpublished%2Cpublisher%2Ccontainer-title%2Ctype",
+    "queried_at": "2026-12-21T09:29:28.999334+00:00",
+    "status_code": 200,
+    "items": [
+      {
+        "title": [
+          "Monocular Scene Flow Estimation with Convolution Vision Transformer"
+        ],
+        "DOI": "10.1109/icma57826.2023.10216056",
+        "is-referenced-by-count": 0,
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              8,
+              6
+            ]
+          ]
+        },
+        "publisher": "IEEE",
+        "container-title": [
+          "2023 IEEE International Conference on Mechatronics and Automation (ICMA)"
+        ],
+        "type": "proceedings-article"
+      },
+      {
+        "title": [
+          "Convolution-Enhanced Vision Transformer Network for Smoke Recognition"
+        ],
+        "DOI": "10.1007/s10694-023-01378-8",
+        "is-referenced-by-count": 24,
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              2,
+              18
+            ]
+          ]
+        },
+        "publisher": "Springer Science and Business Media LLC",
+        "container-title": [
+          "Fire Technology"
+        ],
+        "type": "journal-article"
+      },
+      {
+        "title": [
+          "FCFormer: Fourier Convolution Vision Transformer for Image Classification"
+        ],
+        "DOI": "10.1007/978-981-96-9869-1_41",
+        "is-referenced-by-count": 1,
+        "published": {
+          "date-parts": [
+            [
+              2025
+            ]
+          ]
+        },
+        "publisher": "Springer Nature Singapore",
+        "container-title": [
+          "Lecture Notes in Computer Science",
+          "Advanced Intelligent Computing Technology and Applications"
+        ],
+        "type": "book-chapter"
+      }
+    ]
+  },
+  "original_pdf_file": "ViLT： Vision-and-Language Transformer Without Convolution or Region Supervision.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "ViLT： Vision-and-Language Transformer Without Convolution or Region Supervision.pdf",
+    "summary": "内容梳理.pdf"
+  }
 }

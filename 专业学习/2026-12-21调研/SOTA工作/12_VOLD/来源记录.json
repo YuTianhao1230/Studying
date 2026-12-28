@@ -15,7 +15,7 @@
   ],
   "pdf": {
     "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.pdf",
-    "file": "原文.pdf",
+    "file": "VOLD： Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation.pdf",
     "pages": 10,
     "bytes": 1109615,
     "sha256": "62bf477a793787a6baa0e489b570b44bdc8029715c46d355406c5956b659c406",
@@ -71,5 +71,13 @@
     7,
     8
   ],
-  "notes_status": "complete"
+  "notes_status": "complete",
+  "original_pdf_file": "VOLD： Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "VOLD： Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation.pdf",
+    "summary": "内容梳理.pdf",
+    "supplement": "补充材料.pdf"
+  }
 }
