@@ -10,4 +10,7 @@
 | [Prompt调优.md](<Prompt调优.md>) | Prompt Engineering 的方法、边界和与微调的关系。 |
 | [CoT.md](<CoT.md>) | Chain-of-Thought 的作用、训练方式和推理能力关系。 |
 | [RAG.md](<RAG.md>) | 检索增强生成在 AI 产品中的离线索引、在线召回、rerank、上下文构造、评估和排查方法。 |
+| [Embedding 文本向量与双塔检索.md](<Embedding 文本向量与双塔检索.md>) | 双塔、池化、对比学习、难负样本及语义召回与索引精度。 |
+| [Reranker 重排序模型.md](<Reranker 重排序模型.md>) | Cross-Encoder、排序目标、MRR/NDCG、截断与证据支持。 |
+| [ColBERT 上下文后期交互检索.md](<ColBERT 上下文后期交互检索.md>) | token多向量、MaxSim、候选重排与端到端检索成本。 |
 | [Model Hallucination.md](<Model Hallucination.md>) | 模型幻觉的成因、检测和缓解方法。 |

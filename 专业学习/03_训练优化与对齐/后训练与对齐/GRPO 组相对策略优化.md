@@ -196,6 +196,22 @@ $$
 
 GRPO 可以直接从 Base Model 开始，算法本身不要求 SFT 冷启动。是否先做 SFT 取决于初始模型能否探索到有效答案、输出是否可解析以及 verifier 是否可靠。SFT 或 Reasoning SFT 常用于降低探索难度、改善格式和可读性，但不是必要前置条件。
 
+### 后续方法：长度、优势与裁剪分别怎么改
+
+本卡前面的公式是 GRPO 基础形式。比较后续方法时，至少分清优势是否除组标准差、损失在哪里取均值、概率比与裁剪的单元；算法名称不能替代这些设置。
+
+令 $\ell_{i,t}$ 表示某条回答的 token 级裁剪 surrogate，$L_i$ 为有效输出长度，$C$ 为固定常数。常见 GRPO 的组内聚合为 $\frac1G\sum_i\frac1{L_i}\sum_t\ell_{i,t}$；DAPO 的组内聚合为 $\frac1{\sum_iL_i}\sum_{i,t}\ell_{i,t}$；Dr. GRPO 使用 $\frac1{GC}\sum_{i,t}\ell_{i,t}$，并取消优势的组标准差缩放。上式暂不写 KL 项，以突出聚合差异。
+
+GSPO 则先计算 $s_i=\exp(\frac1{L_i}\sum_t\log\rho_{i,t})$，对整个序列的 $s_iA_i$ 裁剪并对回答平均。其长度归一化出现在序列概率比中，不等于简单把 GRPO 改成 token 均值。
+
+| 方法名称 | 发表期刊/会议或版本 | 创新性 | 不足与仍需处理的问题 |
+| --- | --- | --- | --- |
+| [DAPO](<DAPO 解耦裁剪与动态采样策略优化.md>) | 原始预印本，2025 | 解耦裁剪、动态采样、token聚合与超长塑形 | 重采样有成本，仍依赖可靠验证与探索 |
+| [Dr. GRPO](<Dr. GRPO 去偏组相对策略优化.md>) | 原始预印本，2025 | 修正实际长度和组标准差引入的权重 | 奖励尺度、有限组与离策略偏差仍需检查 |
+| [GSPO](<GSPO 组序列策略优化.md>) | 原始预印本，2025 | 使用长度归一化序列概率比与序列裁剪 | 可能掩盖局部极端比值，不自动解决后端偏差 |
+
+裁剪是在有利方向上使样本 surrogate 饱和，不把模型概率硬锁在区间。三类方法还要固定底座、数据、组大小、采样预算、奖励和独立评测；生成与训练的策略一致性、权重同步和异步数据问题见 [verl](<../训练框架与并行/verl 强化学习训练系统.md>)。
+
 ### 和 PPO、DPO 的区别
 
 GRPO、PPO、[DPO](<DPO 直接偏好优化.md>) 都服务于模型对齐或能力提升，但它们的训练范式不同。
@@ -213,7 +229,7 @@ GRPO、PPO、[DPO](<DPO 直接偏好优化.md>) 都服务于模型对齐或能�
 
 ### 适用场景
 
-GRPO 特别适合 **RLVR**，也就是 Reinforcement Learning with Verifiable Rewards。典型场景包括数学推理、代码生成、结构化输出、工具调用和部分 [Agent](<../../08_Agent/基础概念/Agent.md>) 任务。
+GRPO 特别适合 **RLVR**，也就是 Reinforcement Learning with Verifiable Rewards。典型场景包括数学推理、代码生成、结构化输出、工具调用和部分 [Agent](<../../06_Agent/基础概念/Agent.md>) 任务。
 
 数学题可以检查最终答案是否正确，代码题可以跑单测，格式任务可以做 JSON schema 校验，工具调用任务可以检查执行结果是否达成目标。这些任务的共同点是 reward 相对明确，不完全依赖人类主观偏好，因此更适合用 GRPO 这类在线 RL 方法强化模型的推理路径。
 
@@ -244,7 +260,7 @@ GRPO 省去了 Critic 的参数、优化器状态及训练计算，并能直接�
 
 ### 相关概念
 
-[PPO](<PPO 近端策略优化.md>) 是经典 policy optimization，GRPO 保留了它的策略更新和 KL 约束思想。[DPO](<DPO 直接偏好优化.md>) 是离线偏好优化，适合已有高质量偏好对的场景。[RLHF](<RLHF 基于人类反馈的强化学习.md>) 是更大的后训练框架，GRPO 可以作为其中的 RL 算法选择。[RLVR](<RLVR 可验证奖励强化学习.md>) 是 GRPO 常见的 reward 来源，尤其适合数学、代码和工具调用任务。[Agentic RL](<../../08_Agent/基础概念/Agentic RL 智能体强化学习.md>) 则把 RL 目标扩展到多步工具调用和任务轨迹。[Reward Model 与 Grader](<Reward Model 与 Grader 奖励模型与评分器.md>) 决定了 GRPO 的 reward 是否可靠，也是项目落地时最需要警惕的部分。
+[PPO](<PPO 近端策略优化.md>) 是经典 policy optimization，GRPO 保留了它的策略更新和 KL 约束思想。[DPO](<DPO 直接偏好优化.md>) 是离线偏好优化，适合已有高质量偏好对的场景。[RLHF](<RLHF 基于人类反馈的强化学习.md>) 是更大的后训练框架，GRPO 可以作为其中的 RL 算法选择。[RLVR](<RLVR 可验证奖励强化学习.md>) 是 GRPO 常见的 reward 来源，尤其适合数学、代码和工具调用任务。[Agentic RL](<../../06_Agent/基础概念/Agentic RL 智能体强化学习.md>) 则把 RL 目标扩展到多步工具调用和任务轨迹。[Reward Model 与 Grader](<Reward Model 与 Grader 奖励模型与评分器.md>) 决定了 GRPO 的 reward 是否可靠，也是项目落地时最需要警惕的部分。
 
 ## 面试应对
 

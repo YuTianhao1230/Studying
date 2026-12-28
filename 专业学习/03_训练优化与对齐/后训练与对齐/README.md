@@ -15,6 +15,9 @@
 | [PPO 近端策略优化.md](<PPO 近端策略优化.md>) | 用裁剪 surrogate 减少过度更新激励，含优势符号算例与 rollout 边界处理 |
 | [RFT 拒绝采样微调.md](<RFT 拒绝采样微调.md>) | 先生成候选并用 reward/verifier 筛选，再将高质量回答用于继续 SFT |
 | [GRPO 组相对策略优化.md](<GRPO 组相对策略优化.md>) | 用同一 prompt 下多条回答的组内相对 reward 更新模型，常用于推理 RL |
+| [DAPO 解耦裁剪与动态采样策略优化.md](<DAPO 解耦裁剪与动态采样策略优化.md>) | 解耦裁剪、有效组采样、token损失聚合与超长奖励塑形 |
+| [Dr. GRPO 去偏组相对策略优化.md](<Dr. GRPO 去偏组相对策略优化.md>) | 回答长度和组标准差权重偏差、固定长度常数及对照算例 |
+| [GSPO 组序列策略优化.md](<GSPO 组序列策略优化.md>) | 序列几何平均概率比、序列裁剪、梯度与数值边界 |
 | [RLVR 可验证奖励强化学习.md](<RLVR 可验证奖励强化学习.md>) | 用数学判题、单测、schema、工具结果等可验证信号作为 reward |
 | [Reward Model 与 Grader 奖励模型与评分器.md](<Reward Model 与 Grader 奖励模型与评分器.md>) | 负责给模型输出、候选答案或轨迹打分的偏好模型或规则评分器 |
 | [Reward Collapse 奖励坍缩.md](<Reward Collapse 奖励坍缩.md>) | 模型通过钻 reward 漏洞获得高分，但真实质量下降的现象 |

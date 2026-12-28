@@ -15,6 +15,9 @@
 | [DeepSeek](<DeepSeek.md>) | MoE、MLA、推理能力训练和效率优化路线。 |
 | [ViT](<ViT.md>) | 图像 Patch 序列化及 Transformer 视觉建模。 |
 | [CLIP](<CLIP.md>) | 图文对比学习、开放词表识别和跨模态表示对齐。 |
+| [SigLIP与SigLIP 2](<SigLIP 图文Sigmoid预训练.md>) | 逐对Sigmoid目标、多语言、辅助解码和稠密特征学习。 |
+| [DINO系列](<DINO 自监督视觉特征.md>) | EMA教师学生、DINOv2全局与Patch目标、DINOv3 Gram anchoring。 |
+| [MAE](<MAE 掩码自编码视觉预训练.md>) | 高掩码率、非对称Encoder-Decoder和掩码像素重建。 |
 | [ALBEF](<ALBEF.md>) | 图文对齐后融合、动量蒸馏和多阶段多模态预训练。 |
 | [TCL](<TCL.md>) | 细粒度图文对比与跨模态一致性学习。 |
 | [BLIP 与 BLIP-2](<BLIP与BLIP2.md>) | 图文理解与生成统一、Q-Former 连接视觉编码器和 LLM。 |

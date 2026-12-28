@@ -13,7 +13,12 @@
 | [KV_Cache与Prefill_Decode.md](<KV_Cache与Prefill_Decode.md>) | KV Cache、prefill/decode 阶段和显存吞吐瓶颈。 |
 | [Batching.md](<Batching.md>) | 静态 batching、dynamic batching、continuous batching 的区别。 |
 | [vLLM.md](<vLLM.md>) | vLLM、PagedAttention、continuous batching 和服务接口。 |
-| [量化.md](<量化.md>) | 权重量化、KV 量化和低比特推理的收益与风险。 |
+| [FlashAttention IO感知精确注意力.md](<FlashAttention IO感知精确注意力.md>) | 分块、在线Softmax、反向重计算及FlashAttention各代差异。 |
+| [SGLang与RadixAttention 前缀缓存复用.md](<SGLang与RadixAttention 前缀缓存复用.md>) | 基数树、前缀匹配、缓存驱逐及与vLLM的同口径比较。 |
+| [量化.md](<量化.md>) | 均匀量化、精度粒度、存储算例及权重、激活与KV量化。 |
+| [AWQ 激活感知权重量化.md](<AWQ 激活感知权重量化.md>) | 激活重要性、等价通道缩放、校准和低比特部署边界。 |
+| [GPTQ 二阶误差补偿量化.md](<GPTQ 二阶误差补偿量化.md>) | 层重建目标、输入二阶矩、逐步补偿和分块实现。 |
+| [SmoothQuant 激活平滑量化.md](<SmoothQuant 激活平滑量化.md>) | 激活离群值、困难迁移、缩放参数与W8A8执行。 |
 | [Speculative_Decoding.md](<Speculative_Decoding.md>) | 推测解码用小模型加速大模型生成的机制。 |
 | [TensorRT_LLM.md](<TensorRT_LLM.md>) | TensorRT-LLM 的编译优化和高性能推理。 |
 | [推理优化方法_并行策略.md](<推理优化方法_并行策略.md>) | 推理中的张量并行、流水并行、批处理和缓存优化。 |

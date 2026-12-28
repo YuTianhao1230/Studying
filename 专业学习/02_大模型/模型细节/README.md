@@ -8,8 +8,8 @@
 
 | 文件 | 内容说明 |
 | --- | --- |
-| [阶段性里程碑模型详解.md](<阶段性里程碑模型详解.md>) | Transformer、BERT、GPT、T5、ViT、CLIP、ALBEF、TCL、BLIP、Flamingo、LLaVA 等里程碑模型的横向总览。 |
-| [里程碑模型](<里程碑模型/README.md>) | BERT、GPT、T5、Llama、DeepSeek、ViT、CLIP、ALBEF、TCL、BLIP、Flamingo、LLaVA 单模型卡片索引。 |
+| [阶段性里程碑模型详解.md](<阶段性里程碑模型详解.md>) | 语言模型、视觉自监督、图文预训练与视觉语言连接的横向总览。 |
+| [里程碑模型](<里程碑模型/README.md>) | 语言模型及ViT、CLIP、SigLIP、DINO、MAE、ALBEF、BLIP、LLaVA等单模型卡片。 |
 | [当前SOTA模型详解.md](<当前SOTA模型详解.md>) | GPT/o 系列、Claude、Gemini、Qwen、DeepSeek、Llama、Mistral 等主流模型系列的架构与能力。 |
 | [模型架构对比与选型.md](<模型架构对比与选型.md>) | Decoder-only、Encoder-Decoder、Dense、MoE、长上下文、多模态连接器、推理模型和 Agent 模型的对比。 |
 | [Qwen千问架构.md](<Qwen千问架构.md>) | Qwen3 文本模型、Qwen3-VL 三模块架构、视频输入链路、Interleaved-MRoPE、DeepStack 和训练流程。 |

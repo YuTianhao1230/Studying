@@ -13,4 +13,4 @@
 | [大模型发展历史与 SOTA 迭代框架](<大模型发展历史与SOTA迭代框架.md>) | 从 GPT、Llama、Claude、Gemini、DeepSeek 等模型演进理解行业 SOTA 和训练范式变化。 |
 | [模型细节](<模型细节/README.md>) | Transformer、CLIP、ViT、ALBEF、TCL、Qwen、DeepSeek、GPT 等里程碑与 SOTA 模型详解。 |
 | [视觉多模态与生成模型](<视觉多模态与生成模型/README.md>) | 视觉基础、VLM/视频/grounding、多模态任务和扩散生成模型。 |
-| [应用与问题](<应用与问题/README.md>) | RAG、CoT、幻觉、Prompt 调优、NLP 与大模型关系等应用问题。 |
+| [应用与问题](<应用与问题/README.md>) | RAG、Embedding、Reranker、ColBERT、CoT、幻觉和Prompt调优。 |

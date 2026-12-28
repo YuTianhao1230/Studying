@@ -122,7 +122,7 @@
 | Qwen2.5-VL / 1M / Max / Omni | 2025-01\~03 | 视觉/长上下文/全模态 | 视觉 Agent、长上下文、全模态实时交互不足 | 文档解析、GUI/视频、1M 上下文、MoE Max、端到端全模态 | [Qwen2.5-VL](https://qwenlm.github.io/blog/qwen2.5-vl/) |
 | QwQ / QVQ | 2025-03 | 推理模型 | 通用 instruct 在复杂数学/视觉推理不足 | 强化学习驱动文本推理和视觉推理模型 | [Qwen blog index](https://qwenlm.github.io/page/3/) |
 | Qwen3 | 2025-04 | 开源混合思考模型 | 模型需要快速回答和深度推理可切换 | thinking/non-thinking 混合模式，dense+MoE，119 语言 | [Qwen3](https://qwenlm.github.io/zh/blog/qwen3/) |
-| Qwen3-Embedding/Reranker | 2025-06 | 检索/RAG | 生成模型之外，RAG 需要更强[召回](<../09_搜索推荐广告/召回粗排精排重排.md>)和排序 | 文本向量和重排模型，服务检索、聚类、分类和 RAG | [Qwen](https://qwen.ai/blog?id=qwen3-vl-embedding) |
+| Qwen3-Embedding/Reranker | 2025-06 | 检索/RAG | 生成模型之外，RAG 需要更强[召回](<../99_归档/03_搜索推荐广告/召回粗排精排重排.md>)和排序 | 文本向量和重排模型，服务检索、聚类、分类和 RAG | [Qwen](https://qwen.ai/blog?id=qwen3-vl-embedding) |
 | Qwen3-Coder | 2025-07 | Agentic coding | 代码模型需要仓库级理解和多步工具调用 | 面向 coding agent，支持长上下文、工具调用和软件工程任务 | [Qwen](https://qwen.ai/blog?id=qwen3-coder) |
 | Qwen3-VL / Qwen3Guard | 2025-09 | 视觉语言/安全 | 视觉 Agent、长视频、GUI、空间理解和安全审核不足 | Qwen3-VL 强化视觉感知/推理/GUI/长视频；Guard 做安全分类 | [Qwen3-VL](https://qwen.ai/blog?id=99f0335c4ad9ff6153e517418d48535ab6d8afef) |
 | Qwen3-VL-Embedding/Reranker | 2026-01 | 多模态检索 | 图文视频统一检索和跨模态重排不足 | 统一多模态向量和 reranker，服务视频/图文 RAG | [Qwen](https://qwen.ai/blog?id=qwen3-vl-embedding) |
@@ -179,7 +179,7 @@
 - 后训练演进：[后训练发展史与方法对比](<../03_训练优化与对齐/后训练与对齐/后训练发展史与方法对比.md>)
 - 架构与模型形态：[模型架构对比与选型](<模型细节/模型架构对比与选型.md>)
 - 多模态架构：[VLM 与 Vision Instruction Tuning](<视觉多模态与生成模型/多模态模型/VLM与Vision_Instruction_Tuning.md>)
-- Agent 系统：[Agent](<../08_Agent/基础概念/Agent.md>)
+- Agent 系统：[Agent](<../06_Agent/基础概念/Agent.md>)
 
 ## 面试应对
 

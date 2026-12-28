@@ -9,9 +9,11 @@
 | [模型评测与实验设计.md](<模型评测与实验设计.md>) | 评测集、A/B、SRM、CUPED、多重检验、消融和统计可信度设计。 |
 | [指标与统计计算.md](<指标与统计计算.md>) | 分类排序指标、概率校准、成本阈值、置信区间、配对 Bootstrap 和 A/B 样本量。 |
 | [实验分析与问题排查.md](<实验分析与问题排查.md>) | 实验结果异常、bad case、分桶分析和错误归因。 |
-| [LLM_Judge.md](<LLM_Judge.md>) | LLM-as-a-Judge 的适用场景、偏差和使用风险。 |
+| [LLM_Judge.md](<LLM_Judge.md>) | 评分规则、顺序交换、偏差探测、人工校准及重复评审统计。 |
+| [标注一致性与仲裁.md](<标注一致性与仲裁.md>) | Cohen κ、Krippendorff α、视频与坐标一致性及证据仲裁。 |
+| [Selective Prediction 拒答与风险覆盖.md](<Selective Prediction 拒答与风险覆盖.md>) | 覆盖率、接受风险、AURC、成本阈值和独立校准协议。 |
 | [数据泄漏与Benchmark污染.md](<数据泄漏与Benchmark污染.md>) | 训练/评测泄漏、benchmark contamination 和检测方法。 |
-| [训练数据构造与合成数据.md](<训练数据构造与合成数据.md>) | SFT、DPO、RLVR 等训练数据构造和合成数据质量控制。 |
+| [训练数据构造与合成数据.md](<训练数据构造与合成数据.md>) | 任务样本、合成筛选、标签噪声、样本外筛错、配比与消融。 |
 | [数据工程与数据质量.md](<数据工程与数据质量.md>) | 特征处理、数据泄漏、类别不平衡、版本、质量检查和数据治理方法。 |
 | [Hive_Spark与Feature_Store.md](<Hive_Spark与Feature_Store.md>) | Hive分区与建模、Spark执行及倾斜、特征存储与线上线下一致性。 |
 | [AI安全伦理与产品判断.md](<AI安全伦理与产品判断.md>) | AI 系统的安全、伦理、产品边界和风险判断。 |

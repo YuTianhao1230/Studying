@@ -7,5 +7,5 @@
 | 子目录 | 内容说明 |
 | --- | --- |
 | [视觉基础](<视觉基础/README.md>) | CNN、ResNet、ViT、检测分割、图像插值、OCR 和文档理解。 |
-| [多模态模型](<多模态模型/README.md>) | CLIP、BLIP、VLM、Video Understanding、Multimodal Grounding。 |
-| [生成模型](<生成模型/README.md>) | UNet、Latent Diffusion Models 等生成模型基础。 |
+| [多模态模型](<多模态模型/README.md>) | CLIP、BLIP、VLM、视觉压缩、高分辨率输入、视频理解与时间定位。 |
+| [生成模型](<生成模型/README.md>) | UNet、DDPM、LDM、DiT、Flow Matching与Rectified Flow。 |

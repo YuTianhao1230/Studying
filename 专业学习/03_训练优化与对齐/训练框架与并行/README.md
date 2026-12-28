@@ -14,6 +14,7 @@
 | [FSDP.md](<FSDP.md>) | PyTorch Fully Sharded Data Parallel 的 sharding 和通信流程。 |
 | [DeepSpeed.md](<DeepSpeed.md>) | DeepSpeed 训练框架、ZeRO、优化器和大模型训练工程能力。 |
 | [Megatron_LM.md](<Megatron_LM.md>) | Megatron-LM 的张量并行、流水线并行和大模型训练范式。 |
+| [verl 强化学习训练系统.md](<verl 强化学习训练系统.md>) | HybridFlow角色数据流、参数重分片、同步与异步训练及rollout校正。 |
 | [多GPU并行通信与吞吐优化.md](<多GPU并行通信与吞吐优化.md>) | 多 GPU 并行策略、集合通信、通信计算重叠、吞吐分析和通信损耗优化。 |
 | [分布式训练通信与故障排查.md](<分布式训练通信与故障排查.md>) | 并行策略、NCCL 集合通信、慢节点、Hang、OOM 和故障恢复。 |
 | [JAX与XLA.md](<JAX与XLA.md>) | JAX/XLA 的编译式训练、函数式编程和性能优化特点。 |

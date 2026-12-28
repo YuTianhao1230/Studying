@@ -34,6 +34,14 @@ vLLM 组合采用 PagedAttention 与 Continuous Batching：前者负责 KV Cache
 
 ![vLLM 服务架构与 PagedAttention](assets/vllm-serving-architecture.png)
 
+### 前缀缓存与注意力算子的分工
+
+vLLM 也支持 APC（Automatic Prefix Caching，自动前缀缓存）。它复用已经缓存的相同输入前缀，减少重复 prefill；当前官方文档说明其按完整块和之前全部token的依赖匹配，不能复用仅语义相似的段落。具体支持与默认设置需核对部署版本。
+
+PagedAttention 管理KV的物理分页，APC决定已有前缀是否可复用，[FlashAttention](<FlashAttention IO感知精确注意力.md>) 优化注意力kernel，[Continuous Batching](<Batching.md>) 管理请求动态进出。这些机制可以组合。SGLang的基数树缓存与同口径比较见 [RadixAttention](<SGLang与RadixAttention 前缀缓存复用.md>)，不能用“有无前缀缓存”简单区分两框架。
+
+前缀缓存主要节省重复输入计算，不消除后续decode。评测应分冷缓存和热缓存，固定输入输出长度与并发，同时看命中token数、驱逐量和尾延迟。来源：[vLLM APC官方文档](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/)，核验日期2026-12-28。
+
 ### vLLM 适合什么场景
 
 - LLM 在线服务。
