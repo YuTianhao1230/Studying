@@ -1,0 +1,73 @@
+{
+  "title": "ViDoRe V3: A Comprehensive Evaluation of Retrieval Augmented Generation in Complex Real-World Scenarios",
+  "venue": "ACL 2026 Long Papers",
+  "status": "正式会议论文；本地版本见 version_note",
+  "research_date": "2026-12-31",
+  "original_source_url": "https://arxiv.org/pdf/2601.08620v2",
+  "publication_page": "https://aclanthology.org/2026.acl-long.755/",
+  "version_note": "本地为作者公开 arXiv v2（2026-04-21）；ACL正式发表信息另由Anthology核验",
+  "original_pdf": {
+    "file": "ViDoRe V3： A Comprehensive Evaluation of Retrieval Augmented Generation in Complex Real-World Scenarios.pdf",
+    "pages": 31,
+    "bytes": 13225320,
+    "sha256": "ade2ec20fdaac8d99b3550a008b49b9092b91075baa49193e55275004fdffc4b"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      3,
+      6,
+      8,
+      9
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 7034778,
+    "sha256": "172762238e10e4e2b2bae4e8bd6d4ec5e9c5dee1829c0b4a6d2300f07ccdd0b3",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "022917595ea2b8de1fc90f03f656998ea9327c7b10d7f2db95497bfaef15708d",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      13,
+      31
+    ],
+    "description": "从本目录原文提取完整页面，可能含分界页的参考文献；不是作者另外发布的独立附件。"
+  },
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://aclanthology.org/2026.acl-long.755/",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://aclanthology.org/attachments/2026.acl-long.755.checklist.pdf",
+      "https://github.com/",
+      "https://github.com/acl-org/acl-anthology/",
+      "https://github.com/acl-org/acl-anthology/issues/new?template=99-bulk-metadata-correction.yml",
+      "https://github.com/acl-org/acl-anthology/tree/eef02b356f93612067f01cffc2a500019bcc9f16",
+      "https://github.com/…),"
+    ],
+    "results": [
+      {
+        "url": "https://aclanthology.org/attachments/2026.acl-long.755.checklist.pdf",
+        "http_status": 200,
+        "file": "作者检查清单.pdf"
+      }
+    ],
+    "boundary": "论文发布页及公开作者附件入口；不声称检索了所有私人材料。OpenReview API 403 时使用正式论文集页补查。"
+  },
+  "author_attachments": [
+    {
+      "file": "作者检查清单.pdf",
+      "source_url": "https://aclanthology.org/attachments/2026.acl-long.755.checklist.pdf",
+      "bytes": 65725,
+      "sha256": "5c797514187f1fc2dc31fa9ecca55f20ea82388ef9e32cf4887353d925a3f073"
+    }
+  ]
+}

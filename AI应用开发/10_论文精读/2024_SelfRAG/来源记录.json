@@ -1,0 +1,73 @@
+{
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "arxiv_metadata_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "status": "ICLR 2024；本地 arXiv v1",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2310.11511",
+  "version": "v1",
+  "version_history": "Submission history From: Akari Asai [ view email ] [v1] Tue, 17 Oct 2023 18:18:32 UTC (896 KB)",
+  "authors": [
+    "Asai, Akari",
+    "Wu, Zeqiu",
+    "Wang, Yizhong",
+    "Sil, Avirup",
+    "Hajishirzi, Hannaneh"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2310.11511",
+    "https://arxiv.org/pdf/2310.11511v1"
+  ],
+  "download_url": "https://arxiv.org/pdf/2310.11511",
+  "original_pdf": {
+    "file": "Self-RAG： Learning to Retrieve, Generate, and Critique through Self-Reflection.pdf",
+    "pages": 30,
+    "bytes": 1405127,
+    "sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      2,
+      4,
+      5,
+      8,
+      9
+    ],
+    "body_pages": 3,
+    "pages": 8,
+    "bytes": 1117837,
+    "sha256": "b7f2cf8f668741115b81037194b3f4a260adab176cf93344e745ebb6b4f997ca",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "ed54988af4ba93bae068aa7cb89a3c31751458bff17c28d527a6036c93bfba11",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      16,
+      30
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://selfrag.github.io/"
+  ],
+  "experiments_reproduced_locally": false,
+  "publication_page": "https://openreview.net/forum?id=hSyW5go0v8",
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2310.11511",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

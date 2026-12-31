@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen3-8B",
+  "revision": null,
+  "max_seq_length": 4096,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
+  "epochs": 2,
+  "micro_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "learning_rate": 0.0001,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.01,
+  "seed": 42
+}

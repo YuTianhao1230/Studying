@@ -1,0 +1,64 @@
+{
+  "number": 48,
+  "short_name": "TROVE",
+  "folder": "48_TROVE",
+  "title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
+  "research_date": "2026-12-31",
+  "research_track": "可靠教师与在线蒸馏",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv与原文；未取得会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.10933",
+    "https://arxiv.org/pdf/2612.10933v1"
+  ],
+  "arxiv_id": "2612.10933",
+  "version": "2612.10933v1",
+  "version_history": "[Submitted on 7 Dec 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.10933v1",
+    "file": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation.pdf",
+    "pages": 19,
+    "bytes": 5436591,
+    "sha256": "534894232bc6a49d46a0bc5ce3bb61a66759024f2e7ce36122a56db8b030443e",
+    "pdf_title": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation",
+    "first_page": "               Meta-Learning for Token-level Visual Evidence Selection\n                                in On-Policy Self-Distillation\n\n\n                          Shouang Wei1,2, Shuzhen Bi4, Renzhong Li2,3,\n               Dongming Han2,3, Sen Cui5, Zhikang Chen5, Xin Lin1,†, Min Zhang1,‡,†\n           1East China Normal University, 2HiThink, 3Zhejiang University, 4USTC, 5Tsinghua University\n                ‡Project leader   shouangwei@stu.ecnu.edu.cn   †Corresponding authors: mzhang@cs.ecnu.edu.cn, xlin@cs.ecnu.edu.cn\n\n\n\n\n\n                                                                                                                                                                            Question: What type of bird is perched on the top of the structure?   Question: What is the name of the famous clock tower shown in the image?\n                                                                                                                                                                             Options: A: seagull, B: pigeon, C: sparrow, D: dove.                  Options: A: Westminster Tower, B: Elizabeth Tower, C: Clock Tower, D: Big Ben.                       Abstract                                                                  Answer: A: seagull.                                          Answer: D: Big Ben.2026\n\n        Recent studies use on-policy self-distillation (OPSD) to\n        address the tendency of multimodal large language mod-Dec         els (MLLMs) to overlook critical local details by giving\n7   teachers privileged inputs via pixel-level operations such\n        as cropping and magnification. However, constructing ev-\n        idence from contiguous regions includes irrelevant content\n       and does not assess whether evidence improves learning.                       (a) Pixel-level (left) vs. Token-level (right)              (b) Mismatch between high attention scores (blue boxes)\n                                                                                                                                                                                    visual evidence selection.                               vs. high contribution scores (yellow boxes).\n      We propose TROVE, a meta-learning framework for token-\n         level visual evidence selection. A question-conditioned vi-      Figure 1.  Motivating experiments for token-level visual evi-[cs.CV]   sual evidence router assigns continuous weights to tokens     dence selection. (a) Token-level weighting emphasizes the seag-\n       from local views, constructing more targeted privileged ev-       ull within a crop that also contains surrounding content. (b) The\n        idence for teacher supervision. Since visual relevance does      top 10% of regions by attention to question tokens (blue) and by\n        not necessarily imply effective supervision, we introduce      contribution to correct answer prediction (yellow) differ.\n         bilevel optimization to align evidence selection with gains\n                                                              guage models (MLLMs):  they often overlook visual de-         in student performance.  In the inner loop, the evidence-\n                                                                                        tails relevant to the input question, resulting in errors in       enhanced teacher supervises the student through OPSD\n                                                                          visual understanding and reasoning [11, 12, 33, 40]. These        along student-generated trajectories.  In the outer loop,\n                                                             methods construct privileged visual evidence for the teacher       two virtual distillation updates start from the same student\n                                                                  through pixel-level operations, such as cropping and mag-          state, with the teacher receiving or withholding selected ev-\n                                                                       nifying question-relevant image regions [3, 24, 36, 42]. By        idence. A causal contrast loss on correct-answer probabili-\n                                                           making local details more accessible to the teacher, this          ties and an answer cross-entropy loss, evaluated on a sepa-\n                                                                   evidence strengthens its supervision of the student along         rate batch, jointly optimize Router through virtual updates.\n                                                                      student-generated response trajectories, helping the student        Alternating student and router updates progressively refine\n                                                                             better exploit critical visual information. However, select-        evidence selection and teacher supervision, helping the stu-arXiv:2612.10933v1                                                                ing evidence as contiguous image regions inevitably retains        dent better exploit critical visual details. TROVE achieves\n                                                                   surrounding content that may be irrelevant to the question,        average accuracies of 81.49% across six visual understand-\n                                                             and does not establish whether the selected evidence helps        ing benchmarks and 88.41% across four out-of-distribution\n                                                                        students develop their visual understanding.      (OOD) benchmarks, exceeding the SOTA baseline by 1.81\n       and 2.31 percentage points, respectively. Ablation studies        Figure 1  illustrates why  privileged  visual evidence\n        confirm the effectiveness of core components. Code is avail-     should be both targeted and evaluated through its effect on\n        able at https://github.com/ECNU-RAIL/TROVE.     student learning. In Figure 1(a), a pixel-level crop retains\n                                                                            parts of the structure around the seagull, while question-\n                                                                     conditioned token weighting emphasizes the bird within the\n        1. Introduction                                    same crop. Yet more focused evidence does not necessar-\n                                                                                    ily provide better supervision. In Figure 1(b), the regions\n       Recent  studies have adopted  on-policy  self-distillation      that receive the most attention from question tokens differ\n      (OPSD) to address a limitation of multimodal large lan-     from those whose removal most reduces the model’s proba-"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "figure_table_pages": [
+    3,
+    6,
+    7,
+    8,
+    12,
+    14,
+    15,
+    16,
+    17
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Meta-Learning for Token-level Visual Evidence Selection in On-Policy Self-Distillation.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

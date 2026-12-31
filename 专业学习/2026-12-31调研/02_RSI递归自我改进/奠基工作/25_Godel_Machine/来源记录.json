@@ -1,0 +1,74 @@
+{
+  "arxiv_metadata_title": "Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+  "arxiv_metadata_authors": [
+    "Schmidhuber, Juergen"
+  ],
+  "arxiv_metadata_abstract": "Abstract: We present the first class of mathematically rigorous, general, fully self-referential, self-improving, optimally efficient problem solvers. Inspired by Kurt Goedel's celebrated self-referential formulas (1931), such a problem solver rewrites any part of its own code as soon as it has found a proof that the rewrite is useful, where the problem-dependent utility function and the hardware and the entire initial code are described by axioms encoded in an initial proof searcher which is also part of the initial code. The searcher systematically and efficiently tests computable proof techniques (programs whose outputs are proofs) until it finds a provably useful, computable self-rewrite. We show that such a self-rewrite is globally optimal - no local maxima! - since the code first had to prove that it is not useful to continue the proof search for alternative self-rewrites. Unlike previous non-self-referential methods based on hardwired proof searchers, ours not only boasts an optimal order of complexity but can optimally reduce any slowdowns hidden by the O()-notation, provided the utility of such speed-ups is provable at all.",
+  "original_title_note": "PDF首页完整标题使用Gödel Machines；arXiv元数据标题另存。",
+  "source_discrepancies": [
+    "采用PDF首页Gödel Machines完整标题，arXiv元数据标题另存；2003首发与2006修订并列记录。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "理论上全部软件及证明搜索器",
+    "inherited": "switchprog修改后的软件",
+    "reuse": "新软件继续求解与证明搜索",
+    "independent_test": "形式定理，无现代模型实验",
+    "fixed": "硬件、形式效用及初始公理前提",
+    "assessment": "理论定义与条件性最优，不能当作现实有效性实证"
+  },
+  "focus_figure_pages": [
+    6
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 25,
+  "short_name": "Godel_Machine",
+  "folder": "25_Godel_Machine",
+  "title": "Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+  "research_date": "2026-12-31",
+  "research_track": "形式化自修改基础",
+  "status": "理论奠基",
+  "venue": "理论奠基；2003首发预印本，cs/0309048v5，2006-12-17更新；本轮未核定其他出版版本",
+  "venue_verification": {
+    "author_claim": "29 pages, 1 figure, minor improvements, updated references",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/cs/0309048",
+    "https://arxiv.org/pdf/cs/0309048v5"
+  ],
+  "arxiv_id": "cs/0309048",
+  "version": "cs/0309048v5",
+  "version_history": "[Submitted on 25 Sep 2003 ( v1 ), last revised 17 Dec 2006 (this version, v5)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/cs/0309048v5",
+    "file": "Gödel Machines： Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements.pdf",
+    "pages": 30,
+    "bytes": 247365,
+    "sha256": "1b9e2aa5504e3c6709bbde5c37c0f56561f62ec40684e4d4388116ee8b780ffd",
+    "pdf_title": "Gödel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements",
+    "first_page": "                                  TR IDSIA-19-03, Version 5\n                                December 2006, arXiv:cs.LO/0309048 v5\n                                                 (v1: 25 September 2003)\n\n                   G¨odel Machines: Self-Referential\n                 Universal Problem Solvers Making\n                Provably Optimal Self-Improvements2006\n                                                       J¨urgen Schmidhuber\n                              IDSIA, Galleria 2, 6928 Manno-Lugano, Switzerland &Dec\n                  TU M¨unchen, Boltzmannstr. 3, 85748 Garching, M¨unchen, Germany\n17              juergen@idsia.ch - http://www.idsia.ch/˜juergen\n\n\n\n                                                       Abstract[cs.LO]            We present the ﬁrst class of mathematically rigorous, general, fully self-referential, self-\n                    improving, optimally efﬁcient problem solvers.  Inspired by Kurt G¨odel’s celebrated self-\n                       referential formulas (1931), such a problem solver rewrites any part of its own code as soon\n                     as it has found a proof that the rewrite is useful, where the problem-dependent utility func-\n                      tion and the hardware and the entire initial code are described by axioms encoded in an initial\n                    proof searcher which is also part of the initial code. The searcher systematically and in an\n                     asymptotically optimally efﬁcient way tests computable proof techniques (programs whose\n                     outputs are proofs) until it ﬁnds a provably useful, computable self-rewrite. We show that such\n                   a self-rewrite is globally optimal—no local maxima!—since the code ﬁrst had to prove that it\n                          is not useful to continue the proof search for alternative self-rewrites. Unlike Hutter’s previous\n                      non-self-referential methods based on hardwired proof searchers, ours not only boasts an opti-\n                 mal order of complexity but can optimally reduce any slowdowns hidden by the O()-notation,\n                    provided the utility of such speed-ups is provable at all.arXiv:cs/0309048v5\n                 Keywords: self-reference, reinforcement learning, problem solving, proof techniques, optimal\n                     universal search, self-improvement\n\n                    G¨odel machine publications up to 2006 (100 years after Kurt G¨odel’s birth, and 75 years\n                        after his landmark paper [11] laying the foundations of theoretical computer science): [45, 47,\n                     48, 49, 50, 51]."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    12
+  ],
+  "figure_table_pages": [
+    6
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Gödel Machines： Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Gödel Machines： Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

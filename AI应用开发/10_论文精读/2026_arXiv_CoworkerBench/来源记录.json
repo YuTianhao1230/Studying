@@ -1,0 +1,74 @@
+{
+  "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
+  "arxiv_metadata_title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
+  "status": "arXiv 2026",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2611.36650",
+  "version": "v1",
+  "version_history": "Submission history From: Victor Barres [ view email ] [v1] Thu, 26 Nov 2026 21:12:10 UTC (924 KB)",
+  "authors": [
+    "Barres, Victor",
+    "Mekala, Bharat",
+    "Barton, Aden",
+    "Lim, Harin",
+    "Quiliche, Leonardo Montes",
+    "Silva, Ryan"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2611.36650",
+    "https://arxiv.org/pdf/2611.36650v1"
+  ],
+  "download_url": "https://arxiv.org/pdf/2611.36650",
+  "original_pdf": {
+    "file": "CoworkerBench： Evaluating AI Agents as Coworkers in a Living Organization.pdf",
+    "pages": 59,
+    "bytes": 1346265,
+    "sha256": "c5634ed5489ac2b73c25e31dfd20cc0c2716923f6d7570f73c8c17e57fe61d7c"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      3,
+      6,
+      8,
+      11
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 318835,
+    "sha256": "47b8042841199620cbfc929aec2563d0a2d00677b5a7d647f5e4a3fd2455d6ae",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "0e4a241ee62ffe6085964c3d1e2a6a2a1343b486acccf551df3128a1a577a3c5",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      19,
+      59
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://coworkerbench.mercor.com",
+    "https://github.com/Mercor-Intelligence/coworker-bench",
+    "https://huggingface.co/datasets/mercor/coworker-bench"
+  ],
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2611.36650",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

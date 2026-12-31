@@ -1,0 +1,68 @@
+{
+  "number": 43,
+  "short_name": "VISTA",
+  "folder": "43_VISTA",
+  "title": "VISTA: Internalizing Collective Visual Experience via On-Policy Distillation for Active Multimodal Agents",
+  "research_date": "2026-12-31",
+  "research_track": "可靠教师与在线蒸馏",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv与原文；未取得会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2609.38086",
+    "https://arxiv.org/pdf/2609.38086v1"
+  ],
+  "arxiv_id": "2609.38086",
+  "version": "2609.38086v1",
+  "version_history": "[Submitted on 29 Sep 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2609.38086v1",
+    "file": "VISTA： Internalizing Collective Visual Experience via On-Policy Distillation for Active Multimodal Agents.pdf",
+    "pages": 22,
+    "bytes": 3501552,
+    "sha256": "f45e0ad7be8ffd1d2302d2ce46205f0c7870c07291f5441bb6e36ba17ee73305",
+    "pdf_title": "VISTA: Internalizing Collective Visual Experience via On-Policy Distillation for Active Multimodal Agents",
+    "first_page": "       VISTA: Internalizing Collective Visual Experience via\n       On-Policy Distillation for Active Multimodal Agents\n            Zheng Jiang, Houde Qian, Yiming Chen, Ling Li, Chaoyang Li, Yueqi Li, Yuxuan Liu, Lifeng Sun†\n               Tsinghua University     |  †Corresponding author\n\n              Active multimodal agents use visual tools to acquire task-relevant evidence while reasoning. Although\n              reinforcement learning samples multiple interaction trajectories per input, outcome-based objectives\n              primarily use the group to estimate scalar advantages, leaving complementary visual discoveries\n             underused. We introduce VISTA, which internalizes collective visual experience through on-policy\n                 distillation by turning observations from same-input rollouts into shared supervision. Collective visual\n              experience distillation (CVED) organizes these observations with their interaction context and aligns\n           them with individual decisions, while heterogeneity-aware policy improvement (HAPI) reinforces\n               successful trajectories and provides experience-guided distillation for unsuccessful attempts. An2026\n              experience-conditioned teacher evaluates the student’s sampled response prefixes, allowing discoveries\n            from one trajectory to guide learning in another without replacing the student’s original history or\n              generating new target trajectories. The trained agent retains its visual tools and acts using its ownSep\n               interaction history. VISTA achieves the strongest average performance among the evaluated active\n             multimodal agents of comparable size and consistently outperforms same-backbone training baselines29\n              across fine-grained perception and general reasoning tasks, demonstrating the value of collective\n              experience for active multimodal learning.\n\n               Code: https://github.com/jiangz20/VISTA\n                Contact: jz24@mails.tsinghua.edu.cn, sunlf@tsinghua.edu.cn[cs.CV]\n\n       1  Introduction\n\n         Multimodal agents are moving beyond answering questions from a fixed image toward actively acquiring the\n          evidence required to solve them. They can inspect local regions with crop and zoom tools, transform returned\n           views, and chain visual actions with reasoning or search (Wu and Xie, 2023; Hu et al., 2024; Shen et al., 2024).\n          This setting makes visual interaction part of the policy. Success depends not only on what the model knows,\n         but also on whether it acquires useful evidence and incorporates it into subsequent decisions. Reinforcement\n          learning has therefore become a natural training paradigm for active multimodal agents. Recent systems\n         sample multiple tool-using trajectories for each image–question pair and use verifiable outcomes to reinforce\n            effective behavior (Zheng et al., 2025; Wu et al., 2025; Wang et al., 2025a; Liu et al., 2025; Yang et al., 2026b;\n         Shao et al., 2024).\n\n         However, current outcome-based objectives use a rollout group primarily as a source of scalar comparisons.arXiv:2609.38086v1     Once relative advantages have been computed, the visual discoveries made by one trajectory are not directly\n           available to the others: a trajectory that finds a decisive region can teach its peers only through a reward\n            difference. This creates an experience-utilization gap. The group may collectively contain the evidence needed\n           to solve a task, including useful observations from partial attempts, yet most of this task-specific experience\n          disappears after the policy update. On-policy distillation offers a natural way to narrow this gap by evaluating\n          a student’s response under an enhanced context and thereby providing denser token-level supervision (Penaloza\n           et al., 2026; Ye et al., 2026; Yang et al., 2026a). Visual approaches derive supervision from privileged regional\n          views, generated visual thoughts, or contrasts between visual inputs (Yuan et al., 2026; Cai et al., 2026; Li\n           et al., 2026; Liang et al., 2026).\n\n         Applying visual OPD to active multimodal agents nevertheless leaves two problems unresolved. The first\n          concerns the source of privileged supervision. Existing approaches enrich teacher predictions through privileged\n          context or visual contrast, but leave open how to exploit complementary evidence discovered across the agent’s\n        own same-input interaction rollouts. Turning these discoveries into supervision requires organizing their"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    22
+  ],
+  "figure_table_pages": [
+    3,
+    6,
+    7,
+    8,
+    9,
+    14,
+    16,
+    17,
+    19,
+    20
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "VISTA： Internalizing Collective Visual Experience via On-Policy Distillation for Active Multimodal Agents.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "VISTA： Internalizing Collective Visual Experience via On-Policy Distillation for Active Multimodal Agents.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Towards a Science of AI Agent Reliability",
+  "arxiv_metadata_title": "Towards a Science of AI Agent Reliability",
+  "status": "ICML 2026；本地 arXiv v3，早期 v2 另存",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2602.16666",
+  "version": "v3",
+  "version_history": "Submission history From: Stephan Rabanser [ view email ] [v1] Wed, 18 Feb 2026 18:05:44 UTC (1,371 KB) [v2] Mon, 23 Feb 2026 18:49:07 UTC (1,448 KB) [v3] Tue, 2 Jun 2026 02:15:05 UTC (986 KB)",
+  "authors": [
+    "Rabanser, Stephan",
+    "Kapoor, Sayash",
+    "Kirgis, Peter",
+    "Liu, Kangheng",
+    "Utpala, Saiteja",
+    "Narayanan, Arvind"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2602.16666v2",
+    "https://arxiv.org/pdf/2602.16666v3"
+  ],
+  "download_url": "https://arxiv.org/pdf/2602.16666v3",
+  "original_pdf": {
+    "file": "Towards a Science of AI Agent Reliability.pdf",
+    "pages": 52,
+    "bytes": 1901122,
+    "sha256": "f6347ad130f009ea385cfa341a32fd1c7d757d65458b4d1d73dae5c3a28a2ccf"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ],
+    "body_pages": 4,
+    "pages": 10,
+    "bytes": 498956,
+    "sha256": "63d93915ea7406ff5d3f53b8e092f3b6608dd962b470e088df840b05fc00ffa3",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "e236aa313741ac8b1eeacf3c6d4475cee91ad2452f0b66fe26e06943fc8a3e69",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      15,
+      52
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [],
+  "experiments_reproduced_locally": false,
+  "publication_page": "https://proceedings.mlr.press/v306/rabanser26a.html",
+  "historical_version": {
+    "file": "Towards a Science of AI Agent Reliability（arXiv v2，历史版本）.pdf",
+    "url": "https://arxiv.org/pdf/2602.16666v2",
+    "pages": 66,
+    "sha256": "fffde285a0079bffc880b6600a2cc62b79e0b002fa308e1171cdc5f0e2994f6f",
+    "note": "仅供版本比较；结果一致性公式已在 v3 修订。"
+  },
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2602.16666v2",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

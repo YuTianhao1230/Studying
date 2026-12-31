@@ -1,0 +1,70 @@
+{
+  "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+  "arxiv_metadata_title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+  "status": "arXiv 2026",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2612.10884",
+  "version": "v1",
+  "version_history": "Submission history From: Dongyang Fan [ view email ] [v1] Mon, 7 Dec 2026 11:44:52 UTC (2,126 KB)",
+  "authors": [
+    "Fan, Dongyang",
+    "Gronskiy, Alex",
+    "Vasseur, JP",
+    "Nushi, Besmira"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2612.10884",
+    "https://arxiv.org/pdf/2612.10884v1"
+  ],
+  "download_url": "https://arxiv.org/pdf/2612.10884",
+  "original_pdf": {
+    "file": "DejaVuBench： Do Agents Learn from Experience over Ultra-Long Horizons？.pdf",
+    "pages": 35,
+    "bytes": 2652879,
+    "sha256": "bfca4c3e87cab563724364a4307244a35cdb51a207fba72d0183ede48310fee3"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      5,
+      6,
+      8,
+      9,
+      10,
+      11
+    ],
+    "body_pages": 4,
+    "pages": 10,
+    "bytes": 609156,
+    "sha256": "112118ff13b1681c5dbe6ab1f0161f6f984e83830fcbb9aba119618997ddb7b8",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "37aeae383ed0416f3d23dbf98124cd8aa6f34108610081f9b8ad1353d18de841",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      21,
+      35
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [],
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2612.10884",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

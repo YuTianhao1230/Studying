@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" role="img" aria-label="法律问答Agent架构，重点为引用核验">
+  <style>
+    .node{fill:#f7f8f8;stroke:#cbd3d1;stroke-width:1.5}
+    .focus{stroke:#557b75;stroke-width:2.5}
+    .edge{fill:none;stroke:#6c7d78;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+    text{font-family:"DejaVu Sans","Droid Sans Fallback","Noto Sans CJK SC",sans-serif;text-anchor:middle;fill:#263532;font-size:15px}
+    .meta{fill:#596b66;font-size:13px}
+  </style>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L7 4 L1 7 Z" fill="#6c7d78"/></marker></defs>
+  <path class="edge" d="M218 85 L285 85"/>
+  <path class="edge" d="M435 85 L505 85"/>
+  <path class="edge" d="M590 120 L590 210"/>
+  <path class="edge" d="M285 210 Q285 170 345 170 L360 170 Q375 170 375 154 L375 120"/>
+  <path class="edge" d="M365 245 L397 245 Q413 245 413 229 L413 186 Q413 170 429 170 L554 170 Q570 170 570 154 L570 120"/>
+  <rect class="node" x="48" y="50" width="170" height="70" rx="8"/>
+  <text x="133" y="78">个人问题与事实</text><text class="meta" x="133" y="102">所在地、日期、证据</text>
+  <rect class="node" x="285" y="50" width="150" height="70" rx="8"/>
+  <text x="360" y="78">受约束的Agent</text><text class="meta" x="360" y="102">追问、检索、分析</text>
+  <rect class="node focus" x="505" y="50" width="165" height="70" rx="8"/>
+  <text x="587.5" y="78">引用核验</text><text class="meta" x="587.5" y="102">整条、版本、结论支持</text>
+  <rect class="node" x="175" y="210" width="190" height="70" rx="8"/>
+  <text x="270" y="238">官方知识库</text><text class="meta" x="270" y="262">法条与案例，保留版本</text>
+  <rect class="node" x="475" y="210" width="195" height="70" rx="8"/>
+  <text x="572.5" y="238">可追溯的回答</text><text class="meta" x="572.5" y="262">依据、行动、待确认事实</text>
+</svg>

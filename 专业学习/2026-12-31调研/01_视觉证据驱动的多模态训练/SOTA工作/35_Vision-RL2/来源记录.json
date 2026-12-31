@@ -1,0 +1,67 @@
+{
+  "number": 35,
+  "short_name": "Vision-RL2",
+  "folder": "35_Vision-RL2",
+  "title": "Region-Level Policy Optimization for Fine-grained MLLM Perception",
+  "research_date": "2026-12-31",
+  "research_track": "细粒度感知与对象绑定",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv与原文；未取得特定会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2609.19745",
+    "https://arxiv.org/pdf/2609.19745v1"
+  ],
+  "arxiv_id": "2609.19745",
+  "version": "2609.19745v1",
+  "version_history": "[Submitted on 17 Sep 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2609.19745v1",
+    "file": "Region-Level Policy Optimization for Fine-grained MLLM Perception.pdf",
+    "pages": 18,
+    "bytes": 1833115,
+    "sha256": "669bf07a53bdd05c939f85c47da3212754fe8c164c3154484939c1e6b0c26d9b",
+    "pdf_title": "Region-Level Policy Optimization for Fine-grained MLLM Perception",
+    "first_page": "                     Preprint\n\n\n         REGION-LEVEL POLICY OPTIMIZATION FOR FINE-\n         GRAINED MLLM PERCEPTION\n\n\n                 Yuheng Shi1, Xiaohuan Pei1, Minjing Dong2, Chang Xu1\n                     1University of Sydney   2City University of Hong Kong\n                     {yuheng.shi, xiaohuan.pei, c.xu}@sydney.edu.au, minjdong@cityu.edu.hk\n\n                                     ABSTRACT\n\n                            Fine-grained visual perception in multimodal large language models (MLLMs) is\n                      commonly improved by raising the resolution, but the added visual tokens inflate\n                            vision-encoding and language-model prefilling costs. We show that the two oper-\n                              ations underlying fine-grained perception, localizing the region of interest (RoI)\n                         and recognizing its content, have different resolution requirements. In a controlled2026                              diagnostic, localization tolerates roughly 3–4× stronger token compression than\n                              recognition, which motivates localizing from a coarse view and concentrating res-\n                              olution on the selected evidence. Decoding coordinates with the MLLM can beSep                         trained end-to-end from answers, but costs a full model pass per query and de-\n17                     pendsmodel’sonattentiongroundingis fast,ability.but Ainheritslightweightthe noiseproposalof its networkattention distilledtargets. fromThe RoIthe\n                         from the proposal network reaches the answer through a discrete region choice,\n                           so its faithfulness to the answer cannot supervise the network. We therefore op-\n                             timize the proposal network with region-level reinforcement learning, which we\n                                 call Vision-RL2. It treats coherent regions as actions, and a frozen MLLM reader\n                             scores each one by how its removal changes the answer likelihood. Complemen-\n                               tary subtractive and additive objectives suppress distracting proposals and recover[cs.CV]                           missing evidence, updating only the predictor without region annotations, re-\n                          sponse sampling, or reasoning trajectories. The refined proposal further enables a\n                             sparse encoding that magnifies evidence and excludes background tokens. Across\n                               six fine-grained benchmarks and four MLLM backbones, Vision-RL2 improves\n                           accuracy over the base model at every token budget and surpasses its largest-\n                           budget accuracy with about 4× fewer visual tokens. Under the same token limit,\n                          Vision-RL2 also outperforms previous state-of-the-art methods that fully finetune\n                             the base model, while training an order of magnitude fewer parameters. Code is\n                              available at https://github.com/YuHengsss/VisionRL2.\n\n\n              1  INTRODUCTION\n\n                  Multimodal large language models (MLLMs) (Bai et al., 2025; Liu et al., 2023) still struggle with\n                     fine-grained details, as small text, distant objects, and cluttered high-resolution scenes reduce ac-\n                   curacy even when coarse scene understanding remains reliable (Tong et al., 2024; Wu & Xie,arXiv:2609.19745v1              2023; Zhang et al., 2025a). The direct remedy is to increase the input image resolution, which\n                   produces more visual tokens and increases both vision-encoding and language-model costs. As\n                    answer-relevant evidence often occupies a small fraction of the image, efficient perception requires\n                     allocating high-resolution processing selectively rather than uniformly across the image.\n\n                 Answering a fine-grained visual question generally involves two perceptual operations, first localiz-\n                    ing the relevant evidence and then recognizing its content. Standard MLLMs and recent privileged-\n                  view distillation methods (Wei et al., 2026; Yuan et al., 2026) optimize fine-grained perception\n                    within the full model, without exposing localization and recognition as separate stages. Prior work\n                 shows quantitatively that MLLMs can concentrate attention on the ground-truth region even when\n                    they answer incorrectly (Zhang et al., 2025a), suggesting that recognition may fail despite an intact\n                      localization signal. Following this insight, we build a controlled diagnostic on ZoomBench (Wei\n                       et al., 2026) with Qwen3.5-4B. The model predicts an RoI box from the scene, then answers from\n                     the resulting crop under a cap of at most 128 visual tokens. On filtered cases that this pipeline an-\n                  swers correctly at full resolution and that are not solvable from the question alone, the localization\n                 sweep compresses only the scene from which the box is re-predicted, while the recognition sweep\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    18
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Region-Level Policy Optimization for Fine-grained MLLM Perception.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Region-Level Policy Optimization for Fine-grained MLLM Perception.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

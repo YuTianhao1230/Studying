@@ -14,6 +14,7 @@
 | [DPO 直接偏好优化.md](<DPO 直接偏好优化.md>) | 直接用 chosen/rejected 偏好对优化模型，降低 RLHF 工程复杂度 |
 | [PPO 近端策略优化.md](<PPO 近端策略优化.md>) | 用裁剪 surrogate 减少过度更新激励，含优势符号算例与 rollout 边界处理 |
 | [RFT 拒绝采样微调.md](<RFT 拒绝采样微调.md>) | 先生成候选并用 reward/verifier 筛选，再将高质量回答用于继续 SFT |
+| [STaR 自学推理器.md](<STaR 自学推理器.md>) | 自生成推理、答案过滤、rationalization、原始基础模型初始化与监督自训练边界 |
 | [GRPO 组相对策略优化.md](<GRPO 组相对策略优化.md>) | 用同一 prompt 下多条回答的组内相对 reward 更新模型，常用于推理 RL |
 | [DAPO 解耦裁剪与动态采样策略优化.md](<DAPO 解耦裁剪与动态采样策略优化.md>) | 解耦裁剪、有效组采样、token损失聚合与超长奖励塑形 |
 | [Dr. GRPO 去偏组相对策略优化.md](<Dr. GRPO 去偏组相对策略优化.md>) | 回答长度和组标准差权重偏差、固定长度常数及对照算例 |

@@ -1,0 +1,2818 @@
+{
+  "redesign_date": "2026-12-31",
+  "original_markdown_count": 299,
+  "final_markdown_count": 41,
+  "original_archive": {
+    "file": "整合前资料.zip",
+    "sha256": "fbdbbf4fcf45898ab29950bfc94439249c39c600f8a28117dc7d624fa1f995c0",
+    "source_file_count": 440,
+    "verification": "per-file SHA-256 plus ZIP CRC checked"
+  },
+  "design": "8 core chapters + 8 principle references + 23 single-paper readings + 2 indexes",
+  "mapping": {
+    "00_产品与研发全景/AI交互与信任设计.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "683a17caa15f55104da55c594b9f91ef7b817ed104fc8daf0b3d113a85d85ce3",
+      "characters": 1323,
+      "topic_id": "t-af16a94a72",
+      "destination_anchor": "t-af16a94a72",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/AI产品可行性与数据准备.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "f0e30aef866da58ccb613ddb49beb5b817ae11651c99f598c92c764a5a497f28",
+      "characters": 2353,
+      "topic_id": "t-b82711a983",
+      "destination_anchor": "t-b82711a983",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/AI产品指标与成本收益评估.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "198e0054991a245d924623cb6b4738f3cbf68dbad8baf9e0b19e313cd6f842f3",
+      "characters": 2291,
+      "topic_id": "t-c59d5d8721",
+      "destination_anchor": "t-c59d5d8721",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/AI产品需求分析与范围管理.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "f964f577786512be6f56573aa9d64a859eb859e0131a90296f9bc04fc613174b",
+      "characters": 2471,
+      "topic_id": "t-f108eb72f1",
+      "destination_anchor": "t-f108eb72f1",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/B端采购试点与交付.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "95f7e539ff9dc444dad9af6c79c3520fb729869c7d5344c494e6d01fb1599d06",
+      "characters": 857,
+      "topic_id": "t-3b044cb8bf",
+      "destination_anchor": "t-3b044cb8bf",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/PRD与非确定性需求模板.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "5933836dd4d0b757c1d5a74a82773de5e33f7c5058abdb13b4a667dff0edec42",
+      "characters": 1108,
+      "topic_id": "t-2c71aee9cf",
+      "destination_anchor": "t-2c71aee9cf",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/README.md": {
+      "target": "README.md",
+      "sha256": "5b697060d4fd092833dca9109ff75ceacb23087fb3e2b335c165e8c03bfa5089",
+      "characters": 1461,
+      "topic_id": "t-eb6cae0872",
+      "destination_anchor": "t-eb6cae0872",
+      "disposition": "integrated_navigation"
+    },
+    "00_产品与研发全景/产品埋点与因果实验.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "07787bd32ba2ade6b97424e87ec33a60ae7ea3a096d91470d43bc523ae4be2d6",
+      "characters": 894,
+      "topic_id": "t-36683b294d",
+      "destination_anchor": "t-36683b294d",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/产品战略与路线图.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "7a3c16f749df2ca3aadec427b4601aa979be1f5aaecfe50045205937042f6db3",
+      "characters": 1072,
+      "topic_id": "t-a523e3031f",
+      "destination_anchor": "t-a523e3031f",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/产品设计到研发交付全景.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "55613104bca623d37aaff897c1d8fb3d023c2b383100b50f27630ae5cb87adc0",
+      "characters": 2042,
+      "topic_id": "t-464cd77861",
+      "destination_anchor": "t-464cd77861",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/产品退出与数据迁移.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "9106ccb4f46aa33a6deba549bd5398fa2438761501d3e7f73d459859c3a49bde",
+      "characters": 919,
+      "topic_id": "t-7468736433",
+      "destination_anchor": "t-7468736433",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/原型验证与可用性测试.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "b8081d6e4e33158cfd10ed2334f4a7bb21c4f95f0f6b040bf4fbc61ce78f27bd",
+      "characters": 953,
+      "topic_id": "t-5b66c74d0f",
+      "destination_anchor": "t-5b66c74d0f",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/商业模式定价与单位经济.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "b5171a24694b3b2846d32949dd6aa6525b394af758045b3a2f0e694ab077cd6d",
+      "characters": 918,
+      "topic_id": "t-8e064ddf34",
+      "destination_anchor": "t-8e064ddf34",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/增长运营与客户成功.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "08732255c2f037582974dc730ec48878604292da79b771b68efb285a7b7602ac",
+      "characters": 903,
+      "topic_id": "t-500772c567",
+      "destination_anchor": "t-500772c567",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/实战总览：从问题到生产Agent.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "6bddfda339fb5e1e2ecc129ddd60bc3febf5d9b27b5a1c7a93f7eb7a4114a58b",
+      "characters": 4822,
+      "topic_id": "t-92754ec3c4",
+      "destination_anchor": "t-92754ec3c4",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/市场竞品与产品定位.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "553981876fb1dc2af38bb74b240c948c50aff4bea9188104358149bc129b1a29",
+      "characters": 984,
+      "topic_id": "t-a1817f7f3c",
+      "destination_anchor": "t-a1817f7f3c",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/用户流程与交互状态设计.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "872f17f9b04f45d6f96077690c1c1c86bf9bebb2c3c731df743e36594acacf41",
+      "characters": 1969,
+      "topic_id": "t-522ffae9c3",
+      "destination_anchor": "t-522ffae9c3",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/用户研究与JTBD.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "1611bf63c81dee0ca9e7666c4fc26f604ce10ab9a93edc7e10d84c0f0c4f97cb",
+      "characters": 1132,
+      "topic_id": "t-f05499af36",
+      "destination_anchor": "t-f05499af36",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/跨团队治理与风险决策.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "1a7c315d00d1379cdd9fdc5d7ec6a917a7111f9bdff61dc3550ba65aa6e2976f",
+      "characters": 1095,
+      "topic_id": "t-ec4d9ba995",
+      "destination_anchor": "t-ec4d9ba995",
+      "disposition": "merged_or_rewritten"
+    },
+    "00_产品与研发全景/需求追踪与研发任务拆解.md": {
+      "target": "01_产品战略与价值验证.md",
+      "sha256": "491aebeff7894d37b1547ad6f8322fd95f65fb093cbcb9dde2f9e7715f3a48fa",
+      "characters": 1850,
+      "topic_id": "t-244e91315a",
+      "destination_anchor": "t-244e91315a",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/FastAPI服务分层与依赖管理.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "5ae84eaf8d78969fdfe127d62a63cc35ccda980707d4de731a96ced8bcd2c279",
+      "characters": 2754,
+      "topic_id": "t-dabab0ca43",
+      "destination_anchor": "t-dabab0ca43",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/HTTP接口与SSE事件流.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "dafa7934e6a2585ad80281318b6d8d086fd941c1357c3448a17fc53a9a3a7bbe",
+      "characters": 2472,
+      "topic_id": "t-6ec04e96c8",
+      "destination_anchor": "t-6ec04e96c8",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/Prompt设计与结构化输出.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "a51bf6733a6575fbc2e5ef6132daa7a3c32895dadd17651e153b53c317602ac1",
+      "characters": 2344,
+      "topic_id": "t-20b07b5e5f",
+      "destination_anchor": "t-20b07b5e5f",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/Prompt调优.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "0ab64ea6dc2d05193d30181bcfd585f10c8d4f1595dfb859565e5b496ca5f003",
+      "characters": 10066,
+      "topic_id": "t-c32e67bfe0",
+      "destination_anchor": "t-c32e67bfe0",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/Python异步并发与资源管理.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "7254116eb1ee15e5a559122375953bd4602e2f6890f09d4347907e3d443dd9ee",
+      "characters": 2463,
+      "topic_id": "t-d9ea4330c5",
+      "destination_anchor": "t-d9ea4330c5",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/README.md": {
+      "target": "README.md",
+      "sha256": "a83b97f69751ebc7be74c69811a16dff48c17f872af748f52e0716771e216029",
+      "characters": 1127,
+      "topic_id": "t-5cdb07e9fd",
+      "destination_anchor": "t-5cdb07e9fd",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/React前端状态与请求生命周期.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "160ac55cb508b357ddc2f1f2988538bc7a6c960d9586aa909c1012e394d0adc2",
+      "characters": 2598,
+      "topic_id": "t-70ac5b97f1",
+      "destination_anchor": "t-70ac5b97f1",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/多语言本地化与可访问性.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "f52677734b278cc6d7f5f00e116fda100272c95edda1ee20683ed59775419221",
+      "characters": 1952,
+      "topic_id": "t-8db7c24461",
+      "destination_anchor": "t-8db7c24461",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/接口与数据设计.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "7feb69accc0dddadb2d29aa29c95c40fdafd6001f2500d12ab6ba9eeaf1dcac4",
+      "characters": 1940,
+      "topic_id": "t-3f93c934d9",
+      "destination_anchor": "t-3f93c934d9",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/数据基础/README.md": {
+      "target": "README.md",
+      "sha256": "ff3e6853a4bff7ff5a90de358662b3e3770b253604a4a1b375e0488fa639a807",
+      "characters": 146,
+      "topic_id": "t-1755a154ce",
+      "destination_anchor": "t-1755a154ce",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/数据基础/数据表示.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "5bbc63102125d16a7fa9457c801dac9cd2d5ede66f54189308a5e896e1f6b25c",
+      "characters": 5082,
+      "topic_id": "t-26f37ae974",
+      "destination_anchor": "t-26f37ae974",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/数据建模与事务一致性.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "5582cbfe6683c41af5db78ccd4e8c5a327aef9b820df31dfb19a76e86e61949c",
+      "characters": 2409,
+      "topic_id": "t-bf4f7b1783",
+      "destination_anchor": "t-bf4f7b1783",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/README.md": {
+      "target": "README.md",
+      "sha256": "582a847468830ce24ec5b87d9b32d09641dd122f4f598634f273724da480ac60",
+      "characters": 282,
+      "topic_id": "t-83248269d4",
+      "destination_anchor": "t-83248269d4",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/机器学习基础/数学与机器学习/Cosine Similarity.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "cfa127d0b71d8e50d9bfd8e2f9c31e1c00ebeba36edd121dcb53703c71cfb609",
+      "characters": 7269,
+      "topic_id": "t-397d7b781a",
+      "destination_anchor": "t-397d7b781a",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/数学与机器学习/README.md": {
+      "target": "README.md",
+      "sha256": "b0896762eae60334124f38275fa9a1d491cc446fb68350b5d2e6a1e62f6bed11",
+      "characters": 230,
+      "topic_id": "t-dcd564fb14",
+      "destination_anchor": "t-dcd564fb14",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/机器学习基础/数学与机器学习/数学基础.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "c80f85818a917a028ba3bd3003960febbdbf8811fbaea5e95d78b255323256a4",
+      "characters": 10624,
+      "topic_id": "t-b3dea9bc34",
+      "destination_anchor": "t-b3dea9bc34",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/概率与序列决策/README.md": {
+      "target": "README.md",
+      "sha256": "e56091456936cbf892dc8821b9789ecdb992b332fd84a5cce9a4350494aaee94",
+      "characters": 158,
+      "topic_id": "t-f6692fc315",
+      "destination_anchor": "t-f6692fc315",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/机器学习基础/概率与序列决策/强化学习基础.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "c9939b234479fa7b4fdb933def03ae2b1fc34ab8753abe3c91c8f5a86a919ead",
+      "characters": 11183,
+      "topic_id": "t-1594d29279",
+      "destination_anchor": "t-1594d29279",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/Feature Map.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "53d2c5620c90ac1585e974822318bb7042da4184e22e57b0be6dfc1865e07097",
+      "characters": 2359,
+      "topic_id": "t-5e4f36aa9a",
+      "destination_anchor": "t-5e4f36aa9a",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/LSTM.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "a9aceea0792b05e73d1085dd5325ed43cc1156e4dc1db926fb85f7e1cf7fb3b6",
+      "characters": 4438,
+      "topic_id": "t-445256cfda",
+      "destination_anchor": "t-445256cfda",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/Multi-Layer Perceptron.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "8fed4ac0d1f88a10f8c6faf18ad49c2ccfb62397655358ae9cc21bb596444d4a",
+      "characters": 5668,
+      "topic_id": "t-ae36d3d815",
+      "destination_anchor": "t-ae36d3d815",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/Normalization.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "09f04d78e0994f55b0d6de47cf6acd3f0638ee00c09b21abc4edeba6a48c7eaf",
+      "characters": 10099,
+      "topic_id": "t-664c0bbedb",
+      "destination_anchor": "t-664c0bbedb",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/README.md": {
+      "target": "README.md",
+      "sha256": "44108dc5aaf5542456b737ab454ea0b6587564907d4babc8a34f87b548607f55",
+      "characters": 591,
+      "topic_id": "t-d1f822d579",
+      "destination_anchor": "t-d1f822d579",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/常见分类损失函数.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "f6aa9301ca14b2b0aa6139687693d70882fd10d71aea644b8239ece92df7ebf9",
+      "characters": 4184,
+      "topic_id": "t-7d518a4294",
+      "destination_anchor": "t-7d518a4294",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/常见回归损失函数.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "b0f4c024012e0d431ae9540bffe1fdb187620412856a44ab5c11af4981f95ab7",
+      "characters": 2827,
+      "topic_id": "t-eedb0a7591",
+      "destination_anchor": "t-eedb0a7591",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/常见激活函数.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "9920f1d5f4d93b81a11d15eb9d3a0c4d4d61bd93e7306e00c3022c791fb557e5",
+      "characters": 5373,
+      "topic_id": "t-de09ff5ccb",
+      "destination_anchor": "t-de09ff5ccb",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/正则化.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "54d0dc51b8178f174a7a0c27e8086744c015895b386738084573bf73834d1f18",
+      "characters": 6148,
+      "topic_id": "t-cb3c0db765",
+      "destination_anchor": "t-cb3c0db765",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/机器学习基础/深度学习基础/高阶特征.md": {
+      "target": "原理参考/数学与机器学习基础.md",
+      "sha256": "036e0dbee213b6a65f31533c896f396ff5d46c37ab45d09e4e57b0133f6567ba",
+      "characters": 2969,
+      "topic_id": "t-20df68bcaf",
+      "destination_anchor": "t-20df68bcaf",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/格式化输出.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "7ecc9286d49629bf5ea22896462b711894663cec037defbf84e3120c54d6b835",
+      "characters": 4741,
+      "topic_id": "t-8d99793177",
+      "destination_anchor": "t-8d99793177",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/README.md": {
+      "target": "README.md",
+      "sha256": "f5d1f860659b3e8ed5315e5d6a407079c4d7304cb9831b362096c4398a157f99",
+      "characters": 257,
+      "topic_id": "t-ddd92a3a4d",
+      "destination_anchor": "t-ddd92a3a4d",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型原理/基础架构/Decoder-only vs Encoder-Decoder.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "b0f3df1abc1342459500a9d7ce9db9ed2c0bbf64d52097860371d39fdf97112b",
+      "characters": 3676,
+      "topic_id": "t-f9a3f3fbe3",
+      "destination_anchor": "t-f9a3f3fbe3",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/Dense Model.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "6181f7205a9294eab32712524a01a45418631595f260fbe4a53bdc38dec09892",
+      "characters": 2432,
+      "topic_id": "t-614b7fb837",
+      "destination_anchor": "t-614b7fb837",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/GQA.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "01f3c37f16087c755e4fc817cf35bfe00f6e42a0c5e3513f09be4cc4f595e6d3",
+      "characters": 3165,
+      "topic_id": "t-47c21871b7",
+      "destination_anchor": "t-47c21871b7",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/MLA.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "d4fda2d11cb7239c85a34de059aa4682bb411f2191d2c9270db4872675f9846a",
+      "characters": 2977,
+      "topic_id": "t-b8bc28fb72",
+      "destination_anchor": "t-b8bc28fb72",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/MoE.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "d1e24159ed6d7d4ec1082330cc2cc47748751db86bfc608e4997812242055a16",
+      "characters": 2825,
+      "topic_id": "t-cf20eba306",
+      "destination_anchor": "t-cf20eba306",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/Pre-Norm vs Post-Norm.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "a903a8959fe9c3e86633abca4fa4e5d5616eb5b651efd52c7cc7a9ba22dd169a",
+      "characters": 3406,
+      "topic_id": "t-15f8c203c7",
+      "destination_anchor": "t-15f8c203c7",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/README.md": {
+      "target": "README.md",
+      "sha256": "09480cce53a7a6e40ee27efde94355209c51b8c737c5541114287ec9540e4ce0",
+      "characters": 725,
+      "topic_id": "t-573a4e85e3",
+      "destination_anchor": "t-573a4e85e3",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型原理/基础架构/RMSNorm.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "3cba263bff130621b619f4996fd13adaaeca584db67da77ca65b588c853f10ab",
+      "characters": 2454,
+      "topic_id": "t-4fba7b708a",
+      "destination_anchor": "t-4fba7b708a",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/RoPE.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "6f9eae51927bd119dbc4d887e0d715d45617b1eacaedd7566e919cdea5179232",
+      "characters": 5338,
+      "topic_id": "t-a11223c7ac",
+      "destination_anchor": "t-a11223c7ac",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/Self-Attention.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "82eb54dd1bb98f420e58796dcee6d9d4d1e220d2aed325d3cc9314f6312015a8",
+      "characters": 9776,
+      "topic_id": "t-25bbbb6480",
+      "destination_anchor": "t-25bbbb6480",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/基础架构/Transformer.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "3638c1c7cd27c862d65fb0541866bec8179d1600e2ff29189722a4111ed0cabe",
+      "characters": 8986,
+      "topic_id": "t-e86faf2c2f",
+      "destination_anchor": "t-e86faf2c2f",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/应用与问题/CoT.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "25bc46d981eee941b3a600a8861eabba0c6f3fe88cf8e885d147c566f81fe912",
+      "characters": 8759,
+      "topic_id": "t-7c30578d2f",
+      "destination_anchor": "t-7c30578d2f",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/应用与问题/README.md": {
+      "target": "README.md",
+      "sha256": "5e14923346be325477c86a89e786d6e9c4f2e2670d4ad893775e81219413cfbe",
+      "characters": 145,
+      "topic_id": "t-7252ae9a29",
+      "destination_anchor": "t-7252ae9a29",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型原理/模型细节/Qwen千问架构.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "a48a381a6a879777a1c2a67332ec859bdb90a999494619f73049ce08542a17fa",
+      "characters": 13501,
+      "topic_id": "t-56b47c3106",
+      "destination_anchor": "t-56b47c3106",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/模型细节/README.md": {
+      "target": "README.md",
+      "sha256": "d33679cce7f7a9d823da315d4a99df5065d0c84053afee0bc9c5f36afeb03ec0",
+      "characters": 232,
+      "topic_id": "t-b8882513f7",
+      "destination_anchor": "t-b8882513f7",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型原理/模型细节/里程碑模型/BERT.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "e8c74f7a467a4f5da4b7aa00e06ed5a4f2a22022ba72b7770268c80e0d3fbf4d",
+      "characters": 3423,
+      "topic_id": "t-8ca6670f2c",
+      "destination_anchor": "t-8ca6670f2c",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/模型细节/里程碑模型/DeepSeek.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "b7048880e4ebb6d63cf4510a505019708d134f9d599f6f086c49071d2d3148ac",
+      "characters": 4504,
+      "topic_id": "t-b036109636",
+      "destination_anchor": "t-b036109636",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/模型细节/里程碑模型/GPT.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "af697b4f06f1c1fb5d107ffe512ec6f2ffce61cc980f067749d856a71248bf52",
+      "characters": 3692,
+      "topic_id": "t-08e1cafbdc",
+      "destination_anchor": "t-08e1cafbdc",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/模型细节/里程碑模型/Llama.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "2d8f9c174858853186647dc233438093b63c4bbaea645087a8aedd64e9d24eb4",
+      "characters": 3396,
+      "topic_id": "t-8a8f0f8c66",
+      "destination_anchor": "t-8a8f0f8c66",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型原理/模型细节/里程碑模型/README.md": {
+      "target": "README.md",
+      "sha256": "700d54583cb3e7894463cbc8886f63043eca2007c2faf83c5710c8e991e0bca0",
+      "characters": 322,
+      "topic_id": "t-5019b9a650",
+      "destination_anchor": "t-5019b9a650",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型原理/模型细节/里程碑模型/T5.md": {
+      "target": "原理参考/语言模型架构与代表模型.md",
+      "sha256": "e50bcbfad0d9e15cae3a257edf66b489ac891aed9f94fc409b66922428be4463",
+      "characters": 3406,
+      "topic_id": "t-40672ae79a",
+      "destination_anchor": "t-40672ae79a",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型接入与最小聊天应用.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "b906c709de2f90041016af0f2d8bdb0f83e32f0f28e80683e8035053029e142b",
+      "characters": 2399,
+      "topic_id": "t-465e295a38",
+      "destination_anchor": "t-465e295a38",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/README.md": {
+      "target": "README.md",
+      "sha256": "c3e6a6e6f880347f2b7c1d2d0f04a366d115e56841845debeb760693b368d33a",
+      "characters": 214,
+      "topic_id": "t-fa44061ba4",
+      "destination_anchor": "t-fa44061ba4",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型训练/后训练与对齐/DPO 直接偏好优化.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "87319fc195ffc3689728648a7b90c3f718abb47d984c0cf9d8c2ec534442e998",
+      "characters": 5446,
+      "topic_id": "t-c1132cf1ea",
+      "destination_anchor": "t-c1132cf1ea",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/GRPO 组相对策略优化.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "3c103cb1d76981728dc9f025c8e23d5419fc592b02cfa2b1f9005349a9c53c10",
+      "characters": 10046,
+      "topic_id": "t-532a277d6f",
+      "destination_anchor": "t-532a277d6f",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/Knowledge Distillation 知识蒸馏.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "4e8a90b11ccece06bf4cf895eaa3da43ee6b05c4e73d740b184eba0665cae7e8",
+      "characters": 3968,
+      "topic_id": "t-ac08c27ce6",
+      "destination_anchor": "t-ac08c27ce6",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/On-Policy Distillation 在线策略蒸馏.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "e8b27ef3d817fc2643c425a8b885ea579a67e88af829273581d61f95f045f51d",
+      "characters": 13030,
+      "topic_id": "t-1715862fec",
+      "destination_anchor": "t-1715862fec",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/PPO 近端策略优化.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "f22da35fb439c6de3ac23d603fdc248126799f99069fed25a3ae73253d68987a",
+      "characters": 8276,
+      "topic_id": "t-88d26c353b",
+      "destination_anchor": "t-88d26c353b",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/README.md": {
+      "target": "README.md",
+      "sha256": "c040408947c23cbce757b03b11361f6d24103671c3c1c5b56231c1659e539441",
+      "characters": 822,
+      "topic_id": "t-4a4c9800a7",
+      "destination_anchor": "t-4a4c9800a7",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型训练/后训练与对齐/RLHF 基于人类反馈的强化学习.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "074ec7c76bc6f6f852e7e2d9e985aec80c02679e9f095915ed65a0024ccdb53c",
+      "characters": 7561,
+      "topic_id": "t-075d8b9951",
+      "destination_anchor": "t-075d8b9951",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/RLVR 可验证奖励强化学习.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "207276c7e176a193e23c243b0a8034c709f9bef194880e21491c686fdb6c7827",
+      "characters": 5138,
+      "topic_id": "t-a96ac9101b",
+      "destination_anchor": "t-a96ac9101b",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/Reward Model 与 Grader 奖励模型与评分器.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "f9ec495072f48157e387bca129a5540eec97919fc278bb0ca4916ea41dca4212",
+      "characters": 2534,
+      "topic_id": "t-c88da3e7dd",
+      "destination_anchor": "t-c88da3e7dd",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/后训练与对齐/SFT 监督微调.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "6ce9e3366924848a811b74dbd1e9aacb49c2c50cb1522e6652a131d179f93aac",
+      "characters": 2508,
+      "topic_id": "t-67b8f213e0",
+      "destination_anchor": "t-67b8f213e0",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/超参数微调/Adapter 参数高效微调.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "ca39af29a84a0d9a746df0ede197cc334c9edd6a40b17eb857e79bc9f576bed7",
+      "characters": 5636,
+      "topic_id": "t-cd61f858cb",
+      "destination_anchor": "t-cd61f858cb",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/超参数微调/LoRA 低秩适配.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "68477725044c0e5fb0632f6d841075c7d8d6c9c851ade18e9c37d9bc52078254",
+      "characters": 7536,
+      "topic_id": "t-42d5079bf9",
+      "destination_anchor": "t-42d5079bf9",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/超参数微调/PEFT 参数高效微调.md": {
+      "target": "原理参考/后训练与参数高效适配.md",
+      "sha256": "2419f7e9c6bbcb6d3c9dcecdd7e07966c132085f7ff5cd75811700bcc060aee9",
+      "characters": 3615,
+      "topic_id": "t-1b87463238",
+      "destination_anchor": "t-1b87463238",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/模型训练/超参数微调/README.md": {
+      "target": "README.md",
+      "sha256": "b9e05ba0060712c70245db21ab8467f870696f04f6ce1aa3ac02fd59f9ba1fcd",
+      "characters": 292,
+      "topic_id": "t-8b99839efa",
+      "destination_anchor": "t-8b99839efa",
+      "disposition": "integrated_navigation"
+    },
+    "01_应用基础/模型选型与路由降级.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "7039bfa808078c7ed9061e4563e940f8a91251f44d35ca6b8cba079d3f119233",
+      "characters": 2311,
+      "topic_id": "t-46fffc9a1d",
+      "destination_anchor": "t-46fffc9a1d",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/规则RAG微调与Agent的选型.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "b574ceb71ecec756fdfc74c9296a08e6e2c30fc63d18e2df7d211714d9545b7a",
+      "characters": 1233,
+      "topic_id": "t-c725c3bbb2",
+      "destination_anchor": "t-c725c3bbb2",
+      "disposition": "merged_or_rewritten"
+    },
+    "01_应用基础/配置版本与数据契约演进.md": {
+      "target": "02_模型选择与交互契约.md",
+      "sha256": "c515fc04c2b15e2ef59300a3f26679423d07dd3cce962191c28f38c0ec99a2e4",
+      "characters": 931,
+      "topic_id": "t-6042d6ad8a",
+      "destination_anchor": "t-6042d6ad8a",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/Agentic_RAG.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "c9325be396768fb55902e47da6630d4be49c9a868cb679aa43cb03dda1cc28af",
+      "characters": 3549,
+      "topic_id": "t-8255198027",
+      "destination_anchor": "t-8255198027",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/Context_Engineering.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "599a80768287cf03bf6007901d4c8b4811052fe3f334d53cfe6e7995ec733214",
+      "characters": 4379,
+      "topic_id": "t-a23c9eab64",
+      "destination_anchor": "t-a23c9eab64",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/GraphRAG与实体关系检索.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "7e8992b67595e5bb2e3f888430924aa0668bfbca00fceb9fa34ffb7717992b87",
+      "characters": 1098,
+      "topic_id": "t-3c16e563bf",
+      "destination_anchor": "t-3c16e563bf",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/Markdown解析分块与索引版本.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "42d14b8f16387defca9e7bb6d32826716edbaa7ed5bb13d88bb342e245a97dcf",
+      "characters": 2027,
+      "topic_id": "t-dd125cf6b0",
+      "destination_anchor": "t-dd125cf6b0",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/RAG.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "edbccbc8b5c29ee820ed0ea5cec6bf6282709a396d76f7c154b4301b60aeccad",
+      "characters": 6615,
+      "topic_id": "t-bf065d408e",
+      "destination_anchor": "t-bf065d408e",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/RAG与业务知识库落地.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "c03713970688b4303f6603b0d563b6d5bafb9c8c564c43e47fae333006e134f6",
+      "characters": 4264,
+      "topic_id": "t-e42d7fcedd",
+      "destination_anchor": "t-e42d7fcedd",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/RAG检索与引用实践.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "1f2c994f28beaebb9e99c02eb0566a9c08a8865641bdd3fb981069dafc9a210d",
+      "characters": 1777,
+      "topic_id": "t-f544f7480a",
+      "destination_anchor": "t-f544f7480a",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/README.md": {
+      "target": "README.md",
+      "sha256": "421bab474f54cfc97fdaac5041db82a6aeea7afcf1ad5a8d370ed8a36871c878",
+      "characters": 1155,
+      "topic_id": "t-8b6c0181c3",
+      "destination_anchor": "t-8b6c0181c3",
+      "disposition": "integrated_navigation"
+    },
+    "02_上下文与RAG/上下文组织与会话记忆.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "7ddf0d2785a82142b9931ca76db4bf8efb6ea9242e2f371b21d14dc4f7f61fac",
+      "characters": 2488,
+      "topic_id": "t-8ac4ce950f",
+      "destination_anchor": "t-8ac4ce950f",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/中文检索与混合检索排序.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "12ac3da7e01b053dae0347782758216a41bb015b131fd1cab23175c335d2d686",
+      "characters": 2348,
+      "topic_id": "t-f53b984cad",
+      "destination_anchor": "t-f53b984cad",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/企业数据连接器与增量同步.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "e600fd2530dda33d70d498c39ceadfcc13997d8bb9f0a7816f4cf9b96062d2ff",
+      "characters": 914,
+      "topic_id": "t-50f62d8b67",
+      "destination_anchor": "t-50f62d8b67",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/向量索引与Embedding选型.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "f079107aa17bef2ebc967cfb3f867c961bb1821b2d13a682b2863ba02d8cc7e8",
+      "characters": 2326,
+      "topic_id": "t-35aac5f4f1",
+      "destination_anchor": "t-35aac5f4f1",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/引用溯源与答案质量校验.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "83c8d54fdd88684503dcc479ff3dcb42287335304db3cfc9d4f65f62a0586b9e",
+      "characters": 2021,
+      "topic_id": "t-81c71be046",
+      "destination_anchor": "t-81c71be046",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/查询改写与多跳检索.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "e96f5aeb9ca793a0869470a12cb3d8bd588f1c4600c741ccc039159351ef05fd",
+      "characters": 2137,
+      "topic_id": "t-cb0737b5b4",
+      "destination_anchor": "t-cb0737b5b4",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/检索原理/README.md": {
+      "target": "README.md",
+      "sha256": "0ae7e96e7deafa4cb3b51a79f5dd95d7bcb6fc273c5fa96cdda3363612369001",
+      "characters": 368,
+      "topic_id": "t-d77b23a83a",
+      "destination_anchor": "t-d77b23a83a",
+      "disposition": "integrated_navigation"
+    },
+    "02_上下文与RAG/检索原理/召回粗排精排重排.md": {
+      "target": "原理参考/检索排序与推荐基础.md",
+      "sha256": "9120e4d8487c4bedf80e175025efbaad3853f96b785c718d3517b559bf8f244b",
+      "characters": 6686,
+      "topic_id": "t-05ee1a8f24",
+      "destination_anchor": "t-05ee1a8f24",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/检索原理/广告排序与CTR预估.md": {
+      "target": "原理参考/检索排序与推荐基础.md",
+      "sha256": "05528c11c86d6724262a5cced99ec1db9da830152a5a3a9ba4d6e6db3c5b060e",
+      "characters": 3997,
+      "topic_id": "t-d732a65e00",
+      "destination_anchor": "t-d732a65e00",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/检索原理/排序指标与A_B测试.md": {
+      "target": "原理参考/检索排序与推荐基础.md",
+      "sha256": "29abb520dc485ad81c2476730a38459cc2f167dc62581e6006ed7dc08a1ce9f2",
+      "characters": 5147,
+      "topic_id": "t-87028deeef",
+      "destination_anchor": "t-87028deeef",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/检索原理/推荐系统基础.md": {
+      "target": "原理参考/检索排序与推荐基础.md",
+      "sha256": "9064452da872377ab067eb820eef5d850d49b383ddc66c9de8fdd108ac35941d",
+      "characters": 2878,
+      "topic_id": "t-d055f085ef",
+      "destination_anchor": "t-d055f085ef",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/检索原理/搜索系统基础.md": {
+      "target": "原理参考/检索排序与推荐基础.md",
+      "sha256": "18f62b79798d605e9dea4660f9ed5d72cf6a3ae522c938dd00e1b8674d22f781",
+      "characters": 2982,
+      "topic_id": "t-01d84f5279",
+      "destination_anchor": "t-01d84f5279",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/结构化数据检索与Text-to-SQL.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "d6bcebca1e28fc2846c3997e0ef1acae125bd9d29c883e58afaf6044c6a0e2e4",
+      "characters": 2716,
+      "topic_id": "t-22a8ab8d0a",
+      "destination_anchor": "t-22a8ab8d0a",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/记忆生命周期与冲突治理.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "7ddb3a6a285a671057a3be0d40063df61438cb5e4c17c8ed684be5b3f3abfbea",
+      "characters": 1080,
+      "topic_id": "t-3552e57aba",
+      "destination_anchor": "t-3552e57aba",
+      "disposition": "merged_or_rewritten"
+    },
+    "02_上下文与RAG/长文摘要与上下文压缩.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "7e399eec0356d0bdda3d20a7cfa456e66eb1894858fff4cf0d2253fafcb8a8cf",
+      "characters": 2210,
+      "topic_id": "t-7b04f54153",
+      "destination_anchor": "t-7b04f54153",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Agent.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "652305ba528160e347cae430e9c2b44548a10a13bb9d3c13fed9662326ec3b11",
+      "characters": 3533,
+      "topic_id": "t-d5fcc2ba7e",
+      "destination_anchor": "t-d5fcc2ba7e",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Agentic RL 智能体强化学习.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "2f5d7565df9fb9bd57509e2e61b416dfc04facd515f711c1dc2a06ae0f246359",
+      "characters": 4053,
+      "topic_id": "t-8adc7b90d2",
+      "destination_anchor": "t-8adc7b90d2",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Agent协议互操作与能力注册.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "eeb950c2f08d09ec8393299fc82816b576b7e66dd611170ad2897dfe41d153a5",
+      "characters": 1062,
+      "topic_id": "t-de85a7127b",
+      "destination_anchor": "t-de85a7127b",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Agent循环与规划执行.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "5fde024d8084289dc46c9672cde8cdfb54410d0ef70b9bd18c5331c4eadbff36",
+      "characters": 1803,
+      "topic_id": "t-79371592a9",
+      "destination_anchor": "t-79371592a9",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Computer_Use.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "d2cd29a18bd170f649e1625f00c9fcd55f5042542fcf53524e402acd263b142d",
+      "characters": 1894,
+      "topic_id": "t-f5ce603e93",
+      "destination_anchor": "t-f5ce603e93",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Hermes.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "6731d275b5bbda4e37f2f67b55a7947bf09b6064ac57aaaa80dc4d0f582b8bf5",
+      "characters": 2329,
+      "topic_id": "t-dad9ff75e8",
+      "destination_anchor": "t-dad9ff75e8",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Jev与System_One决策模型.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "15c9fd6b58a578c07d95356ef7db338877fb8fe3b45a4679d232b06111eadea2",
+      "characters": 6950,
+      "topic_id": "t-bc167ed376",
+      "destination_anchor": "t-bc167ed376",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/README.md": {
+      "target": "README.md",
+      "sha256": "924cd82b97de790308dc88cc56108a5130d9ad3e4edbd2e82a8e87b668daff47",
+      "characters": 1335,
+      "topic_id": "t-bf5d60158d",
+      "destination_anchor": "t-bf5d60158d",
+      "disposition": "integrated_navigation"
+    },
+    "03_工具与工作流/SubAgent与Multi_Agent.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "f8342dbcfd202a4ca028365328625aeb36c49873e7215fd7a83cbb0dd76c1db7",
+      "characters": 2981,
+      "topic_id": "t-01af3ea9cb",
+      "destination_anchor": "t-01af3ea9cb",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Tool_Call与Function_Calling.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "361da8e6be51c0470781e0e4d53367c3678d97a70f5ba94d18d3236993a29a41",
+      "characters": 2515,
+      "topic_id": "t-7eb69c55f3",
+      "destination_anchor": "t-7eb69c55f3",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Tool与MCP链路、授权和治理.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "29ba0fe95a9cc5fd8276c0aabec894c607d082e62ebe6da5b6827c860b07b7aa",
+      "characters": 4703,
+      "topic_id": "t-cd87bbbd78",
+      "destination_anchor": "t-cd87bbbd78",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Workflow.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "112f606ff44ee121abdb261947150847b361d6f404aefb452105f705c339465a",
+      "characters": 4438,
+      "topic_id": "t-6814981538",
+      "destination_anchor": "t-6814981538",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/Workflow与LangGraph编排.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "8866c62e4e9b6dd7e69953e2b458aeddfad926fe25690de4aea0f9803bd2f15d",
+      "characters": 6704,
+      "topic_id": "t-178aeda0df",
+      "destination_anchor": "t-178aeda0df",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/人工介入与多Agent协作.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "639b9f3c33db5f600ed88727d967f5c9c107e2516a19d64a9d5cb84906032061",
+      "characters": 1760,
+      "topic_id": "t-e631da34fe",
+      "destination_anchor": "t-e631da34fe",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/工作流状态与失败恢复.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "7f5832a15fd27f00a0fdb53b141881affcd72dac69e5283e433d8e29109783e8",
+      "characters": 1950,
+      "topic_id": "t-2f9ba8d759",
+      "destination_anchor": "t-2f9ba8d759",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/工具契约与MCP接入.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "ca319c3df76f6f3b84ed8e6ed158c26f1b65da2b25db35700756247aa2654b73",
+      "characters": 2547,
+      "topic_id": "t-9f291727da",
+      "destination_anchor": "t-9f291727da",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/工具执行与副作用一致性.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "df71b39f0c8a25cb753832aaa95893798e93520f16ed0b8aef54ce281216cc99",
+      "characters": 2468,
+      "topic_id": "t-a443b7e409",
+      "destination_anchor": "t-a443b7e409",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/异步任务与请求状态机.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "167f5fedc18daf805229b669777f078be0bd6dbbf52823e49c6456c170c6898f",
+      "characters": 2155,
+      "topic_id": "t-39b360d557",
+      "destination_anchor": "t-39b360d557",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/浏览器自动化与ComputerUse.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "4e901c1e120547b5c868fb9d0d0153546b5c448c15b1c084ec88800ebf83d921",
+      "characters": 2345,
+      "topic_id": "t-6fbab740f2",
+      "destination_anchor": "t-6fbab740f2",
+      "disposition": "merged_or_rewritten"
+    },
+    "03_工具与工作流/长任务调度与执行沙箱.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "e448b0a51bb960b68bb41a0f5653fd57f0b5c3ad49e4001f8e1397c44fcec850",
+      "characters": 1116,
+      "topic_id": "t-9bf87a04db",
+      "destination_anchor": "t-9bf87a04db",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/Agent_Eval.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "708d23c8cfdc1aea1da9e5d6c924c2274c9fe9a8e21a10e5b5973ac35393995f",
+      "characters": 7084,
+      "topic_id": "t-a674d56d16",
+      "destination_anchor": "t-a674d56d16",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/LLM_Judge.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "4979d43fa715a7cbf295d598f5cd18d305d684cd395d62252a3634caafd18c48",
+      "characters": 1720,
+      "topic_id": "t-70c2507fba",
+      "destination_anchor": "t-70c2507fba",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/LLM评审与统计对比.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "c0bc61236553c08010c6c77a163ffb3be4b5cb0d373bf4987426e2a512b79268",
+      "characters": 1981,
+      "topic_id": "t-96c7f8a97d",
+      "destination_anchor": "t-96c7f8a97d",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/README.md": {
+      "target": "README.md",
+      "sha256": "be76dfd14dbd2199249b172606a58941cbb2a5e4c8375e27d3bb67aadfc38861",
+      "characters": 1019,
+      "topic_id": "t-1721630c43",
+      "destination_anchor": "t-1721630c43",
+      "disposition": "integrated_navigation"
+    },
+    "04_评测与排障/分层测试与故障注入.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "faa7eafab6e0a34e9362a2157437ba541248caf182e69f820a61d9efc1f06596",
+      "characters": 2284,
+      "topic_id": "t-cad5ebc76f",
+      "destination_anchor": "t-cad5ebc76f",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/可视化.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "994720faf637955a188db0776286f5f8cba30ea2866486a0e705100254ae6092",
+      "characters": 4942,
+      "topic_id": "t-7b61c0ba16",
+      "destination_anchor": "t-7b61c0ba16",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/可靠性与重复运行评测.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "955770f8899616f45633d84ed02547c45aa860536feba9c602510b8562151c3c",
+      "characters": 1163,
+      "topic_id": "t-2f09e04182",
+      "destination_anchor": "t-2f09e04182",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/失败定位与回归修复.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "7d5fab8d85d4aa51008e2b7a82d5bf49a67ced33b600ac83cba6f05ea9626680",
+      "characters": 1793,
+      "topic_id": "t-0c9d43dde0",
+      "destination_anchor": "t-0c9d43dde0",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/实验分析与问题排查.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "e64309b4552ba331fa2d124e633259c6fe9a7bd3605298a75b9fc643a95d50bf",
+      "characters": 1713,
+      "topic_id": "t-5960677466",
+      "destination_anchor": "t-5960677466",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/指标与统计计算.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "ef6dda1dc082f2e8d5633a677215e9a1951bbef9cd442e064404bccdc3fdbda2",
+      "characters": 4993,
+      "topic_id": "t-5660abb4e5",
+      "destination_anchor": "t-5660abb4e5",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/检索与答案质量指标.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "bb10aa26fd9e905eb0869cde3e7cb80832e26686fd3e476cad5e23637dd35db8",
+      "characters": 2064,
+      "topic_id": "t-c27884b298",
+      "destination_anchor": "t-c27884b298",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/模型评测与实验设计.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "b970bdb7a196359e7d63ac8a51cd2382300e2c3f1a9ab90e282dda6f6d86f5d2",
+      "characters": 4671,
+      "topic_id": "t-0222d77336",
+      "destination_anchor": "t-0222d77336",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/真实问题排障手册.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "ddfd06fa17895d4657da5d2c6c141ba1faf8d8d06e4bd19caa981863cbe98834",
+      "characters": 4952,
+      "topic_id": "t-299f2c618c",
+      "destination_anchor": "t-299f2c618c",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/线上反馈与评测数据回流.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "9c0ffce25da0aad65ff5c05fe3e48299679c6587aaf56dd2305aee391f3c6aff",
+      "characters": 2392,
+      "topic_id": "t-647bb2d164",
+      "destination_anchor": "t-647bb2d164",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/线上实验与离线指标对齐.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "16df8541c529d23498668de63e552f11c6cb8ada612475831e478fb9a43e1465",
+      "characters": 913,
+      "topic_id": "t-d759d4f7e8",
+      "destination_anchor": "t-d759d4f7e8",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/评测Harness与GT回流.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "ef1d02400b32e997d300064ff5740e7694e553b37893ce75a5783c44d4fb622d",
+      "characters": 5034,
+      "topic_id": "t-0158785404",
+      "destination_anchor": "t-0158785404",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/评测数据治理与防污染.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "124ceb842065b721799bf6c312af7011d9d28425dfcb523cba44f259cc246020",
+      "characters": 1037,
+      "topic_id": "t-d931a44d92",
+      "destination_anchor": "t-d931a44d92",
+      "disposition": "merged_or_rewritten"
+    },
+    "04_评测与排障/评测集与运行轨迹.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "c348b0d10077bfdedb614c8948787e3611ab925abf960acf4d6ccdf6de58b427",
+      "characters": 2373,
+      "topic_id": "t-d10b8dfe83",
+      "destination_anchor": "t-d10b8dfe83",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/Docker使用手册.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "1f18e743b9a6ba1bdecfe8f35999281bd5a759f7c65ea1737edcd6a4b1a41806",
+      "characters": 5654,
+      "topic_id": "t-18d79d51a4",
+      "destination_anchor": "t-18d79d51a4",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/FinOps与AI成本治理.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "c52e6cced2133d2c41e9325af652546e0982e22f63b419c5caffa116ed2b7856",
+      "characters": 831,
+      "topic_id": "t-5a449bf84e",
+      "destination_anchor": "t-5a449bf84e",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/Guardrails与Human_in_the_Loop.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "b97d260c8ed2fcff2af85846cb94ac18f5b4ad6a69d1d19469e17e040cccc79a",
+      "characters": 2330,
+      "topic_id": "t-d8ce511d30",
+      "destination_anchor": "t-d8ce511d30",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/Prompt注入与工具安全.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "d245294c63542c49ebf198bb379c8bee39f226fe0f2df64787a28efa6c967a4c",
+      "characters": 2261,
+      "topic_id": "t-9fff1fe47a",
+      "destination_anchor": "t-9fff1fe47a",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/README.md": {
+      "target": "README.md",
+      "sha256": "551927aa899faebb642d834840f3330d4acf2b7d3ca7b8405871558d02ed958a",
+      "characters": 1101,
+      "topic_id": "t-e6bfb9326b",
+      "destination_anchor": "t-e6bfb9326b",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/企业级SLO与事故管理.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "e7f2400df553df75cd06126b899286ec2ac7790c20c5a6c1a39135ac021e2382",
+      "characters": 928,
+      "topic_id": "t-1d837f89fc",
+      "destination_anchor": "t-1d837f89fc",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/单用户认证与资源隔离.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "14ff1985ffd6aab7cc73ec19ce25168641ef23daf6f1c9ce65c31d22f3a9627d",
+      "characters": 1813,
+      "topic_id": "t-7e7b991766",
+      "destination_anchor": "t-7e7b991766",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/可靠性性能成本与可观测性.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "2121a3f9c6f935aa8635495efc171f080919bdab036878ac44db8e2a6c7774ae",
+      "characters": 5407,
+      "topic_id": "t-b46efb19a2",
+      "destination_anchor": "t-b46efb19a2",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/多租户授权与数据隔离.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "822cdd3096c216c61b06ff543c4a3dfe38df28e78377e26577799c514beedbd3",
+      "characters": 956,
+      "topic_id": "t-3deae9bcbd",
+      "destination_anchor": "t-3deae9bcbd",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/README.md": {
+      "target": "README.md",
+      "sha256": "ec4d929b5689732ce259f3328ed6319bd0190c4e72139b524d177907036377c1",
+      "characters": 375,
+      "topic_id": "t-84f96d4628",
+      "destination_anchor": "t-84f96d4628",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/安全原理/多模态对抗攻击.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "6d75d65a44a4dc153ada71226a0683d01649c071c487047ca1ace7b43dfa994c",
+      "characters": 1471,
+      "topic_id": "t-33f9af9f8a",
+      "destination_anchor": "t-33f9af9f8a",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/多模态攻击/CLIP对齐攻击.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "ba48ad2ae2c627b74c8aedda64710be621f5fd869c7b3ebb57d65ac137551e7e",
+      "characters": 2692,
+      "topic_id": "t-8d3f2f79d7",
+      "destination_anchor": "t-8d3f2f79d7",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/多模态攻击/MLLM攻击评估.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "91f1ea5cd664d2560bef5922214ac5269c52a71cc26fd7017a5eb838df48ee65",
+      "characters": 2587,
+      "topic_id": "t-64b4f606d9",
+      "destination_anchor": "t-64b4f606d9",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/多模态攻击/README.md": {
+      "target": "README.md",
+      "sha256": "6bb887440b16673a27cad8e416ab2466edbc096d31dc5c7a1b29c9020487313b",
+      "characters": 346,
+      "topic_id": "t-96af335ef7",
+      "destination_anchor": "t-96af335ef7",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/安全原理/多模态攻击/文本对抗攻击.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "7d3b1240794d24f9dd641a5109d3ba6390776864c16061b98a666375fbbef549",
+      "characters": 2511,
+      "topic_id": "t-9f18cc2a23",
+      "destination_anchor": "t-9f18cc2a23",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/多模态攻击/联合图文攻击与Syner-Attack.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "720ea03207865e4edd8430677b5ea1c8655ec345968d68a0120f1fd040bc7f0a",
+      "characters": 3470,
+      "topic_id": "t-27c7c1073e",
+      "destination_anchor": "t-27c7c1073e",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/视觉攻击方法/FGSM.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "821e9d14c9d70995d8e137b5e7606219df11016d93aba51fb1ec2fa311cd94ca",
+      "characters": 2950,
+      "topic_id": "t-050e3cc538",
+      "destination_anchor": "t-050e3cc538",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/视觉攻击方法/MI-FGSM.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "394f459449dfe3af4f9f69f03df126f369f1e38d823c5fcf7a923aaa755bc7b6",
+      "characters": 2487,
+      "topic_id": "t-0a7dfeb364",
+      "destination_anchor": "t-0a7dfeb364",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/视觉攻击方法/PGD.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "f3380eeb90930ff520d4e94d299acb3d94aa29843cb2cd8c6d09f3675105005c",
+      "characters": 3117,
+      "topic_id": "t-a8aa63fa42",
+      "destination_anchor": "t-a8aa63fa42",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/视觉攻击方法/README.md": {
+      "target": "README.md",
+      "sha256": "aa30bc92e03a463f0f9d70f7cb8678af2997c3fdd687b119a996cc5e8f57c2a5",
+      "characters": 234,
+      "topic_id": "t-3284ec5d1c",
+      "destination_anchor": "t-3284ec5d1c",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/安全原理/迁移与通用攻击/README.md": {
+      "target": "README.md",
+      "sha256": "4cd6b2601d8716d57ebc1f942a6b280ddf7272b0a3b258c218d9ae8856a283b4",
+      "characters": 158,
+      "topic_id": "t-286fce298e",
+      "destination_anchor": "t-286fce298e",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/安全原理/迁移与通用攻击/黑盒迁移攻击.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "b15bd006442abb4b21c9518637c8c9ab0e93716dd89a33b7319447277d7a372a",
+      "characters": 2400,
+      "topic_id": "t-aa8c4ef72f",
+      "destination_anchor": "t-aa8c4ef72f",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全原理/防御与鲁棒性/README.md": {
+      "target": "README.md",
+      "sha256": "1b17adde9a5c8fba42c738fff84883206da8fd67ac1e8cd8dc1e3ecb35c3ad43",
+      "characters": 150,
+      "topic_id": "t-d60198fd4b",
+      "destination_anchor": "t-d60198fd4b",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/安全原理/防御与鲁棒性/对抗训练.md": {
+      "target": "原理参考/对抗攻击与鲁棒性.md",
+      "sha256": "57ca2416c62e9f41db4fb835119a7c8a40a9d60a83442d4a1699809d790213b3",
+      "characters": 1949,
+      "topic_id": "t-a31916868b",
+      "destination_anchor": "t-a31916868b",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/安全权限与生产部署.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "1818412fb1927ce1fd37ad388e948fba1346f83548e4c52b53a615f95258c239",
+      "characters": 4726,
+      "topic_id": "t-d802df8660",
+      "destination_anchor": "t-d802df8660",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/容量估算与压测诊断.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "51c130cbaeeb8e6f1266caf2c6e3d9e19c6a2f021c7d6f25c01d0127492ed7c3",
+      "characters": 2382,
+      "topic_id": "t-5e98e934b1",
+      "destination_anchor": "t-5e98e934b1",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/延迟成本与可观测性.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "1be44a2029d3e613ec41ce63911e71dcca88e62f3df28af4216a75cad82eb4a0",
+      "characters": 1662,
+      "topic_id": "t-7d6ba79988",
+      "destination_anchor": "t-7d6ba79988",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/推理原理/README.md": {
+      "target": "README.md",
+      "sha256": "db1babd410aaf9a84ecfdd1c22143e137c3781156051090560647949479efd87",
+      "characters": 156,
+      "topic_id": "t-9fd66c38da",
+      "destination_anchor": "t-9fd66c38da",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/推理原理/推理工程/Batching.md": {
+      "target": "原理参考/推理系统与性能工程.md",
+      "sha256": "cb153b0923b1313bd17adb82e5d46d2aad5924b2900542835073b21089563bb9",
+      "characters": 2380,
+      "topic_id": "t-8c64a57fc9",
+      "destination_anchor": "t-8c64a57fc9",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/推理原理/推理工程/KV_Cache与Prefill_Decode.md": {
+      "target": "原理参考/推理系统与性能工程.md",
+      "sha256": "4190fcebf843e20dd219e43c850aa186bd5f93d3fc812ab5ca9a9637f01d7d70",
+      "characters": 2621,
+      "topic_id": "t-67fade0a04",
+      "destination_anchor": "t-67fade0a04",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/推理原理/推理工程/README.md": {
+      "target": "README.md",
+      "sha256": "c0f95650eab27052d5f502a40a4ca92556504e4a20bf0aecac3934166bb1dffc",
+      "characters": 359,
+      "topic_id": "t-ae0842532c",
+      "destination_anchor": "t-ae0842532c",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/推理原理/推理工程/vLLM.md": {
+      "target": "原理参考/推理系统与性能工程.md",
+      "sha256": "b5678023387c5b3d8e994d856076c21077a418b6aaeaf1f0a4cc41c61833a0d4",
+      "characters": 4322,
+      "topic_id": "t-a769915df2",
+      "destination_anchor": "t-a769915df2",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/推理原理/推理工程/算子.md": {
+      "target": "原理参考/推理系统与性能工程.md",
+      "sha256": "9d2ad3a65565d62622c4e29c5437f93a744252dd01b4f6e413628d9bd59ac8ef",
+      "characters": 2535,
+      "topic_id": "t-2dfe7664e2",
+      "destination_anchor": "t-2dfe7664e2",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/推理原理/推理工程/量化.md": {
+      "target": "原理参考/推理系统与性能工程.md",
+      "sha256": "46a5107e9528b79c09cbd98a41aa0c30126aa771b22f3276f8825b754cf98bc2",
+      "characters": 3842,
+      "topic_id": "t-6e2230ca7c",
+      "destination_anchor": "t-6e2230ca7c",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/数据隐私与合规边界.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "9ccbb56e1622e01cc7c3d128d3170b60ba767452330ccd86d1bdf97a1b9affd1",
+      "characters": 1132,
+      "topic_id": "t-1e17fa1421",
+      "destination_anchor": "t-1e17fa1421",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/日志指标与发布回滚.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "e95063767212ccee24aa2537919c97e3146bdfa79a26d154111920a1576c4590",
+      "characters": 2101,
+      "topic_id": "t-2b560e2caf",
+      "destination_anchor": "t-2b560e2caf",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/服务部署与权限边界.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "303a3b967edc7b94d13df480b5ba017c2097766f291818a8822ff3eb5aec004e",
+      "characters": 1706,
+      "topic_id": "t-8b05a37e30",
+      "destination_anchor": "t-8b05a37e30",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/缓存限流与服务韧性.md": {
+      "target": "06_生产架构安全与成本.md",
+      "sha256": "826a0d0a05a0d431c985b9f50244ecf57d80146b9218bad4a2139c6b46a087a4",
+      "characters": 1920,
+      "topic_id": "t-d618c007d9",
+      "destination_anchor": "t-d618c007d9",
+      "disposition": "merged_or_rewritten"
+    },
+    "05_部署与运行/运行基础/README.md": {
+      "target": "README.md",
+      "sha256": "262344651e7316ead9e0ce21379d7634570071e1cdbd3b1488ea1f129a78a7c5",
+      "characters": 146,
+      "topic_id": "t-014b318102",
+      "destination_anchor": "t-014b318102",
+      "disposition": "integrated_navigation"
+    },
+    "05_部署与运行/运行基础/消息队列.md": {
+      "target": "原理参考/推理系统与性能工程.md",
+      "sha256": "354678ed96bc123a29ce0fd27a1f7e9ae1b5f39eb8f6f636b738cf440bf7d09c",
+      "characters": 4635,
+      "topic_id": "t-cbb4b398e3",
+      "destination_anchor": "t-cbb4b398e3",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/AI_Coding与Spec_First工程实践.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "0f4b845a25adf58c42fe6f68b664564742c8148fde022e69e94d402f88c95fbe",
+      "characters": 3121,
+      "topic_id": "t-27830f7bcd",
+      "destination_anchor": "t-27830f7bcd",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/AI生成代码供应链与产物溯源.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "8bec52342b168b232603a594f8776a6dc1a1cf44f157bfe74f3fad1873590701",
+      "characters": 787,
+      "topic_id": "t-8963dcadf4",
+      "destination_anchor": "t-8963dcadf4",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/AI辅助开发与验收.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "e4903d567aa3888d1174ac6a4cf34a2b80bcaae4efd3ed7c4622775691cc4578",
+      "characters": 1932,
+      "topic_id": "t-2c9667c545",
+      "destination_anchor": "t-2c9667c545",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/README.md": {
+      "target": "README.md",
+      "sha256": "fb79aef560cb33635eda5cef1219bea1373eb4d38adee977d31a5bd2b9142ce6",
+      "characters": 750,
+      "topic_id": "t-bea51ed521",
+      "destination_anchor": "t-bea51ed521",
+      "disposition": "integrated_navigation"
+    },
+    "06_AI辅助开发/Skill.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "75759ff6697582240addc8b2a7c793e85f4bf49e1fe53e9848275b505168cd0b",
+      "characters": 2290,
+      "topic_id": "t-d558a88e12",
+      "destination_anchor": "t-d558a88e12",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/Skill工程化：设计、路由、实现与迭代.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "537fc50d25c40f3b74352a4d74421845503b4193a46898dc091b336e38173eed",
+      "characters": 2795,
+      "topic_id": "t-0489c9a93b",
+      "destination_anchor": "t-0489c9a93b",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/Skill设计与调试.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "ccb1f64c54ef4f82ea2cd7325401697cca75e8bf0e67bccf877f3f4ad4d3e5db",
+      "characters": 1724,
+      "topic_id": "t-8b8ea19ac0",
+      "destination_anchor": "t-8b8ea19ac0",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/仓库上下文与代码审查.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "b27e0f1bdacbcab81fc46ba2bf5d7af0f174da6f0277570b5a880c762f3709a9",
+      "characters": 1682,
+      "topic_id": "t-a22e88b51a",
+      "destination_anchor": "t-a22e88b51a",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/常用Skill/No_Negative_Echo.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "a666a7be21e6a9ce83b255b8315c8f479509864e9db945b5a8c006d82d0ff029",
+      "characters": 3050,
+      "topic_id": "t-dcddda654b",
+      "destination_anchor": "t-dcddda654b",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/常用Skill/Planning_with_Files.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "387065bd78f82237efb6ca0cd3ed786cbadef67819daebf03c310648fe5e14be",
+      "characters": 3261,
+      "topic_id": "t-bc80266ac2",
+      "destination_anchor": "t-bc80266ac2",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/常用Skill/README.md": {
+      "target": "README.md",
+      "sha256": "df5bd5203ea777fbad721628ea30c1115ff743dce73396771a02076ffd158b3b",
+      "characters": 391,
+      "topic_id": "t-2668fe8d8d",
+      "destination_anchor": "t-2668fe8d8d",
+      "disposition": "integrated_navigation"
+    },
+    "06_AI辅助开发/常用Skill/Skill协同工作流.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "5924cbfe9c329b71949c5cf7fa6d5cf39cf8d8a017b755eda7822a8d35453f2b",
+      "characters": 2664,
+      "topic_id": "t-85a9adeb22",
+      "destination_anchor": "t-85a9adeb22",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/常用Skill/Superpowers.md": {
+      "target": "原理参考/应用机制与框架参考.md",
+      "sha256": "108d84969d09fcfc3236f8e109aa659c6f033cb00c979b892f2da85bd7e63339",
+      "characters": 3003,
+      "topic_id": "t-f521bcf55a",
+      "destination_anchor": "t-f521bcf55a",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/开发环境与依赖复现.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "ae6d2e852beef26eadbac6045d1af191af8286cb97d1e81cc8df3122ff79f4b4",
+      "characters": 2122,
+      "topic_id": "t-cb885aa59e",
+      "destination_anchor": "t-cb885aa59e",
+      "disposition": "merged_or_rewritten"
+    },
+    "06_AI辅助开发/持续集成与变更质量门禁.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "18974b5a0b35fa694dfc830965ff47c049ca476de45609d46504b04e00068809",
+      "characters": 2055,
+      "topic_id": "t-f7b9e57136",
+      "destination_anchor": "t-f7b9e57136",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/D2C视觉一致性评估Agent案例.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "085890f093d49f0011890b63452abf3681a3436941f6ac5036974da27c328c99",
+      "characters": 2511,
+      "topic_id": "t-8e7d465dc7",
+      "destination_anchor": "t-8e7d465dc7",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/README.md": {
+      "target": "README.md",
+      "sha256": "12702095932edfa35c3eed7e60b1795d46504e73d4a20dc0943eea850b4b7501",
+      "characters": 645,
+      "topic_id": "t-97457e6ab9",
+      "destination_anchor": "t-97457e6ab9",
+      "disposition": "integrated_navigation"
+    },
+    "07_多模态应用/关键帧案例/Qwen3-VL关键帧数据格式.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "877a3bce0fda09cb9e021c8193b724e2bdb8605ce1325c92fa1f8f537e175ce7",
+      "characters": 8050,
+      "topic_id": "t-836411511c",
+      "destination_anchor": "t-836411511c",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/关键帧案例/README.md": {
+      "target": "README.md",
+      "sha256": "04b774cb90041909c184dfe84732d5b995291012dc97d5b8642a3785540ed071",
+      "characters": 249,
+      "topic_id": "t-614ad20b75",
+      "destination_anchor": "t-614ad20b75",
+      "disposition": "integrated_navigation"
+    },
+    "07_多模态应用/关键帧案例/任务定义与标注标准.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "6d7a90880997fcca45059f184a187ed05b7178070f831eadc086056db62de14a",
+      "characters": 2382,
+      "topic_id": "t-d883cded85",
+      "destination_anchor": "t-d883cded85",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/内容生成版权与来源治理.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "0c3e23214022626e230147dcfe028da74c8fe2d4a33711c87f3bfb4c23cbc94d",
+      "characters": 873,
+      "topic_id": "t-d5e1ca6dc4",
+      "destination_anchor": "t-d5e1ca6dc4",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/多模态输入与证据实践.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "481e4c6140af48372ec0957e216e0c59b58d97cb9361169a291a4ffb54898b46",
+      "characters": 1659,
+      "topic_id": "t-867eba7e4d",
+      "destination_anchor": "t-867eba7e4d",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/数据采集与多模态输入工程.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "2414a19b1282dc61e485e82ec4a9d66c4ead47aeb8fd07115e5a4752ce6a0371",
+      "characters": 4876,
+      "topic_id": "t-ab1f7a76ad",
+      "destination_anchor": "t-ab1f7a76ad",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/文档解析与多模态检索.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "eeb3bc44f128e367ed9074333d94587a29bb889d276571ddcd794bc5cf8213cc",
+      "characters": 1874,
+      "topic_id": "t-79a21625c8",
+      "destination_anchor": "t-79a21625c8",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/README.md": {
+      "target": "README.md",
+      "sha256": "0d1983f0e90031853953247655eaf40ae88781dad9b8058df3ec3a815669db84",
+      "characters": 208,
+      "topic_id": "t-a88789a3ea",
+      "destination_anchor": "t-a88789a3ea",
+      "disposition": "integrated_navigation"
+    },
+    "07_多模态应用/模型原理/多模态模型/README.md": {
+      "target": "README.md",
+      "sha256": "bf974bb3b2b52eb70c19ab628e2aa717a82490af619f538c3a1b37885e45846d",
+      "characters": 227,
+      "topic_id": "t-f3e1dc20fc",
+      "destination_anchor": "t-f3e1dc20fc",
+      "disposition": "integrated_navigation"
+    },
+    "07_多模态应用/模型原理/多模态模型/VLM与Vision_Instruction_Tuning.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "f8bda4bb9f1783919e7bffe5903e72356070cde3c8993df13d8d8939396a71e1",
+      "characters": 3154,
+      "topic_id": "t-0e8095137d",
+      "destination_anchor": "t-0e8095137d",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/ALBEF.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "2ca677ed95d36283737611072b2966430f09b389d3845ff2d785ead92acd6603",
+      "characters": 5881,
+      "topic_id": "t-61d74addf6",
+      "destination_anchor": "t-61d74addf6",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/BLIP与BLIP2.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "7fe6b659ab088ee921ceb2236e7e650e068ff14478d8db7dc309d55e338a92c0",
+      "characters": 3851,
+      "topic_id": "t-4eb8410648",
+      "destination_anchor": "t-4eb8410648",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/CLIP.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "4c3d9aacd7e456fa22c886e7a00bd452f7ad9f48156c225779975ff499064536",
+      "characters": 7186,
+      "topic_id": "t-e8c2d8c90c",
+      "destination_anchor": "t-e8c2d8c90c",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/Flamingo.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "0865892ba32bd2d42a9dfbc670ec707236bbdce4fbd5b5d08ee8e7e8d68c9760",
+      "characters": 3596,
+      "topic_id": "t-f2adab2cfd",
+      "destination_anchor": "t-f2adab2cfd",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/LLaVA.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "e0cbfbea08fafb9c3dd0bc7ebb7ad8bda62f0776372c92809501d55d9d50a0b4",
+      "characters": 3659,
+      "topic_id": "t-d8b9da4361",
+      "destination_anchor": "t-d8b9da4361",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/Qwen3-VL输入处理逻辑.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "8af793071c4ee1ef712b9eda7edc8725ed6de4dcbaf9699e4bf1adb1bffcd0a4",
+      "characters": 23901,
+      "topic_id": "t-a843e1802e",
+      "destination_anchor": "t-a843e1802e",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/README.md": {
+      "target": "README.md",
+      "sha256": "aaff675e48f4ecadccddca1fc5332ba57f7edc46e99ef35e7fd54356fc8fd00e",
+      "characters": 505,
+      "topic_id": "t-55fb5d767e",
+      "destination_anchor": "t-55fb5d767e",
+      "disposition": "integrated_navigation"
+    },
+    "07_多模态应用/模型原理/模型细节/TCL.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "3012a9654584ee25f1a53a44c13a47a1c7ac4f5e39bb0dc775ac9a7dc716363b",
+      "characters": 4193,
+      "topic_id": "t-0b1d2be68f",
+      "destination_anchor": "t-0b1d2be68f",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/模型原理/模型细节/ViT.md": {
+      "target": "原理参考/多模态模型与关键帧.md",
+      "sha256": "ceae129db3c828cefa0732a10c2e813a8624f158f0d1d8ecc3cfaa992d50f9f4",
+      "characters": 3416,
+      "topic_id": "t-1a1ac83ac2",
+      "destination_anchor": "t-1a1ac83ac2",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/视频采样与时间证据.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "826ac510e0374ecc418b720028ae88939b0a63d9df952844d76bca4bb1d64544",
+      "characters": 1762,
+      "topic_id": "t-627fbb8caf",
+      "destination_anchor": "t-627fbb8caf",
+      "disposition": "merged_or_rewritten"
+    },
+    "07_多模态应用/音频转写与语音交互.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "5557068be9135c822b9fb4264fd9fdc66429bcb301c90819697c152f8edeb364",
+      "characters": 2619,
+      "topic_id": "t-f13284fe7e",
+      "destination_anchor": "t-f13284fe7e",
+      "disposition": "merged_or_rewritten"
+    },
+    "08_项目实践/README.md": {
+      "target": "README.md",
+      "sha256": "9b8b06a482ea656bea5814e17e3235075839cfca1128445a6c0afeb05b4c1d65",
+      "characters": 409,
+      "topic_id": "t-de693dfd36",
+      "destination_anchor": "t-de693dfd36",
+      "disposition": "integrated_navigation"
+    },
+    "08_项目实践/Studying知识库助手/README.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "0300452dc14ddab46752176617f24ca18bc695f85fadb6e8c8ab4ef6132efa54",
+      "characters": 565,
+      "topic_id": "t-5bc67712f3"
+    },
+    "08_项目实践/Studying知识库助手/产品设计与交互说明.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "5e551ae37f09efa42d41640685242d9706eeadbd8094251a433bb93af9eaf224",
+      "characters": 3709,
+      "topic_id": "t-cee957a436"
+    },
+    "08_项目实践/Studying知识库助手/产品需求文档.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "5245b44acb2e908375e4947c86ac94a9c0f0328c59cfdc2611f7dc29bf7aeafd",
+      "characters": 6463,
+      "topic_id": "t-281e1f0692"
+    },
+    "08_项目实践/Studying知识库助手/分步实施与方案取舍.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "b386ff444493248d088aaa37d72438dbaa6231ae08040a2de5cfae5b079e45cd",
+      "characters": 8117,
+      "topic_id": "t-826f3fe991"
+    },
+    "08_项目实践/Studying知识库助手/实际验收报告.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "0f48a1bdc9ea5fb04912edbbc5866b7f4a5a7deba080aebf07d52526b533185e",
+      "characters": 6395,
+      "topic_id": "t-a3a8970ba0"
+    },
+    "08_项目实践/Studying知识库助手/工程目录与模块职责.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "ade353dd77ec17baee5df79d7b6931764d635fb0c37540a0d2cae62e218b6426",
+      "characters": 3417,
+      "topic_id": "t-e710e98c73"
+    },
+    "08_项目实践/Studying知识库助手/技术方案与架构设计.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "a9bd7073b2d8d45e4857731aec4000308d4268f64c4b0aa1aa745b887a65efe6",
+      "characters": 8265,
+      "topic_id": "t-16854ec215"
+    },
+    "08_项目实践/Studying知识库助手/数据字典与接口样例.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "872cfeb23fc8d6c52459aa2dbe78254fe416439546683a39cbcba5142b7f9dea",
+      "characters": 3780,
+      "topic_id": "t-3e134f14ff"
+    },
+    "08_项目实践/Studying知识库助手/本机运行与复验.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "3302dac80c836d0c02c7ee04af3c34378bae9dbd51f9ed83ebd86df115850042",
+      "characters": 293,
+      "topic_id": "t-612eea320c"
+    },
+    "08_项目实践/Studying知识库助手/需求知识与任务映射.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "72f546126bbfa5f3ff224cc646a36549e7fa03ea7ecd0860505990729f79de3f",
+      "characters": 7273,
+      "topic_id": "t-f46b5ea30e"
+    },
+    "08_项目实践/Studying知识库助手/项目任务书.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "78ee7b02a68e5dc46b909f358ad1c3bebe077a6294acff4ba9ef6a546f3f7c38",
+      "characters": 1882,
+      "topic_id": "t-9e96f535ef"
+    },
+    "08_项目实践/Studying知识库助手/验收用例设计.md": {
+      "target": "归档/整合前资料.zip",
+      "sha256": "bceee8036ae5714f3fda37ddabc0a678ef295a03b2b111c55440c21f219df934",
+      "characters": 5022,
+      "topic_id": "t-db5775c8f6"
+    },
+    "08_项目实践/实战实验路线与消融设计.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "977810fb545e21891574e77c88bd96f7babe44a8a360e2bb68ad5ea61efd6d6b",
+      "characters": 2947,
+      "topic_id": "t-56ec1b95cc",
+      "destination_anchor": "t-56ec1b95cc",
+      "disposition": "merged_or_rewritten"
+    },
+    "08_项目实践/实践记录模板.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "0465aa7c3676f15f39083fa3718f43b4d07049da0823c73d98928133ed052585",
+      "characters": 806,
+      "topic_id": "t-63bdf75870",
+      "destination_anchor": "t-63bdf75870",
+      "disposition": "merged_or_rewritten"
+    },
+    "08_项目实践/方案评审模板与决策记录.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "3794cadf5ffce7d953ea8fcae28d7eba722464331bc5221d2f22cdd4ac91c398",
+      "characters": 600,
+      "topic_id": "t-89e2f8072e",
+      "destination_anchor": "t-89e2f8072e",
+      "disposition": "merged_or_rewritten"
+    },
+    "08_项目实践/生产级Agent案例.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "5ba02c5d86c45e3ff2d2dedfc173498ca87db45f7d463f81718c18a47c58d2fe",
+      "characters": 3619,
+      "topic_id": "t-de604653ba",
+      "destination_anchor": "t-de604653ba",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/Agent实践中的提示词工具与工作流.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "9c8a38145b366297c151b3c7b17abe6054e82244b8842ac1619111a002e0f6d3",
+      "characters": 2277,
+      "topic_id": "t-1947346efa",
+      "destination_anchor": "t-1947346efa",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/Agent记忆的形成演化与检索.md": {
+      "target": "04_Agent工具与记忆.md",
+      "sha256": "58706a35e58f1dbae90f6704c3e818bf42b1c52ac9f1eac7eb72a0bde7b6aa50",
+      "characters": 2179,
+      "topic_id": "t-3081840c1d",
+      "destination_anchor": "t-3081840c1d",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/Agent评测的结果过程与运行边界.md": {
+      "target": "05_评测可靠性与持续改进.md",
+      "sha256": "50d12dcd0a854ece8d7399c57018865d1e7c212ebb3234532bb2fdf6f09a363a",
+      "characters": 2164,
+      "topic_id": "t-808718ae57",
+      "destination_anchor": "t-808718ae57",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/CodeRAG与仓库级上下文.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "646b7fa2d146fc4020d97fb0681121bc176b685fa631bf00fab6ed1d07c34d24",
+      "characters": 2247,
+      "topic_id": "t-686ea1a478",
+      "destination_anchor": "t-686ea1a478",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/RAG全链路与知识治理.md": {
+      "target": "03_知识工程与RAG.md",
+      "sha256": "f5dcea02e7d6aedc9467db82f71d66594b334b7ad73195300e7aee6ea1d514ab",
+      "characters": 2678,
+      "topic_id": "t-e5d870ed80",
+      "destination_anchor": "t-e5d870ed80",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/README.md": {
+      "target": "README.md",
+      "sha256": "5eda9037fc9a85baba344a6dd0b1f7f94a6a35889a77ded06e3f11b3a09689e3",
+      "characters": 862,
+      "topic_id": "t-364abfdc70",
+      "destination_anchor": "t-364abfdc70",
+      "disposition": "integrated_navigation"
+    },
+    "09_ByteTech精读/多模态RAG的信息保真与证据链.md": {
+      "target": "08_多模态与实时交互.md",
+      "sha256": "6ba3b2c6d4c6a8a0f0f68d6a5101b004b88a1301c0adf311f50146bc0202a8b9",
+      "characters": 2125,
+      "topic_id": "t-680ce1e3a8",
+      "destination_anchor": "t-680ce1e3a8",
+      "disposition": "merged_or_rewritten"
+    },
+    "09_ByteTech精读/技能动态加载与工具治理.md": {
+      "target": "07_AI辅助研发与软件交付.md",
+      "sha256": "cc3d947664d0ad98ea7bd2ccef0a8a54b0c5f539fab586572f04af76003616d6",
+      "characters": 2143,
+      "topic_id": "t-a145b182e1",
+      "destination_anchor": "t-a145b182e1",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2023_ReAct/README.md": {
+      "target": "10_论文精读/2023_ReAct/精读.md",
+      "sha256": "200827f5bb4afbaea74d8aae0bf31531fa8db945f6e189b9bfecc974c3508e62",
+      "characters": 357,
+      "topic_id": "t-dd1d3a441f",
+      "destination_anchor": "t-dd1d3a441f",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2023_ReAct/精读.md": {
+      "target": "10_论文精读/2023_ReAct/精读.md",
+      "sha256": "4ee086b6a27e594dff208ec2587af85247ddf73e3136600e3dd47a53149ad900",
+      "characters": 2344,
+      "topic_id": "t-5ce60a4030",
+      "destination_anchor": "t-5ce60a4030",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2024_GraphRAG/README.md": {
+      "target": "10_论文精读/2024_GraphRAG/精读.md",
+      "sha256": "5f03f596de2e1aac03423544fd60e988b193af7040bfd2f7b9c008172afb84eb",
+      "characters": 395,
+      "topic_id": "t-fd92f7e952",
+      "destination_anchor": "t-fd92f7e952",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2024_GraphRAG/精读.md": {
+      "target": "10_论文精读/2024_GraphRAG/精读.md",
+      "sha256": "60fb791792e3a2e31fcb2f6cfbc9dd8009818b2fb19754d5a3a4b8e02a628d6b",
+      "characters": 2679,
+      "topic_id": "t-34f4f925e6",
+      "destination_anchor": "t-34f4f925e6",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2024_RAGAS/README.md": {
+      "target": "10_论文精读/2024_RAGAS/精读.md",
+      "sha256": "85765bf4ea570264ffa5755ad67c6ffe95d91d78bacb49fc857cd79f109ab988",
+      "characters": 384,
+      "topic_id": "t-6637e4cc1a",
+      "destination_anchor": "t-6637e4cc1a",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2024_RAGAS/精读.md": {
+      "target": "10_论文精读/2024_RAGAS/精读.md",
+      "sha256": "44ef134a7e4f18744521360e4a21da6d6b90aa80e6d8f882d4eaf0897a40189a",
+      "characters": 2215,
+      "topic_id": "t-776cf67eff",
+      "destination_anchor": "t-776cf67eff",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2024_SelfRAG/README.md": {
+      "target": "10_论文精读/2024_SelfRAG/精读.md",
+      "sha256": "b079a68a51705086fd49d53d4707163dd9e73cb7b61fba1fe6a2e6e2e29d0e2d",
+      "characters": 397,
+      "topic_id": "t-ce7de71f88",
+      "destination_anchor": "t-ce7de71f88",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2024_SelfRAG/精读.md": {
+      "target": "10_论文精读/2024_SelfRAG/精读.md",
+      "sha256": "e6405d62aa0261f1fc8fc964e6efe778d09d874fbef0c06737f0b51c87c17b23",
+      "characters": 2465,
+      "topic_id": "t-0137d1e04b",
+      "destination_anchor": "t-0137d1e04b",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2025_NeurIPS_AgentIF/README.md": {
+      "target": "10_论文精读/2025_NeurIPS_AgentIF/精读.md",
+      "sha256": "7ce02723a8e66de6861653c1e8392d0c317d96d3864accfd77da1b9a08d7f9ac",
+      "characters": 351,
+      "topic_id": "t-471024d904",
+      "destination_anchor": "t-471024d904",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2025_NeurIPS_AgentIF/精读.md": {
+      "target": "10_论文精读/2025_NeurIPS_AgentIF/精读.md",
+      "sha256": "ec11cc4c3e5fc9ade3387bde01bc874ad6f8c629aa311d7a187edb0176e12b3b",
+      "characters": 3156,
+      "topic_id": "t-8723bc2526",
+      "destination_anchor": "t-8723bc2526",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2025_NeurIPS_SWEBenchLive/README.md": {
+      "target": "10_论文精读/2025_NeurIPS_SWEBenchLive/精读.md",
+      "sha256": "faa657ad82d043ed0f243adac2a6a83eaf70ac69c737b38134d066269162d075",
+      "characters": 293,
+      "topic_id": "t-bb5847ab85",
+      "destination_anchor": "t-bb5847ab85",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2025_NeurIPS_SWEBenchLive/精读.md": {
+      "target": "10_论文精读/2025_NeurIPS_SWEBenchLive/精读.md",
+      "sha256": "790532493956bd0b1d13841f9cc6ddbf2b4fd271d90d4bc00f4e4b789855d639",
+      "characters": 2839,
+      "topic_id": "t-2feb2d4237",
+      "destination_anchor": "t-2feb2d4237",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2025_tau2bench/README.md": {
+      "target": "10_论文精读/2025_tau2bench/精读.md",
+      "sha256": "11e2fd1206968082f9dfb9cdf78dbac2885a1578ee91e3771044462caa708eb3",
+      "characters": 395,
+      "topic_id": "t-85b8bb9487",
+      "destination_anchor": "t-85b8bb9487",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2025_tau2bench/精读.md": {
+      "target": "10_论文精读/2025_tau2bench/精读.md",
+      "sha256": "f13b4051b0e81040db2e602f0300fc7f251b8c5d37d01bb69cb5b1a84cf34329",
+      "characters": 2477,
+      "topic_id": "t-6033acdeb9",
+      "destination_anchor": "t-6033acdeb9",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_ACL_ViDoReV3/README.md": {
+      "target": "10_论文精读/2026_ACL_ViDoReV3/精读.md",
+      "sha256": "83c0841a597f986a769f23d9b1bdb70cbb3bad9095d62648e1ac09fe619c1c19",
+      "characters": 421,
+      "topic_id": "t-ed110958ff",
+      "destination_anchor": "t-ed110958ff",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_ACL_ViDoReV3/精读.md": {
+      "target": "10_论文精读/2026_ACL_ViDoReV3/精读.md",
+      "sha256": "01bd513d8997f312f61557adca009478c1660fa75ef79f65181a357b4fa3a643",
+      "characters": 3172,
+      "topic_id": "t-ebb80c82e1",
+      "destination_anchor": "t-ebb80c82e1",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_EMNLP_RAT/README.md": {
+      "target": "10_论文精读/2026_EMNLP_RAT/精读.md",
+      "sha256": "2d0e38e392300edb90c70b7201e18651f8d142f0468d2903d7a0a25805c5d2b1",
+      "characters": 298,
+      "topic_id": "t-8aa9b43ba4",
+      "destination_anchor": "t-8aa9b43ba4",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_EMNLP_RAT/精读.md": {
+      "target": "10_论文精读/2026_EMNLP_RAT/精读.md",
+      "sha256": "9d48aab84081e75bcee490131a60c9d8e1ecd4c790df0fa44b13da8dc2dd9ba7",
+      "characters": 2810,
+      "topic_id": "t-8d16100974",
+      "destination_anchor": "t-8d16100974",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_ICLR_CompactDS/README.md": {
+      "target": "10_论文精读/2026_ICLR_CompactDS/精读.md",
+      "sha256": "72c7840fd56c567e2a778c5eaeb09808b7a5baeca7f576079818410a494ba420",
+      "characters": 367,
+      "topic_id": "t-946c78c3da",
+      "destination_anchor": "t-946c78c3da",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_ICLR_CompactDS/精读.md": {
+      "target": "10_论文精读/2026_ICLR_CompactDS/精读.md",
+      "sha256": "00228ab17a680033ea46f0a7912ae1b1a797760e11f82b653a74ddcc0e020fc9",
+      "characters": 3510,
+      "topic_id": "t-d297a82a54",
+      "destination_anchor": "t-d297a82a54",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_ICLR_InteractRAG/README.md": {
+      "target": "10_论文精读/2026_ICLR_InteractRAG/精读.md",
+      "sha256": "b12af042223abe914df5fda2b5eda6a4a5e79855a8038e1a5524218187658263",
+      "characters": 384,
+      "topic_id": "t-99472e6612",
+      "destination_anchor": "t-99472e6612",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_ICLR_InteractRAG/精读.md": {
+      "target": "10_论文精读/2026_ICLR_InteractRAG/精读.md",
+      "sha256": "8b08a8b2218ac8468fa3be5e9b2f3438c2c39eb06d97bd9419658680b357b9b5",
+      "characters": 3374,
+      "topic_id": "t-da5d319a97",
+      "destination_anchor": "t-da5d319a97",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_ICLR_MemoryAgentBench/README.md": {
+      "target": "10_论文精读/2026_ICLR_MemoryAgentBench/精读.md",
+      "sha256": "6cf526fc36c858484dabb6c656bcb0c11cb9ce17faa91d7c1f7383afebd5950e",
+      "characters": 329,
+      "topic_id": "t-973ad379cc",
+      "destination_anchor": "t-973ad379cc",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_ICLR_MemoryAgentBench/精读.md": {
+      "target": "10_论文精读/2026_ICLR_MemoryAgentBench/精读.md",
+      "sha256": "68f33867886000a68ab0f3122f4559371c6e190377460b751a1a192335521a6e",
+      "characters": 3162,
+      "topic_id": "t-5168d8f878",
+      "destination_anchor": "t-5168d8f878",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_ICLR_QRAG/README.md": {
+      "target": "10_论文精读/2026_ICLR_QRAG/精读.md",
+      "sha256": "18c6f1c61c611bb5345f37d637b42145282a89b9bddacd0b6796d0dd1978113a",
+      "characters": 361,
+      "topic_id": "t-109733343e",
+      "destination_anchor": "t-109733343e",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_ICLR_QRAG/精读.md": {
+      "target": "10_论文精读/2026_ICLR_QRAG/精读.md",
+      "sha256": "046e322bfdec793e872ac66ce528971568f4a3dc16bf6da0faf5bc26e8d2120d",
+      "characters": 3217,
+      "topic_id": "t-893ac9e71a",
+      "destination_anchor": "t-893ac9e71a",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_arXiv_AgentReliability/README.md": {
+      "target": "10_论文精读/2026_arXiv_AgentReliability/精读.md",
+      "sha256": "821a842a536ec6f9a4b24c1b618c4c6ec956543390b42ffc7a5ea55343700784",
+      "characters": 421,
+      "topic_id": "t-8ab4141fcb",
+      "destination_anchor": "t-8ab4141fcb",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_arXiv_AgentReliability/精读.md": {
+      "target": "10_论文精读/2026_arXiv_AgentReliability/精读.md",
+      "sha256": "42c3362fd55a16d4595dc3542acc2f6952afbf5055af17ef7f49497e740c37f8",
+      "characters": 2902,
+      "topic_id": "t-5e6d00a408",
+      "destination_anchor": "t-5e6d00a408",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_arXiv_CoworkerBench/README.md": {
+      "target": "10_论文精读/2026_arXiv_CoworkerBench/精读.md",
+      "sha256": "2d8a1f4f5f7ecb06cd2b07dc75c5edf63a21e6af7059a6661c4fbbfe9a5c2a19",
+      "characters": 376,
+      "topic_id": "t-c53c9e0e82",
+      "destination_anchor": "t-c53c9e0e82",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_arXiv_CoworkerBench/精读.md": {
+      "target": "10_论文精读/2026_arXiv_CoworkerBench/精读.md",
+      "sha256": "cf262d3d6ced16200821ce5309b0d4bd9ccaaee792805b3b07e46fc1c8248d05",
+      "characters": 2973,
+      "topic_id": "t-87664d3823",
+      "destination_anchor": "t-87664d3823",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_arXiv_DejaVuBench/README.md": {
+      "target": "10_论文精读/2026_arXiv_DejaVuBench/精读.md",
+      "sha256": "2aeed1fddc65913fa8cff4682f004a0009046a9f2e1ba70dba62e15a825e0d8b",
+      "characters": 370,
+      "topic_id": "t-0e7b40ce2b",
+      "destination_anchor": "t-0e7b40ce2b",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_arXiv_DejaVuBench/精读.md": {
+      "target": "10_论文精读/2026_arXiv_DejaVuBench/精读.md",
+      "sha256": "36eaa606f45e1e57bf3ede1b9399a6f06ef2e0cd5cf6c7f9461850da54f990af",
+      "characters": 2806,
+      "topic_id": "t-c81ab1c384",
+      "destination_anchor": "t-c81ab1c384",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_arXiv_EvoMemBench/README.md": {
+      "target": "10_论文精读/2026_arXiv_EvoMemBench/精读.md",
+      "sha256": "d1d7ea89bae4e84c06c6e696e42fdf7b26de54b0bc1aaea29e9fb9feb2b15585",
+      "characters": 375,
+      "topic_id": "t-f1e9f72da3",
+      "destination_anchor": "t-f1e9f72da3",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_arXiv_EvoMemBench/精读.md": {
+      "target": "10_论文精读/2026_arXiv_EvoMemBench/精读.md",
+      "sha256": "b1823443e14787950c45388454a968d988455662fa4fab5e1a6384b57fdc4b59",
+      "characters": 2532,
+      "topic_id": "t-3d85d200fa",
+      "destination_anchor": "t-3d85d200fa",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/2026_arXiv_FalseSuccess/README.md": {
+      "target": "10_论文精读/2026_arXiv_FalseSuccess/精读.md",
+      "sha256": "24ad4a51f2f6c9338d2eb6df8d839213ed14e3e4e72e261bec48612406370812",
+      "characters": 431,
+      "topic_id": "t-8f52992325",
+      "destination_anchor": "t-8f52992325",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/2026_arXiv_FalseSuccess/精读.md": {
+      "target": "10_论文精读/2026_arXiv_FalseSuccess/精读.md",
+      "sha256": "89b479ee84875ac4dddd3952b33b30f990a2b89be1896ea5738415a877f2f897",
+      "characters": 3011,
+      "topic_id": "t-e7754eaddc",
+      "destination_anchor": "t-e7754eaddc",
+      "disposition": "retained_paper"
+    },
+    "10_论文精读/README.md": {
+      "target": "10_论文精读/README.md",
+      "sha256": "a0b5d94bdd13b5bf654e9f3e378415690d76f06a5ca32e5ee6527b5a17c4916d",
+      "characters": 5297,
+      "topic_id": "t-16fde46e2a",
+      "destination_anchor": "t-16fde46e2a",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/研究综述与产品工程启示.md": {
+      "target": "10_论文精读/README.md",
+      "sha256": "cd7f862df344bafaeb0c7d93ee3e0a9ca09be313311507c7e9a65dfc8eb8051a",
+      "characters": 4629,
+      "topic_id": "t-ccd91dbba5",
+      "destination_anchor": "t-ccd91dbba5",
+      "disposition": "merged_or_rewritten"
+    },
+    "10_论文精读/阅读路线与方法对照.md": {
+      "target": "10_论文精读/README.md",
+      "sha256": "6e7a8cd0fde36b528d9e5d0bb182ecfac00ad73dcc91cc4d4bc42ec806f79b33",
+      "characters": 2852,
+      "topic_id": "t-069d6c0967",
+      "destination_anchor": "t-069d6c0967",
+      "disposition": "merged_or_rewritten"
+    },
+    "README.md": {
+      "target": "README.md",
+      "sha256": "8792e5ede642ce9ebac01a0809720198815a4acfe8a99580d71422f146ce3dff",
+      "characters": 1361,
+      "topic_id": "t-8ec9a00bfd",
+      "destination_anchor": "t-8ec9a00bfd",
+      "disposition": "integrated_navigation"
+    },
+    "仓库完整性评估与补全说明.md": {
+      "target": "README.md",
+      "sha256": "ab6ef31206eae707c9b4a8d325af917ea1caf6a881fbd31b0c2a018b8261c7c2",
+      "characters": 2694,
+      "topic_id": "t-43f37ae925",
+      "destination_anchor": "t-43f37ae925",
+      "disposition": "integrated_navigation"
+    },
+    "学习路线.md": {
+      "target": "README.md",
+      "sha256": "ade64984516274de7044bee4a97cfc5ee718c02dec0f57d6ab4d89e93b8c598c",
+      "characters": 1386,
+      "topic_id": "t-8e07a37969",
+      "destination_anchor": "t-8e07a37969",
+      "disposition": "integrated_navigation"
+    },
+    "实践资料维护规范.md": {
+      "target": "README.md",
+      "sha256": "fc792cf6b25a008b94eb65de9bdd8910a510226be68dd6ac848963615dfa69d7",
+      "characters": 2459,
+      "topic_id": "t-a5df3136fc",
+      "destination_anchor": "t-a5df3136fc",
+      "disposition": "integrated_navigation"
+    },
+    "能力地图与学习深度.md": {
+      "target": "README.md",
+      "sha256": "c7008904b8c6404493a01e4ad9ced2bf72f029f26dc0b520e345d0397f0afd1b",
+      "characters": 855,
+      "topic_id": "t-680acf0b59",
+      "destination_anchor": "t-680acf0b59",
+      "disposition": "integrated_navigation"
+    },
+    "资料复用索引.md": {
+      "target": "README.md",
+      "sha256": "faaf2a9c91f9e1817fbb17f592322ef2d759a2cbf8e86ec8f98fc55d12fe75ed",
+      "characters": 7086,
+      "topic_id": "t-d07a72c92f",
+      "destination_anchor": "t-d07a72c92f",
+      "disposition": "integrated_navigation"
+    }
+  },
+  "migrated_assets": {
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-sigmoid.png": "原理参考/assets/a7a6af08913c-activation-sigmoid.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-tanh.png": "原理参考/assets/30f6faedbe75-activation-tanh.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-relu.png": "原理参考/assets/b0bf157c046c-activation-relu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-leaky-relu.png": "原理参考/assets/dbd4112eeddc-activation-leaky-relu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-gelu.png": "原理参考/assets/44ae35f69fea-activation-gelu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-silu.png": "原理参考/assets/dd2a20e2d3f4-activation-silu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-glu-slice.png": "原理参考/assets/088b2c0bff1c-activation-glu-slice.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-swiglu-slice.png": "原理参考/assets/3baaba8184e4-activation-swiglu-slice.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-softmax-slice.png": "原理参考/assets/f18349ced2ce-activation-softmax-slice.png",
+    "01_应用基础/模型原理/基础架构/assets/transformer-encoder-decoder.png": "原理参考/assets/ac97b903f84d-transformer-encoder-decoder.png",
+    "01_应用基础/模型原理/基础架构/assets/self-attention-flow.png": "原理参考/assets/d0b8c8bd5f51-self-attention-flow.png",
+    "01_应用基础/模型原理/基础架构/assets/multi-head-attention.png": "原理参考/assets/61869ef0d518-multi-head-attention.png",
+    "01_应用基础/模型原理/基础架构/assets/decoder-only-vs-encoder-decoder.png": "原理参考/assets/de657d6918a3-decoder-only-vs-encoder-decoder.png",
+    "01_应用基础/模型原理/基础架构/assets/rope-relative-position.png": "原理参考/assets/ae576e0e7c9c-rope-relative-position.png",
+    "01_应用基础/模型原理/基础架构/assets/moe-token-routing.png": "原理参考/assets/b72d0feb8f94-moe-token-routing.png",
+    "01_应用基础/模型原理/基础架构/assets/mha-mqa-gqa-comparison.png": "原理参考/assets/0efc9ea01e2b-mha-mqa-gqa-comparison.png",
+    "01_应用基础/模型原理/基础架构/assets/mla-cache-compression.png": "原理参考/assets/3bfa83d2d2be-mla-cache-compression.png",
+    "01_应用基础/模型原理/模型细节/assets/qwen3_8b_decoder.png": "原理参考/assets/342382147ab8-qwen3_8b_decoder.png",
+    "01_应用基础/模型原理/模型细节/assets/qwen3_vl_architecture.png": "原理参考/assets/8d443dfc6718-qwen3_vl_architecture.png",
+    "01_应用基础/模型原理/模型细节/assets/siglip2_training_recipe.png": "原理参考/assets/5d941b6df8fd-siglip2_training_recipe.png",
+    "01_应用基础/模型原理/模型细节/assets/qwen3_vl_pretraining_stages.png": "原理参考/assets/048650a91646-qwen3_vl_pretraining_stages.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/rlhf-three-stage-pipeline.png": "原理参考/assets/e14090e3fed4-rlhf-three-stage-pipeline.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/ppo-rlhf-four-model-roles.png": "原理参考/assets/c7505ed517bc-ppo-rlhf-four-model-roles.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/dpo-preference-optimization.png": "原理参考/assets/e6ad731f05e9-dpo-preference-optimization.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/ppo-clipped-update-loop.png": "原理参考/assets/2b4dc8f1e675-ppo-clipped-update-loop.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/grpo-group-relative-advantage.png": "原理参考/assets/6bc82364dda8-grpo-group-relative-advantage.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/opd-student-prefix-distillation.png": "原理参考/assets/aa77effa7971-opd-student-prefix-distillation.png",
+    "01_应用基础/模型训练/超参数微调/assets/lora-low-rank-adapter.png": "原理参考/assets/f2e0720a44ec-lora-low-rank-adapter.png",
+    "02_上下文与RAG/检索原理/assets/search-vs-recommendation.png": "原理参考/assets/ce58e73a0ebc-search-vs-recommendation.png",
+    "02_上下文与RAG/检索原理/assets/ranking-funnel.png": "原理参考/assets/3ec2a75911fb-ranking-funnel.png",
+    "02_上下文与RAG/检索原理/assets/rag-error-attribution.png": "原理参考/assets/617bba650cd7-rag-error-attribution.png",
+    "02_上下文与RAG/检索原理/assets/ab-test-decision-gates.png": "原理参考/assets/3c8216434f86-ab-test-decision-gates.png",
+    "05_部署与运行/推理原理/推理工程/assets/kv-cache-prefill-decode.png": "原理参考/assets/480726341783-kv-cache-prefill-decode.png",
+    "05_部署与运行/推理原理/推理工程/assets/batching-strategies.png": "原理参考/assets/c4a062f0ced3-batching-strategies.png",
+    "05_部署与运行/推理原理/推理工程/assets/vllm-serving-architecture.png": "原理参考/assets/d4d3b43c4ea4-vllm-serving-architecture.png",
+    "05_部署与运行/推理原理/推理工程/assets/quantization-overview.png": "原理参考/assets/1e76e7737b94-quantization-overview.png",
+    "05_部署与运行/运行基础/assets/message-delivery-outbox.png": "原理参考/assets/848b2acea90f-message-delivery-outbox.png",
+    "05_部署与运行/安全原理/视觉攻击方法/assets/fgsm-ifgsm-pgd.png": "原理参考/assets/d14817f72f9a-fgsm-ifgsm-pgd.png",
+    "05_部署与运行/安全原理/迁移与通用攻击/assets/black-box-transfer-attack.png": "原理参考/assets/3e8900a06262-black-box-transfer-attack.png",
+    "05_部署与运行/安全原理/多模态攻击/assets/joint-image-text-attack.png": "原理参考/assets/fe6fb8d81ef7-joint-image-text-attack.png",
+    "07_多模态应用/模型原理/模型细节/assets/vit-pipeline.png": "原理参考/assets/f4320b0f7104-vit-pipeline.png",
+    "07_多模态应用/模型原理/模型细节/assets/clip-dual-encoder.png": "原理参考/assets/ee6210d714d0-clip-dual-encoder.png",
+    "03_工具与工作流/assets/langgraph-state-flow.png": "原理参考/assets/9bf71cb42015-langgraph-state-flow.png"
+  },
+  "removed_live_files": [
+    "00_产品与研发全景/AI交互与信任设计.md",
+    "00_产品与研发全景/AI产品可行性与数据准备.md",
+    "00_产品与研发全景/AI产品指标与成本收益评估.md",
+    "00_产品与研发全景/AI产品需求分析与范围管理.md",
+    "00_产品与研发全景/B端采购试点与交付.md",
+    "00_产品与研发全景/PRD与非确定性需求模板.md",
+    "00_产品与研发全景/README.md",
+    "00_产品与研发全景/产品全流程知识手册.pdf",
+    "00_产品与研发全景/产品埋点与因果实验.md",
+    "00_产品与研发全景/产品战略与路线图.md",
+    "00_产品与研发全景/产品设计到研发交付全景.md",
+    "00_产品与研发全景/产品退出与数据迁移.md",
+    "00_产品与研发全景/原型验证与可用性测试.md",
+    "00_产品与研发全景/商业模式定价与单位经济.md",
+    "00_产品与研发全景/增长运营与客户成功.md",
+    "00_产品与研发全景/实战总览：从问题到生产Agent.md",
+    "00_产品与研发全景/市场竞品与产品定位.md",
+    "00_产品与研发全景/用户流程与交互状态设计.md",
+    "00_产品与研发全景/用户研究与JTBD.md",
+    "00_产品与研发全景/跨团队治理与风险决策.md",
+    "00_产品与研发全景/需求追踪与研发任务拆解.md",
+    "01_应用基础/FastAPI服务分层与依赖管理.md",
+    "01_应用基础/HTTP接口与SSE事件流.md",
+    "01_应用基础/Prompt设计与结构化输出.md",
+    "01_应用基础/Prompt调优.md",
+    "01_应用基础/Python异步并发与资源管理.md",
+    "01_应用基础/README.md",
+    "01_应用基础/React前端状态与请求生命周期.md",
+    "01_应用基础/多语言本地化与可访问性.md",
+    "01_应用基础/接口与数据设计.md",
+    "01_应用基础/数据基础/README.md",
+    "01_应用基础/数据基础/数据表示.md",
+    "01_应用基础/数据建模与事务一致性.md",
+    "01_应用基础/机器学习基础/README.md",
+    "01_应用基础/机器学习基础/数学与机器学习/Cosine Similarity.md",
+    "01_应用基础/机器学习基础/数学与机器学习/README.md",
+    "01_应用基础/机器学习基础/数学与机器学习/数学基础.md",
+    "01_应用基础/机器学习基础/概率与序列决策/README.md",
+    "01_应用基础/机器学习基础/概率与序列决策/强化学习基础.md",
+    "01_应用基础/机器学习基础/深度学习基础/Feature Map.md",
+    "01_应用基础/机器学习基础/深度学习基础/LSTM.md",
+    "01_应用基础/机器学习基础/深度学习基础/Multi-Layer Perceptron.md",
+    "01_应用基础/机器学习基础/深度学习基础/Normalization.md",
+    "01_应用基础/机器学习基础/深度学习基础/README.md",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-gelu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-glu-slice.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-leaky-relu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-relu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-sigmoid.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-silu.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-softmax-slice.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-swiglu-slice.png",
+    "01_应用基础/机器学习基础/深度学习基础/assets/activation-tanh.png",
+    "01_应用基础/机器学习基础/深度学习基础/常见分类损失函数.md",
+    "01_应用基础/机器学习基础/深度学习基础/常见回归损失函数.md",
+    "01_应用基础/机器学习基础/深度学习基础/常见激活函数.md",
+    "01_应用基础/机器学习基础/深度学习基础/正则化.md",
+    "01_应用基础/机器学习基础/深度学习基础/高阶特征.md",
+    "01_应用基础/格式化输出.md",
+    "01_应用基础/模型原理/README.md",
+    "01_应用基础/模型原理/基础架构/Decoder-only vs Encoder-Decoder.md",
+    "01_应用基础/模型原理/基础架构/Dense Model.md",
+    "01_应用基础/模型原理/基础架构/GQA.md",
+    "01_应用基础/模型原理/基础架构/MLA.md",
+    "01_应用基础/模型原理/基础架构/MoE.md",
+    "01_应用基础/模型原理/基础架构/Pre-Norm vs Post-Norm.md",
+    "01_应用基础/模型原理/基础架构/README.md",
+    "01_应用基础/模型原理/基础架构/RMSNorm.md",
+    "01_应用基础/模型原理/基础架构/RoPE.md",
+    "01_应用基础/模型原理/基础架构/Self-Attention.md",
+    "01_应用基础/模型原理/基础架构/Transformer.md",
+    "01_应用基础/模型原理/基础架构/assets/decoder-only-vs-encoder-decoder.png",
+    "01_应用基础/模型原理/基础架构/assets/mha-mqa-gqa-comparison.png",
+    "01_应用基础/模型原理/基础架构/assets/mla-cache-compression.png",
+    "01_应用基础/模型原理/基础架构/assets/moe-token-routing.png",
+    "01_应用基础/模型原理/基础架构/assets/multi-head-attention.png",
+    "01_应用基础/模型原理/基础架构/assets/rope-relative-position.png",
+    "01_应用基础/模型原理/基础架构/assets/self-attention-flow.png",
+    "01_应用基础/模型原理/基础架构/assets/transformer-encoder-decoder.png",
+    "01_应用基础/模型原理/应用与问题/CoT.md",
+    "01_应用基础/模型原理/应用与问题/README.md",
+    "01_应用基础/模型原理/模型细节/Qwen千问架构.md",
+    "01_应用基础/模型原理/模型细节/README.md",
+    "01_应用基础/模型原理/模型细节/assets/qwen3_8b_decoder.png",
+    "01_应用基础/模型原理/模型细节/assets/qwen3_vl_architecture.png",
+    "01_应用基础/模型原理/模型细节/assets/qwen3_vl_pretraining_stages.png",
+    "01_应用基础/模型原理/模型细节/assets/siglip2_training_recipe.png",
+    "01_应用基础/模型原理/模型细节/里程碑模型/BERT.md",
+    "01_应用基础/模型原理/模型细节/里程碑模型/DeepSeek.md",
+    "01_应用基础/模型原理/模型细节/里程碑模型/GPT.md",
+    "01_应用基础/模型原理/模型细节/里程碑模型/Llama.md",
+    "01_应用基础/模型原理/模型细节/里程碑模型/README.md",
+    "01_应用基础/模型原理/模型细节/里程碑模型/T5.md",
+    "01_应用基础/模型接入与最小聊天应用.md",
+    "01_应用基础/模型训练/README.md",
+    "01_应用基础/模型训练/后训练与对齐/DPO 直接偏好优化.md",
+    "01_应用基础/模型训练/后训练与对齐/GRPO 组相对策略优化.md",
+    "01_应用基础/模型训练/后训练与对齐/Knowledge Distillation 知识蒸馏.md",
+    "01_应用基础/模型训练/后训练与对齐/On-Policy Distillation 在线策略蒸馏.md",
+    "01_应用基础/模型训练/后训练与对齐/PPO 近端策略优化.md",
+    "01_应用基础/模型训练/后训练与对齐/README.md",
+    "01_应用基础/模型训练/后训练与对齐/RLHF 基于人类反馈的强化学习.md",
+    "01_应用基础/模型训练/后训练与对齐/RLVR 可验证奖励强化学习.md",
+    "01_应用基础/模型训练/后训练与对齐/Reward Model 与 Grader 奖励模型与评分器.md",
+    "01_应用基础/模型训练/后训练与对齐/SFT 监督微调.md",
+    "01_应用基础/模型训练/后训练与对齐/assets/dpo-preference-optimization.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/grpo-group-relative-advantage.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/opd-student-prefix-distillation.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/ppo-clipped-update-loop.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/ppo-rlhf-four-model-roles.png",
+    "01_应用基础/模型训练/后训练与对齐/assets/rlhf-three-stage-pipeline.png",
+    "01_应用基础/模型训练/超参数微调/Adapter 参数高效微调.md",
+    "01_应用基础/模型训练/超参数微调/LoRA 低秩适配.md",
+    "01_应用基础/模型训练/超参数微调/PEFT 参数高效微调.md",
+    "01_应用基础/模型训练/超参数微调/README.md",
+    "01_应用基础/模型训练/超参数微调/assets/lora-low-rank-adapter.png",
+    "01_应用基础/模型选型与路由降级.md",
+    "01_应用基础/规则RAG微调与Agent的选型.md",
+    "01_应用基础/配置版本与数据契约演进.md",
+    "02_上下文与RAG/Agentic_RAG.md",
+    "02_上下文与RAG/Context_Engineering.md",
+    "02_上下文与RAG/GraphRAG与实体关系检索.md",
+    "02_上下文与RAG/Markdown解析分块与索引版本.md",
+    "02_上下文与RAG/RAG.md",
+    "02_上下文与RAG/RAG与业务知识库落地.md",
+    "02_上下文与RAG/RAG检索与引用实践.md",
+    "02_上下文与RAG/README.md",
+    "02_上下文与RAG/assets/agentic-rag-evidence-loop.png",
+    "02_上下文与RAG/assets/context-engineering-funnel.png",
+    "02_上下文与RAG/assets/rag-index-query-pipelines.png",
+    "02_上下文与RAG/上下文组织与会话记忆.md",
+    "02_上下文与RAG/中文检索与混合检索排序.md",
+    "02_上下文与RAG/企业数据连接器与增量同步.md",
+    "02_上下文与RAG/向量索引与Embedding选型.md",
+    "02_上下文与RAG/引用溯源与答案质量校验.md",
+    "02_上下文与RAG/查询改写与多跳检索.md",
+    "02_上下文与RAG/检索原理/README.md",
+    "02_上下文与RAG/检索原理/assets/ab-test-decision-gates.png",
+    "02_上下文与RAG/检索原理/assets/rag-error-attribution.png",
+    "02_上下文与RAG/检索原理/assets/ranking-funnel.png",
+    "02_上下文与RAG/检索原理/assets/search-vs-recommendation.png",
+    "02_上下文与RAG/检索原理/召回粗排精排重排.md",
+    "02_上下文与RAG/检索原理/广告排序与CTR预估.md",
+    "02_上下文与RAG/检索原理/排序指标与A_B测试.md",
+    "02_上下文与RAG/检索原理/推荐系统基础.md",
+    "02_上下文与RAG/检索原理/搜索系统基础.md",
+    "02_上下文与RAG/结构化数据检索与Text-to-SQL.md",
+    "02_上下文与RAG/记忆生命周期与冲突治理.md",
+    "02_上下文与RAG/长文摘要与上下文压缩.md",
+    "03_工具与工作流/Agent.md",
+    "03_工具与工作流/Agentic RL 智能体强化学习.md",
+    "03_工具与工作流/Agent协议互操作与能力注册.md",
+    "03_工具与工作流/Agent循环与规划执行.md",
+    "03_工具与工作流/Computer_Use.md",
+    "03_工具与工作流/Hermes.md",
+    "03_工具与工作流/Jev与System_One决策模型.md",
+    "03_工具与工作流/README.md",
+    "03_工具与工作流/SubAgent与Multi_Agent.md",
+    "03_工具与工作流/Tool_Call与Function_Calling.md",
+    "03_工具与工作流/Tool与MCP链路、授权和治理.md",
+    "03_工具与工作流/Workflow.md",
+    "03_工具与工作流/Workflow与LangGraph编排.md",
+    "03_工具与工作流/assets/agent-loop.png",
+    "03_工具与工作流/assets/langgraph-state-flow.png",
+    "03_工具与工作流/assets/multi-agent-orchestration.png",
+    "03_工具与工作流/assets/tool-call-runtime.png",
+    "03_工具与工作流/assets/tool-mcp-six-layer.png",
+    "03_工具与工作流/人工介入与多Agent协作.md",
+    "03_工具与工作流/工作流状态与失败恢复.md",
+    "03_工具与工作流/工具契约与MCP接入.md",
+    "03_工具与工作流/工具执行与副作用一致性.md",
+    "03_工具与工作流/异步任务与请求状态机.md",
+    "03_工具与工作流/浏览器自动化与ComputerUse.md",
+    "03_工具与工作流/长任务调度与执行沙箱.md",
+    "04_评测与排障/Agent_Eval.md",
+    "04_评测与排障/LLM_Judge.md",
+    "04_评测与排障/LLM评审与统计对比.md",
+    "04_评测与排障/README.md",
+    "04_评测与排障/分层测试与故障注入.md",
+    "04_评测与排障/可视化.md",
+    "04_评测与排障/可靠性与重复运行评测.md",
+    "04_评测与排障/失败定位与回归修复.md",
+    "04_评测与排障/实验分析与问题排查.md",
+    "04_评测与排障/指标与统计计算.md",
+    "04_评测与排障/检索与答案质量指标.md",
+    "04_评测与排障/模型评测与实验设计.md",
+    "04_评测与排障/真实问题排障手册.md",
+    "04_评测与排障/线上反馈与评测数据回流.md",
+    "04_评测与排障/线上实验与离线指标对齐.md",
+    "04_评测与排障/评测Harness与GT回流.md",
+    "04_评测与排障/评测数据治理与防污染.md",
+    "04_评测与排障/评测集与运行轨迹.md",
+    "05_部署与运行/Docker使用手册.md",
+    "05_部署与运行/FinOps与AI成本治理.md",
+    "05_部署与运行/Guardrails与Human_in_the_Loop.md",
+    "05_部署与运行/Prompt注入与工具安全.md",
+    "05_部署与运行/README.md",
+    "05_部署与运行/企业级SLO与事故管理.md",
+    "05_部署与运行/单用户认证与资源隔离.md",
+    "05_部署与运行/可靠性性能成本与可观测性.md",
+    "05_部署与运行/多租户授权与数据隔离.md",
+    "05_部署与运行/安全原理/README.md",
+    "05_部署与运行/安全原理/多模态对抗攻击.md",
+    "05_部署与运行/安全原理/多模态攻击/CLIP对齐攻击.md",
+    "05_部署与运行/安全原理/多模态攻击/MLLM攻击评估.md",
+    "05_部署与运行/安全原理/多模态攻击/README.md",
+    "05_部署与运行/安全原理/多模态攻击/assets/joint-image-text-attack.png",
+    "05_部署与运行/安全原理/多模态攻击/文本对抗攻击.md",
+    "05_部署与运行/安全原理/多模态攻击/联合图文攻击与Syner-Attack.md",
+    "05_部署与运行/安全原理/视觉攻击方法/FGSM.md",
+    "05_部署与运行/安全原理/视觉攻击方法/MI-FGSM.md",
+    "05_部署与运行/安全原理/视觉攻击方法/PGD.md",
+    "05_部署与运行/安全原理/视觉攻击方法/README.md",
+    "05_部署与运行/安全原理/视觉攻击方法/assets/fgsm-ifgsm-pgd.png",
+    "05_部署与运行/安全原理/迁移与通用攻击/README.md",
+    "05_部署与运行/安全原理/迁移与通用攻击/assets/black-box-transfer-attack.png",
+    "05_部署与运行/安全原理/迁移与通用攻击/黑盒迁移攻击.md",
+    "05_部署与运行/安全原理/防御与鲁棒性/README.md",
+    "05_部署与运行/安全原理/防御与鲁棒性/对抗训练.md",
+    "05_部署与运行/安全权限与生产部署.md",
+    "05_部署与运行/容量估算与压测诊断.md",
+    "05_部署与运行/延迟成本与可观测性.md",
+    "05_部署与运行/推理原理/README.md",
+    "05_部署与运行/推理原理/推理工程/Batching.md",
+    "05_部署与运行/推理原理/推理工程/KV_Cache与Prefill_Decode.md",
+    "05_部署与运行/推理原理/推理工程/README.md",
+    "05_部署与运行/推理原理/推理工程/assets/batching-strategies.png",
+    "05_部署与运行/推理原理/推理工程/assets/kv-cache-prefill-decode.png",
+    "05_部署与运行/推理原理/推理工程/assets/quantization-overview.png",
+    "05_部署与运行/推理原理/推理工程/assets/vllm-serving-architecture.png",
+    "05_部署与运行/推理原理/推理工程/vLLM.md",
+    "05_部署与运行/推理原理/推理工程/算子.md",
+    "05_部署与运行/推理原理/推理工程/量化.md",
+    "05_部署与运行/数据隐私与合规边界.md",
+    "05_部署与运行/日志指标与发布回滚.md",
+    "05_部署与运行/服务部署与权限边界.md",
+    "05_部署与运行/缓存限流与服务韧性.md",
+    "05_部署与运行/运行基础/README.md",
+    "05_部署与运行/运行基础/assets/message-delivery-outbox.png",
+    "05_部署与运行/运行基础/消息队列.md",
+    "06_AI辅助开发/AI_Coding与Spec_First工程实践.md",
+    "06_AI辅助开发/AI生成代码供应链与产物溯源.md",
+    "06_AI辅助开发/AI辅助开发与验收.md",
+    "06_AI辅助开发/README.md",
+    "06_AI辅助开发/Skill.md",
+    "06_AI辅助开发/Skill工程化：设计、路由、实现与迭代.md",
+    "06_AI辅助开发/Skill设计与调试.md",
+    "06_AI辅助开发/仓库上下文与代码审查.md",
+    "06_AI辅助开发/常用Skill/No_Negative_Echo.md",
+    "06_AI辅助开发/常用Skill/Planning_with_Files.md",
+    "06_AI辅助开发/常用Skill/README.md",
+    "06_AI辅助开发/常用Skill/Skill协同工作流.md",
+    "06_AI辅助开发/常用Skill/Superpowers.md",
+    "06_AI辅助开发/开发环境与依赖复现.md",
+    "06_AI辅助开发/持续集成与变更质量门禁.md",
+    "07_多模态应用/D2C视觉一致性评估Agent案例.md",
+    "07_多模态应用/README.md",
+    "07_多模态应用/关键帧案例/Qwen3-VL关键帧数据格式.md",
+    "07_多模态应用/关键帧案例/README.md",
+    "07_多模态应用/关键帧案例/任务定义与标注标准.md",
+    "07_多模态应用/内容生成版权与来源治理.md",
+    "07_多模态应用/多模态输入与证据实践.md",
+    "07_多模态应用/数据采集与多模态输入工程.md",
+    "07_多模态应用/文档解析与多模态检索.md",
+    "07_多模态应用/模型原理/README.md",
+    "07_多模态应用/模型原理/多模态模型/README.md",
+    "07_多模态应用/模型原理/多模态模型/VLM与Vision_Instruction_Tuning.md",
+    "07_多模态应用/模型原理/模型细节/ALBEF.md",
+    "07_多模态应用/模型原理/模型细节/BLIP与BLIP2.md",
+    "07_多模态应用/模型原理/模型细节/CLIP.md",
+    "07_多模态应用/模型原理/模型细节/Flamingo.md",
+    "07_多模态应用/模型原理/模型细节/LLaVA.md",
+    "07_多模态应用/模型原理/模型细节/Qwen3-VL输入处理逻辑.md",
+    "07_多模态应用/模型原理/模型细节/README.md",
+    "07_多模态应用/模型原理/模型细节/TCL.md",
+    "07_多模态应用/模型原理/模型细节/ViT.md",
+    "07_多模态应用/模型原理/模型细节/assets/clip-dual-encoder.png",
+    "07_多模态应用/模型原理/模型细节/assets/vit-pipeline.png",
+    "07_多模态应用/视频采样与时间证据.md",
+    "07_多模态应用/音频转写与语音交互.md",
+    "08_项目实践/README.md",
+    "08_项目实践/Studying知识库助手/README.md",
+    "08_项目实践/Studying知识库助手/assets/实际验收_引用核对.png",
+    "08_项目实践/Studying知识库助手/assets/实际验收_窄屏.png",
+    "08_项目实践/Studying知识库助手/assets/实际验收_资料管理.png",
+    "08_项目实践/Studying知识库助手/产品设计与交互说明.md",
+    "08_项目实践/Studying知识库助手/产品需求文档.md",
+    "08_项目实践/Studying知识库助手/分步实施与方案取舍.md",
+    "08_项目实践/Studying知识库助手/实际验收报告.md",
+    "08_项目实践/Studying知识库助手/工程目录与模块职责.md",
+    "08_项目实践/Studying知识库助手/技术方案与架构设计.md",
+    "08_项目实践/Studying知识库助手/数据字典与接口样例.md",
+    "08_项目实践/Studying知识库助手/本机运行与复验.md",
+    "08_项目实践/Studying知识库助手/需求知识与任务映射.md",
+    "08_项目实践/Studying知识库助手/项目任务书.md",
+    "08_项目实践/Studying知识库助手/验收用例设计.md",
+    "08_项目实践/实战实验路线与消融设计.md",
+    "08_项目实践/实践记录模板.md",
+    "08_项目实践/方案评审模板与决策记录.md",
+    "08_项目实践/生产级Agent案例.md",
+    "09_ByteTech精读/Agent实践中的提示词工具与工作流.md",
+    "09_ByteTech精读/Agent记忆的形成演化与检索.md",
+    "09_ByteTech精读/Agent评测的结果过程与运行边界.md",
+    "09_ByteTech精读/CodeRAG与仓库级上下文.md",
+    "09_ByteTech精读/RAG全链路与知识治理.md",
+    "09_ByteTech精读/README.md",
+    "09_ByteTech精读/多模态RAG的信息保真与证据链.md",
+    "09_ByteTech精读/技能动态加载与工具治理.md",
+    "10_论文精读/2023_ReAct/README.md",
+    "10_论文精读/2024_GraphRAG/README.md",
+    "10_论文精读/2024_RAGAS/README.md",
+    "10_论文精读/2024_SelfRAG/README.md",
+    "10_论文精读/2025_NeurIPS_AgentIF/README.md",
+    "10_论文精读/2025_NeurIPS_SWEBenchLive/README.md",
+    "10_论文精读/2025_tau2bench/README.md",
+    "10_论文精读/2026_ACL_ViDoReV3/README.md",
+    "10_论文精读/2026_EMNLP_RAT/README.md",
+    "10_论文精读/2026_ICLR_CompactDS/README.md",
+    "10_论文精读/2026_ICLR_InteractRAG/README.md",
+    "10_论文精读/2026_ICLR_MemoryAgentBench/README.md",
+    "10_论文精读/2026_ICLR_QRAG/README.md",
+    "10_论文精读/2026_arXiv_AgentReliability/README.md",
+    "10_论文精读/2026_arXiv_CoworkerBench/README.md",
+    "10_论文精读/2026_arXiv_DejaVuBench/README.md",
+    "10_论文精读/2026_arXiv_EvoMemBench/README.md",
+    "10_论文精读/2026_arXiv_FalseSuccess/README.md",
+    "10_论文精读/研究综述与产品工程启示.md",
+    "10_论文精读/研究综述与产品工程启示.pdf",
+    "10_论文精读/阅读路线与方法对照.md",
+    "仓库完整性评估与补全说明.md",
+    "仓库完整性评估与补全说明.pdf",
+    "学习路线.md",
+    "实践资料维护规范.md",
+    "能力地图与学习深度.md",
+    "资料复用索引.md"
+  ],
+  "boundary": "目标代表主题整合去向，不声称新文逐句复述原文。旧路径不保留跳转文件，使用映射追溯；完整原始正文可从归档恢复。",
+  "verification": {
+    "checked_date": "2026-12-31",
+    "markdown_files": 41,
+    "local_links_and_anchors": 604,
+    "paper_originals": 23,
+    "paper_summaries": 23,
+    "original_evidence_pages_checked": 115,
+    "appendices": 23,
+    "independent_author_attachments": 4,
+    "source_archive_sha256_checked": true,
+    "source_archive_crc_checked": true,
+    "source_440_file_hashes_checked": true,
+    "git_diff_check": "passed",
+    "core_pdf": {
+      "file": "AI应用开发知识体系.pdf",
+      "pages": 32,
+      "sha256": "4e35b2e7d895952e45130cf89aca60f0774c2c3f4ef72e1274b3b5416924443d",
+      "chapters": {
+        "01_产品战略与价值验证.md": {
+          "start_page": 2,
+          "pages": 5
+        },
+        "02_模型选择与交互契约.md": {
+          "start_page": 7,
+          "pages": 4
+        },
+        "03_知识工程与RAG.md": {
+          "start_page": 11,
+          "pages": 4
+        },
+        "04_Agent工具与记忆.md": {
+          "start_page": 15,
+          "pages": 4
+        },
+        "05_评测可靠性与持续改进.md": {
+          "start_page": 19,
+          "pages": 4
+        },
+        "06_生产架构安全与成本.md": {
+          "start_page": 23,
+          "pages": 4
+        },
+        "07_AI辅助研发与软件交付.md": {
+          "start_page": 27,
+          "pages": 3
+        },
+        "08_多模态与实时交互.md": {
+          "start_page": 30,
+          "pages": 3
+        }
+      }
+    }
+  }
+}

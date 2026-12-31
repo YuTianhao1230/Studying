@@ -1,0 +1,74 @@
+{
+  "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+  "arxiv_metadata_title": "$\\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+  "status": "arXiv 2025；本地 v2 更新于 2026-12-23",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2506.07982",
+  "version": "v2",
+  "version_history": "Submission history From: Honghua Dong [ view email ] [v1] Mon, 9 Jun 2025 17:52:18 UTC (688 KB) [v2] Wed, 23 Dec 2026 02:44:47 UTC (756 KB)",
+  "authors": [
+    "Barres, Victor",
+    "Dong, Honghua",
+    "Ray, Soham",
+    "Si, Xujie",
+    "Narasimhan, Karthik"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2506.07982",
+    "https://arxiv.org/pdf/2506.07982v2"
+  ],
+  "download_url": "https://arxiv.org/pdf/2506.07982",
+  "original_pdf": {
+    "file": "τ²-Bench： Evaluating Conversational Agents in a Dual-Control Environment.pdf",
+    "pages": 48,
+    "bytes": 1227029,
+    "sha256": "f641bc58616780221e8aa8ab6fbde3a1040f772209171d0972cdfa94199a2046"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      2,
+      4,
+      6,
+      7,
+      9
+    ],
+    "body_pages": 3,
+    "pages": 8,
+    "bytes": 782491,
+    "sha256": "5ebde70a151c65d7ff0c51cd930c31a08d316722493d8a11144f5817cb376634",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "49fbab526857c7b16651703be99e2391fc7f2b5d3ff5efde69a3867c5d152636",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      12,
+      48
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://github.com/sierra-research/tau2-bench",
+    "https://taubench.com",
+    "https://taubench.com/"
+  ],
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2506.07982",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

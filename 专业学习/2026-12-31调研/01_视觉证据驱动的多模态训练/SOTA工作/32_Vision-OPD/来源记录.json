@@ -1,0 +1,61 @@
+{
+  "number": 32,
+  "short_name": "Vision-OPD",
+  "folder": "32_Vision-OPD",
+  "title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
+  "research_date": "2026-12-31",
+  "research_track": "细粒度感知与对象绑定",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v5；作者声明 NeurIPS 2026，官方页面本轮未复核",
+  "venue_verification": {
+    "author_claim": "Accepted to NeurIPS 2026. Project page: this https URL",
+    "result": "arXiv、原文和作者仓库支持NeurIPS 2026声明；官方论文目录本轮未取得匹配出版记录。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2605.18740",
+    "https://arxiv.org/pdf/2605.18740v5",
+    "https://github.com/VisionOPD/Vision-OPD"
+  ],
+  "arxiv_id": "2605.18740",
+  "version": "2605.18740v5",
+  "version_history": "[Submitted on 18 May 2026 ( v1 ), last revised 30 Nov 2026 (this version, v5)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2605.18740v5",
+    "file": "Vision-OPD： Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation.pdf",
+    "pages": 20,
+    "bytes": 7027746,
+    "sha256": "b5714dc7fa1788dfa9f87a810f55af5ab806752180e6da9c99e6b4415d961feb",
+    "pdf_title": "Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation",
+    "first_page": "              Vision-OPD: Learning to See Fine Details for\n            Multimodal LLMs via On-Policy Self-Distillation\n\n\n\n\n                  Qianhao Yuan1,2, Jie Lou3,†, Xing Yu3, Hongyu Lin1, Le Sun1, Xianpei Han1, Yaojie Lu1,†\n                    1Chinese Information Processing Laboratory, Institute of Software, Chinese Academy of Sciences\n                                     2University of Chinese Academy of Sciences 3Xiaohongshu Inc.\n2026                yuanqianhao2024@iscas.ac.cn loujie0822@gmail.com luyaojie@iscas.ac.cn\n                                               Abstract\nNov                     Multimodal Large Language Models (MLLMs) still struggle with fine-grained\n                              visual understanding, where answers often depend on small but decisive evidence\n                               in the full image. We observe a regional-to-global perception gap: the same MLLM30\n                          answers fine-grained questions more accurately when conditioned on evidence-\n                             centered crops than on the corresponding full images, suggesting that many failures\n                         stem from difficulty to focus on relevant evidence rather than insufficient local\n                            recognition ability. Motivated by this observation, we propose Vision-OPD (Vi-\n                            sion On-Policy Distillation), a regional-to-global self-distillation framework that\n                               transfers the model’s own privileged regional perception to its full-image policy.[cs.CV]                    Vision-OPD instantiates two conditional policies from the same MLLM: a crop-\n                            conditioned teacher and a full-image-conditioned student. The student generates\n                            on-policy rollouts, and Vision-OPD minimizes token-level divergence between\n                              the teacher and student next-token distributions along these rollouts. This enables\n                             the model to internalize the benefit of visual zooming. The Vision-OPD training\n                             objective uses no external teacher, ground-truth labels, or reward verifier, and\n                             the trained model requires no visual tool use at inference. Experiments on multi-\n                             ple fine-grained visual understanding benchmarks show that Vision-OPD models\n                           achieve competitive or superior performance against much larger open-source,\n                              closed-source, and “Thinking-with-Images” agentic models. The code is available\n                                 at https://github.com/VisionOPD/Vision-OPD.\n\n\n              1  Introduction\n\n                  Multimodal Large Language Models (MLLMs) have demonstrated impressive capabilities in generalarXiv:2605.18740v5                     visual understanding and reasoning [9, 12, 38, 48]. However, they still struggle with fine-grained\n                     visual understanding, where the answer often depends on small but decisive details that occupy only\n                   a fraction of the image [29, 55, 79]. In full-image inference, these details are often easy to overlook\n                 amid many visual tokens. As a result, MLLMs may produce plausible answers based on the global\n                   scene while missing the local evidence that is truly needed for the question.\n\n                  Recent “Thinking-with-Images” methods [84, 89] address this issue by equipping MLLMs with\n                     agentic visual tool use, enabling them to crop, zoom, and inspect the region of interest during inference.\n              By making local evidence more salient, these methods improve fine-grained visual understanding.\n                  However, they introduce substantial inference overhead due to repeated image encoding and model\n                         calls. A natural question arises: can the benefit of visual zooming be internalized through training, so\n                      that the model can use fine-grained evidence from the full image without additional tool use?\n\n                          †Corresponding authors.\n\n\n\n                        40th Conference on Neural Information Processing Systems (NeurIPS 2026)."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    10
+  ],
+  "figure_table_pages": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    19,
+    20
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Vision-OPD： Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Vision-OPD： Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

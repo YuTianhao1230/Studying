@@ -1,0 +1,99 @@
+{
+  "arxiv_metadata_title": "ASGM: Agent System G\\\"odel Machine",
+  "arxiv_metadata_authors": [
+    "Yan, Minxi",
+    "Liu, Changzhi",
+    "Liu, Yilun",
+    "Wang, Mengyue",
+    "Wang, Zefeng",
+    "Yan, Sikuan",
+    "Ma, Xiaowen",
+    "Cao, Zixuan",
+    "Ma, Yunpu"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Recursive self-improvement (RSI) enables agents to improve their own capabilities, yet how agents organize and collaborate in existing multi-agent systems (MAS) remains largely determined by external manual or query-specific designs. We introduce the Agent System Gödel Machine (ASGM), a paradigm that makes a complete MAS the unit of open-ended self-improvement. Guided by execution feedback and experience shared across evolutionary lineages, ASGM enables a MAS to dynamically modify its role composition, coordination policies, and individual agent capabilities. Experiments across three benchmarks and three model backbones show that ASGM consistently improves upon its initial system, with performance gains of up to 65.4%. The evolved MAS autonomously discovers new specialized roles and reorganize collaboration patterns, reducing coordination and task-verification failures. Ablations confirm that allowing organizational evolutions accounts for the largest share of the gains, and some acquired improvements can further generalize across models and benchmarks. These findings highlight organizational structure as a promosing dimension for RSI, extending the scope of agentic evolution to collective intelligence.",
+  "original_title_note": null,
+  "source_discrepancies": [],
+  "recursive_improvement_evidence": {
+    "editable": "多Agent角色、路由、工具与协作代码",
+    "inherited": "组织快照、演化记忆",
+    "reuse": "演化后的父系统协作产生后代",
+    "independent_test": "消融、全量与迁移；无单Agent等预算对照",
+    "fixed": "Meta Agent、父选择、评价器和底模",
+    "assessment": "组织层结构明确，元搜索层不递归演化"
+  },
+  "focus_figure_pages": [
+    2,
+    5,
+    7,
+    8,
+    13,
+    14
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 55,
+  "short_name": "ASGM",
+  "folder": "55_ASGM",
+  "title": "ASGM: Agent System Gödel Machine",
+  "research_date": "2026-12-31",
+  "research_track": "多Agent组织演化",
+  "status": "前沿候选",
+  "venue": "arXiv前沿候选；2612.12732v1，2026-12-08首发",
+  "venue_verification": {
+    "author_claim": "23 pages",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.12732",
+    "https://arxiv.org/pdf/2612.12732v1"
+  ],
+  "arxiv_id": "2612.12732",
+  "version": "2612.12732v1",
+  "version_history": "[Submitted on 8 Dec 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.12732v1",
+    "file": "ASGM： Agent System Gödel Machine.pdf",
+    "pages": 23,
+    "bytes": 1435159,
+    "sha256": "f0f9b8f875b1cfc5623de0946a180953cf8bad17d03bcc9a8fb208e0841bbc79",
+    "pdf_title": "ASGM: Agent System Gödel Machine",
+    "first_page": "                ASGM: Agent System Gödel Machine\n\n          Minxi Yan1,2   Changzhi Liu3   Yilun Liu2,4,5  Mengyue Wang2   Zefeng Wang2,5\n                  Sikuan Yan2,5  Xiaowen Ma6   Zixuan Cao2  Yunpu Ma2,4,5,6,∗\n            1The Chinese University of Hong Kong  2Ludwig Maximilian University of Munich\n               3University of Electronic Science and Technology of China   4Personal World Labs\n                5Munich Center for Machine Learning   6Technical University of Munich\n                          yanmx8@gmail.com  cognitive.yunpu@gmail.com       ∗Corresponding author\n\n\n                        Abstract                    and self-modification of the improvement mecha-\n                                                       nisms themselves (Liu et al., 2026; Weng et al.,               Recursive  self-improvement  (RSI)  enables\n               agents to improve their own capabilities, yet       2026; Zhang et al., 2026b).  Surina et al. (2026)\n           how agents organize and collaborate in existing        find that self-modification improves validation task\n               multi-agent systems (MAS) remains largely de-       performance, yet evolved editors do not consis-2026\n              termined by external manual or query-specific        tently produce better edits than initial editors when\n                designs. We introduce the Agent System Gödel                                                          both modify the same target harnesses.   This\n             Machine (ASGM), a paradigm that makes a\n                                                                    distinction motivates a complementary question:Dec          complete MAS the unit of open-ended self-\n                                                     which parts of an agent system should be editable8          improvement. Guided by execution feedback\n             and experience shared across evolutionary lin-        to improve task performance? Prior work has fo-\n                eages, ASGM enables a MAS to dynamically       cused primarily on individual agents and the mech-\n             modify its role composition, coordination poli-      anisms governing their evolution. This limitation\n                  cies, and individual agent capabilities.  Ex-        in the scope of self-improvement becomes impor-\n              periments across three benchmarks and three         tant, as language model-based agents tackle in-[cs.AI]\n             model backbones show that ASGM consis-                                                               creasingly complex tasks involving heterogeneous\n                 tently improves upon its initial system, with\n                                                                      capabilities, such as information gathering, rea-\n              performance gains of up to 65.4%. The evolved\n                                                              soning, action execution, and outcome verification         MAS autonomously discovers new specialized\n                roles and reorganize collaboration patterns, re-      (Yang et al., 2024; Zhang et al., 2026d).  Multi-\n              ducing coordination and task-verification fail-       agent systems (MAS) has offered a complemen-\n                 ures.  Ablations confirm that allowing orga-        tary paradigm for addressing this by distributing re-\n                nizational evolutions accounts for the largest        sponsibilities among specialized agents and coordi-\n               share of the gains, and some acquired improve-                                                              nating their interactions (Hong et al., 2024; Zhang\n             ments can further generalize across models and\n                                                                        et al., 2025a). In this setting, system performance\n              benchmarks. These findings highlight organi-\n                                                       depends not only on the capabilities of individual                zational structure as a promosing dimension\n                 for RSI, extending the scope of agentic evolu-       agents but also on how these capabilities are orga-\n                tion to collective intelligence.                     nized and coordinated.arXiv:2612.12732v1                                                       Recent MAS approaches have explored auto-        1  Introduction\n                                                     mated discovery of agent architectures and work-\n          Recursive self-improvement (RSI) represents a    flows (Hu et al., 2025; Zhang et al., 2024, 2025a;\n         paradigm in which intelligent systems improve   Xu et al., 2026), as well as the dynamic adaptation\n            their own problem-solving capabilities by mod-   of agent roles and collaboration structures to indi-\n           ifying the mechanisms underlying  their behav-   vidual tasks (Wang et al., 2026c,a). However, au-\n            ior (Schmidhuber, 2003; Yin et al., 2024).  Re-   tomatically constructing or adapting an organiza-\n          cent advances have translated this principle into    tion for specific tasks is conceptually distinct from\n           practical language model-based agents that itera-   enabling an organization to recursively improve it-\n            tively modify their own implementations through    self across successive generations.  Existing RSI\n         open-ended exploration and empirical evaluation   approaches restricting self-improvement to indi-\n         (Yang et  al., 2024; Zhang et  al., 2026a; Wang    vidual agents leaves the organizational mecha-\n            et al., 2026b). Subsequent studies have further en-   nisms underlying collective performance outside\n         hanced this process through more effective evolu-   the scope of evolution, despite empirical evidence\n          tionary search, cross-lineage experience sharing,    that coordination and verification constitute major\n\n\n                                                  1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "figure_table_pages": [
+    2,
+    5,
+    7,
+    8,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "ASGM： Agent System Gödel Machine.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "ASGM： Agent System Gödel Machine.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

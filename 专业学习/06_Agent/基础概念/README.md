@@ -15,6 +15,10 @@
 | [Guardrails 与 Human-in-the-Loop](<Guardrails与Human_in_the_Loop.md>) | 输入输出校验、权限、预算、人工确认、敏感信息保护和高风险动作控制。 |
 | [Computer Use](<Computer_Use.md>) | GUI 感知与操作、grounding、状态验证、浏览器自动化和人工确认。 |
 | [Agent Eval、Trajectory 与 Harness](<Agent_Eval.md>) | Agent 评测维度、执行轨迹、可观测性、评测脚手架、回归和 bad case 诊断。 |
+| [Self-Refine 自反馈迭代修正](<Self-Refine 自反馈迭代修正.md>) | 冻结模型的生成、反馈与修订循环，停止条件、成本和输出退化。 |
+| [Reflexion 语言反思与情节记忆](<Reflexion 语言反思与情节记忆.md>) | Actor、Evaluator、自反思、跨尝试记忆，以及与参数强化学习的区别。 |
+| [DGM 达尔文哥德尔机](<DGM 达尔文哥德尔机.md>) | Agent 程序自修改、档案演化、父代与后继、独立评估和递归边界。 |
+| [Hyperagents 自修改元智能体](<Hyperagents 自修改元智能体.md>) | 任务与元 Agent 联合自修改、DGM-H、元机制复用、迁移验证与固定外层边界。 |
 | [Agentic RL 智能体强化学习](<Agentic RL 智能体强化学习.md>) | 用环境反馈和轨迹级 reward 优化 Agent 的规划、工具调用、状态更新与任务完成能力。 |
 | [Jev 与 System One 决策模型](<Jev与System_One决策模型.md>) | `state + typed questions` 的结构化决策模型、三种原语、Agent 路由与风险门控、校准和能力边界。 |
 | [Agentic RAG](<Agentic_RAG.md>) | 检索规划、多轮检索、查询改写、证据验证、结果融合和噪声控制。 |

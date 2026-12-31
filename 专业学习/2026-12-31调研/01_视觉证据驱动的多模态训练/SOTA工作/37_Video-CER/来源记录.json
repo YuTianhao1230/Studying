@@ -1,0 +1,63 @@
+{
+  "number": 37,
+  "short_name": "Video-CER",
+  "folder": "37_Video-CER",
+  "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+  "research_date": "2026-12-31",
+  "research_track": "视频时序与证据学习",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv与原文；未取得会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.16076",
+    "https://arxiv.org/pdf/2612.16076v1"
+  ],
+  "arxiv_id": "2612.16076",
+  "version": "2612.16076v1",
+  "version_history": "[Submitted on 10 Dec 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.16076v1",
+    "file": "Video-CER： Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards.pdf",
+    "pages": 18,
+    "bytes": 1433284,
+    "sha256": "0ba6fa9c9665744e49d3600e0e57942a6a5df5e276a94fa6c8d94c799dad112a",
+    "pdf_title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+    "first_page": "           Video-CER: Annotation-Free Grounded Video Understanding via\n                           Counterfactual Evidence Rewards\n\n\n                    Yeyao Tao1   Liaoyaqi Wang2   Elias Stengel-Eskin2  Hong Xu1\n                                1The Chinese University of Hong Kong\n                                  2The University of Texas at Austin\n\n\n                       Abstract\n                                                                      Question: How did the dog react to the coming waves?2026\n        Video question answering models often answer correctly\n        without revealing where in the video the answer is sup-                                                         Full Video\n        ported, making  predictions hard  to  verify.   TemporalDec\n        grounding tries to address this, but training  it typically      0 s                    Evidence   T\n         relies on temporal annotations that are expensive, noisy,10                                                                                                          reward: low\n       and hard to scale. We propose Video-CER (Video under-\n                                                                   Excessive Citation:        standing with Counterfactual Evidence Rewards), a rein-\n                                                            no localization\n        forcement learning framework that learns grounding from\n        question–answer labels alone. During Group Relative Pol-                                                reward: low\n         icy Optimization (GRPO) training, the policy cites tem-       Incomplete Citation:\n        poral segments alongside  its answer, and a frozen evi-       missing evidence[cs.CV]\n       dence scorer evaluates them with two counterfactual re-                                               reward: high\n        wards. The sufficiency reward favors segments that alone\n        support the answer, and the necessity reward favors seg-       Ours: Video-CER, both necessary and sufficient citation\n       ments whose removal weakens support for the answer.\n        Across grounded VideoQA, temporal grounding, and gen-      Figure 1. Video-CER uses counterfactual rewards to identify ci-\n         eral VideoQA benchmarks, Video-CER improves localiza-       tations that are both necessary and sufficient. Overly long cita-\n                                                                                    tions include irrelevant content, while overly short citations omit         tion without any temporal supervision: over the base model,\n                                                                          evidence needed to support the reasoning and final answer. Only\n       grounded answer accuracy improves by 7.6 points on NExT-\n                                                                                       citations aligned with the supporting evidence receive high scores,\n     GQA and 7.2 points on ReXTime.\n                                                                    and Video-CER learns this only through question–answer pairs.\n\n\n        1. Introduction                                                                        dental visual cues instead of the relevant moment [24, 37].\n\n       Video question answering (VideoQA) is fundamental toarXiv:2612.16076v1   real-world applications that require understanding events,       Temporal grounding addresses this limitation by requir-\n        including actions, interactions, and temporal relations [9,     ing the model to identify the video segment that supports its\n         21]. However, answering correctly is not the same as an-     answer, providing an explicit link between prediction and\n        swering for the right reasons [39]. A trustworthy VideoQA      visual evidence. Learning to perform temporal grounding\n       model should also indicate where in the video its answer is      typically requires temporal interval labels, which are expen-\n        supported [32, 37]. For many questions the decisive piece      sive to obtain: annotators must inspect videos, decide pre-\n        of visual evidence appears in only a short temporal inter-      cise start and end boundaries, and align those boundaries\n          val, while the rest of the video is irrelevant or weakly re-     with language [12, 33]. This annotation process is also dif-\n         lated [14]. Most video-language models, however, return       ficult to standardize, since annotators may disagree about\n        only a final answer or a free-form rationale, with no explicit    how much context to include around the evidence, produc-\n         link to the temporal evidence behind the prediction. This     ing noisy or loosely aligned boundaries [42]. These cost and\n       makes their outputs hard to verify, and a correct answer may      quality issues make temporal labels hard to scale, and exist-\n       be driven by language priors, answer-option biases, or inci-     ing datasets often cover only a small portion of the events\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    13,
+    14
+  ],
+  "figure_table_pages": [
+    2,
+    6,
+    7,
+    8,
+    13,
+    14,
+    16,
+    17,
+    18
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Video-CER： Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Video-CER： Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

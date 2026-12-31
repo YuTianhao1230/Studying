@@ -1,0 +1,60 @@
+{
+  "title": "The RAT: A Unified Bayesian Model for RAG Evaluation",
+  "venue": "EMNLP 2026 Main",
+  "status": "正式会议论文；本地版本见 version_note",
+  "research_date": "2026-12-31",
+  "original_source_url": "https://aclanthology.org/2026.emnlp-main.664.pdf",
+  "publication_page": "https://aclanthology.org/2026.emnlp-main.664/",
+  "version_note": "正式论文集 PDF",
+  "original_pdf": {
+    "file": "The RAT： A Unified Bayesian Model for RAG Evaluation.pdf",
+    "pages": 16,
+    "bytes": 391965,
+    "sha256": "40eae43c472eaca95f02605b7d50ff77145892a1f57c3d7837b6f9650c9b7310"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      1,
+      5,
+      6,
+      7,
+      8
+    ],
+    "body_pages": 4,
+    "pages": 9,
+    "bytes": 369590,
+    "sha256": "5e38a94cd49eefcc215dbaf4c84979d9d14c83ae5d0a6530834c6157501e455c",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "6f4f8bcc91e29445545a96533a8ddaafce88a65a4ca742ea26419e602004d71e",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      11,
+      16
+    ],
+    "description": "从本目录原文提取完整页面，可能含分界页的参考文献；不是作者另外发布的独立附件。"
+  },
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://aclanthology.org/2026.emnlp-main.664/",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://github.com/",
+      "https://github.com/acl-org/acl-anthology/",
+      "https://github.com/acl-org/acl-anthology/issues/new?template=99-bulk-metadata-correction.yml",
+      "https://github.com/acl-org/acl-anthology/tree/eef02b356f93612067f01cffc2a500019bcc9f16",
+      "https://github.com/…),"
+    ],
+    "results": [],
+    "boundary": "论文发布页及公开作者附件入口；不声称检索了所有私人材料。OpenReview API 403 时使用正式论文集页补查。"
+  },
+  "author_attachments": []
+}

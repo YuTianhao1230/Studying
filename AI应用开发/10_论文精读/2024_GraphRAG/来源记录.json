@@ -1,0 +1,76 @@
+{
+  "title": "From Local to Global: A GraphRAG Approach to Query-Focused Summarization",
+  "arxiv_metadata_title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+  "status": "arXiv 2024；本地 v2 更新于 2025-02-19",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2404.16130",
+  "version": "v2",
+  "version_history": "Submission history From: Darren Edge [ view email ] [v1] Wed, 24 Apr 2024 18:38:11 UTC (6,306 KB) [v2] Wed, 19 Feb 2025 10:49:41 UTC (6,322 KB)",
+  "authors": [
+    "Edge, Darren",
+    "Trinh, Ha",
+    "Cheng, Newman",
+    "Bradley, Joshua",
+    "Chao, Alex",
+    "Mody, Apurva",
+    "Truitt, Steven",
+    "Metropolitansky, Dasha",
+    "Ness, Robert Osazuwa",
+    "Larson, Jonathan"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2404.16130",
+    "https://arxiv.org/pdf/2404.16130v2"
+  ],
+  "download_url": "https://arxiv.org/pdf/2404.16130",
+  "original_pdf": {
+    "file": "From Local to Global： A GraphRAG Approach to Query-Focused Summarization.pdf",
+    "pages": 26,
+    "bytes": 6893854,
+    "sha256": "730f1a9f38d16689900969a3eeeb1b31e45eda1dcc1f37a043afa90aff76c867"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      4,
+      8,
+      10,
+      11
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 195549,
+    "sha256": "91d1db00890a7dadd5a3a8a1ea1345a81a11c9389cc62acc8550dd238dce53f7",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "c3249aed40bef15ddfcdb4b5606a553099e091a9e2600108677c839ba25b9b2f",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      18,
+      26
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://github.com/microsoft/graphrag"
+  ],
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2404.16130",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

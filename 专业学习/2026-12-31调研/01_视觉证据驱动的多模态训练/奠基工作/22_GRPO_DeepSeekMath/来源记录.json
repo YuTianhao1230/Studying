@@ -1,0 +1,68 @@
+{
+  "number": 22,
+  "short_name": "GRPO_DeepSeekMath",
+  "folder": "22_GRPO_DeepSeekMath",
+  "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+  "research_date": "2026-12-31",
+  "research_track": "视频时序与证据学习",
+  "status": "奠基方法",
+  "venue": "arXiv 2024／v3；本轮作为GRPO原始方法来源",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv版本与论文，未据此主张已核验特定会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2402.03300",
+    "https://arxiv.org/pdf/2402.03300v3"
+  ],
+  "arxiv_id": "2402.03300",
+  "version": "2402.03300v3",
+  "version_history": "[Submitted on 5 Feb 2024 ( v1 ), last revised 27 Apr 2024 (this version, v3)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2402.03300v3",
+    "file": "DeepSeekMath： Pushing the Limits of Mathematical Reasoning in Open Language Models.pdf",
+    "pages": 30,
+    "bytes": 1844642,
+    "sha256": "6cc20b3c5b8d25b8b53868fc4ec1792c144f07d67bdf7395138efd4422197e7b",
+    "pdf_title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "first_page": "           DeepSeekMath: Pushing the Limits of Mathematical\n                 Reasoning in Open Language Models\n\n\n                     Zhihong Shao1,2∗†, Peiyi Wang1,3∗†, Qihao Zhu1,3∗†, Runxin Xu1, Junxiao Song1\n                        Xiao Bi1, Haowei Zhang1, Mingchuan Zhang1, Y.K. Li1, Y. Wu1, Daya Guo1∗\n\n                                 1DeepSeek-AI, 2Tsinghua University, 3Peking University\n\n                         {zhihongshao,wangpeiyi,zhuqh,guoday}@deepseek.com\n                            https://github.com/deepseek-ai/DeepSeek-Math\n2024                                    Abstract\nApr           Mathematical reasoning poses a significant challenge for language models due to its complex\n27     and structured nature. In this paper, we introduce DeepSeekMath 7B, which continues pre-\n            training DeepSeek-Coder-Base-v1.5 7B with 120B math-related tokens sourced from Common\n           Crawl, together with natural language and code data. DeepSeekMath 7B has achieved an\n           impressive score of 51.7% on the competition-level MATH benchmark without relying on\n            external toolkits and voting techniques, approaching the performance level of Gemini-Ultra\n          and GPT-4. Self-consistency over 64 samples from DeepSeekMath 7B achieves 60.9% on MATH.[cs.CL]\n          The mathematical reasoning capability of DeepSeekMath is attributed to two key factors: First,\n        we harness the significant potential of publicly available web data through a meticulously\n           engineered data selection pipeline. Second, we introduce Group Relative Policy Optimization\n          (GRPO), a variant of Proximal Policy Optimization (PPO), that enhances mathematical reasoning\n              abilities while concurrently optimizing the memory usage of PPO.\narXiv:2402.03300v3\n\n\n\n\n\n           Figure 1  | Top1 accuracy of open-source models on the competition-level MATH benchmark\n          (Hendrycks et al., 2021) without the use of external toolkits and voting techniques.\n\n\n\n           ∗Core contributors.\n                † Work done during internship at DeepSeek-AI."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    8,
+    10,
+    12,
+    13,
+    14,
+    15
+  ],
+  "figure_table_pages": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "DeepSeekMath： Pushing the Limits of Mathematical Reasoning in Open Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "DeepSeekMath： Pushing the Limits of Mathematical Reasoning in Open Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

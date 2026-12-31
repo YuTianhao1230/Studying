@@ -1,0 +1,73 @@
+{
+  "title": "Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks",
+  "venue": "ICLR 2026",
+  "status": "正式会议论文；本地版本见 version_note",
+  "research_date": "2026-12-31",
+  "original_source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/114273bb8d7969c60ab2a97adad609e1-Paper-Conference.pdf",
+  "publication_page": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/114273bb8d7969c60ab2a97adad609e1-Abstract-Conference.html",
+  "version_note": "正式论文集 PDF",
+  "original_pdf": {
+    "file": "Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks.pdf",
+    "pages": 38,
+    "bytes": 2023004,
+    "sha256": "a0ab42dcd565fd2ee1b5dccf8d4ba33470b0518c5a6bec9532c227b85a150afc"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      2,
+      6,
+      7,
+      8
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 419322,
+    "sha256": "854d45da8515cd6094ba2765da467ea6e075b8c4ab93614bd36a03eb666e1234",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "0d8e40cab11ed223afa46ea36218d34abd0f24f9b1c581da185a05b11d19cd33",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      18,
+      38
+    ],
+    "description": "从本目录原文提取完整页面，可能含分界页的参考文献；不是作者另外发布的独立附件。"
+  },
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/114273bb8d7969c60ab2a97adad609e1-Abstract-Conference.html",
+        "http_status": 200
+      },
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/114273bb8d7969c60ab2a97adad609e1-Abstract-Conference.html",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://codepen.io/surjithctly/pen/PJqKzQ",
+      "https://proceedings.iclr.cc/paper_files/paper/2026/file/114273bb8d7969c60ab2a97adad609e1-Supplemental-Conference.zip"
+    ],
+    "results": [
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/114273bb8d7969c60ab2a97adad609e1-Supplemental-Conference.zip",
+        "http_status": 200,
+        "file": "作者补充材料.zip"
+      }
+    ],
+    "boundary": "论文发布页及公开作者附件入口；不声称检索了所有私人材料。OpenReview API 403 时使用正式论文集页补查。"
+  },
+  "author_attachments": [
+    {
+      "file": "作者补充材料.zip",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/114273bb8d7969c60ab2a97adad609e1-Supplemental-Conference.zip",
+      "bytes": 2171964,
+      "sha256": "24d59c37793549fc3ff236b0f595b528d7f0b9a19fdb4ad3c2b91dd51f2fe0c2"
+    }
+  ]
+}

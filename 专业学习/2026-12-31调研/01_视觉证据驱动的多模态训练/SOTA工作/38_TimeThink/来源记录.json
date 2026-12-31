@@ -1,0 +1,69 @@
+{
+  "number": 38,
+  "short_name": "TimeThink",
+  "folder": "38_TimeThink",
+  "title": "TimeThink: Reasoning with Time for Video LLMs",
+  "research_date": "2026-12-31",
+  "research_track": "视频时序与证据学习",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "14 pages",
+    "result": "已核验arXiv与原文；未取得会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2607.05089",
+    "https://arxiv.org/pdf/2607.05089v1"
+  ],
+  "arxiv_id": "2607.05089",
+  "version": "2607.05089v1",
+  "version_history": "[Submitted on 6 Jul 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2607.05089v1",
+    "file": "TimeThink： Reasoning with Time for Video LLMs.pdf",
+    "pages": 26,
+    "bytes": 6542209,
+    "sha256": "709757b332555d005ca7b8d3b09f501bd1ab43f47add157cf872444076078607",
+    "pdf_title": "TimeThink: Reasoning with Time for Video LLMs",
+    "first_page": "               TimeThink: Reasoning with Time for Video LLMs\n\n\n                      Handong Li1,2⋆, Longteng Guo2⋆, Zikang Liu1,2⋆, Dongze Hao3, Yepeng Tang2,\n                                   Zijia Zhao2, Jie Jiang2, Zhiwei Jin3, Chen Chen3, Haonan Lu3, and Jing\n                                                                   Liu1,2⋆⋆\n\n                                       1 School of Artificial Intelligence, University of Chinese Academy of Sciences\n                                                  2 Institute of Automation, Chinese Academy of Sciences\n                                                                3 OPPO AI Center, OPPO Inc.\n2026                            {lihandong2023}@ia.ac.cn, {longteng.guo,jliu}@nlpr.ia.ac.cn\n                               Abstract. Video reasoning requires models to identify and verify tem-\n                                      porally localized evidence within long video sequences. Recent VideoJul                            Large Language Models (Video-LLMs) have shown promising reason-\n6                               ing abilities when aligned with reinforcement learning, yet existing ap-\n                                   proaches typically rely on outcome-based rewards that supervise only\n                                    the final prediction. Such supervision provides limited guidance on how\n                                 models should discover the relevant temporal evidence during interme-\n                                      diate reasoning. In this work, we propose TimeThink, a reinforcement\n                                      learning framework that explicitly guides temporal evidence discovery in\n                                Video-LLMs. Our key idea is to treat temporal clue steps as the funda-[cs.CV]                           mental optimization primitive of video reasoning, where each reasoning\n                                     step references a candidate time interval in the video. We introduce a\n                                      step-wise temporal process reward that provides localized credit assign-\n                              ment for these clues and a joint process–outcome optimization objective\n                                    that balances reasoning fidelity with task correctness. To enable scalable\n                                        training, we construct TimeThink-RFT-20K, a dataset with automati-\n                                         cally derived temporal evidence segments. Extensive experiments across\n                                    video reasoning, temporal grounding, and general video understanding\n                                benchmarks show that TimeThink consistently improves both temporal\n                                        localization and reasoning performance, achieving state-of-the-art results\n                             among open-source video RL models.\n\n                            Keywords: Video-LLMs · Reinforcement Learning · Process Reward\n\n\n                  1  IntroductionarXiv:2607.05089v1\n                         Recent advances in Video Large Language Models (Video-LLMs) [4, 28, 47, 67]\n                         have significantly expanded the frontier of machine video understanding. By in-\n                            tegrating pretrained vision encoders with large language models, these systems\n                            are capable of performing diverse tasks such as video question answering, event\n                             narration, and complex video reasoning [9,30,52,71,72]. However, enabling mod-\n                                 els to reason reliably over long temporal contexts remains a central challenge.\n\n                         ⋆Equal contribution.\n                          ⋆⋆Corresponding author."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    25
+  ],
+  "figure_table_pages": [
+    2,
+    5,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20,
+    21,
+    23,
+    24,
+    26
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "TimeThink： Reasoning with Time for Video LLMs.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "TimeThink： Reasoning with Time for Video LLMs.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

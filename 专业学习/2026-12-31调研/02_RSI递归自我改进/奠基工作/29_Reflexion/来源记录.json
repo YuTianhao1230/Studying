@@ -1,0 +1,94 @@
+{
+  "arxiv_metadata_title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "arxiv_metadata_authors": [
+    "Shinn, Noah",
+    "Cassano, Federico",
+    "Berman, Edward",
+    "Gopinath, Ashwin",
+    "Narasimhan, Karthik",
+    "Yao, Shunyu"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning). For example, Reflexion achieves a 91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis studies using different feedback signals, feedback incorporation methods, and agent types, and provide insights into how they affect performance.",
+  "original_title_note": null,
+  "source_discrepancies": [
+    "所读arXiv版本作者列表与NeurIPS页面不完全一致；分别记录，分析不混作同一最终出版稿。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "语言反思与记忆",
+    "inherited": "episodic memory",
+    "reuse": "后续尝试使用记忆",
+    "independent_test": "多任务和反思／测试消融",
+    "fixed": "模型、反思程序、评价与记忆管理",
+    "assessment": "记忆反思对照，未证明元机制递归增强"
+  },
+  "focus_figure_pages": [
+    4,
+    6,
+    7,
+    8
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 29,
+  "short_name": "Reflexion",
+  "folder": "29_Reflexion",
+  "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "research_date": "2026-12-31",
+  "research_track": "反思记忆与行为改进",
+  "status": "奠基与边界对照",
+  "venue": "NeurIPS 2023（官方已确认）；2303.11366v4，2023-10-10更新",
+  "venue_verification": {
+    "author_claim": "v4 contains a few additional experiments",
+    "result": "已在所列会刊官方页面核对标题与年份；分析仍基于本目录明确版本的arXiv原文，不宣称与正式出版稿逐字相同。",
+    "official_sources": [
+      "https://papers.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html"
+    ]
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2303.11366",
+    "https://arxiv.org/pdf/2303.11366v4",
+    "https://papers.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html"
+  ],
+  "arxiv_id": "2303.11366",
+  "version": "2303.11366v4",
+  "version_history": "[Submitted on 20 Mar 2023 ( v1 ), last revised 10 Oct 2023 (this version, v4)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2303.11366v4",
+    "file": "Reflexion： Language Agents with Verbal Reinforcement Learning.pdf",
+    "pages": 19,
+    "bytes": 591097,
+    "sha256": "6059b6f89fea9959bd3dab553fbb97756a3dfb1b15e3cbab2fbf3ab6664333bd",
+    "pdf_title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "first_page": "                       Reflexion: Language Agents with\n                      Verbal Reinforcement Learning\n\n\n\n\n                               Noah Shinn                         Federico Cassano\n                                    Northeastern University                   Northeastern University\n                           noahshinn024@gmail.com          cassano.f@northeastern.edu\n\n\n                             Edward Berman                     Ashwin Gopinath\n                                   Northeastern University              Massachusetts Institute of Technology2023                         berman.ed@northeastern.edu                agopi@mit.edu\nOct                            Karthik Narasimhan                   Shunyu Yao\n                                        Princeton University                     Princeton University\n                             karthikn@princeton.edu            shunyuy@princeton.edu10\n\n\n                                                 Abstract\n\n\n                             Large language models (LLMs) have been increasingly used to interact with exter-[cs.AI]\n                                nal environments (e.g., games, compilers, APIs) as goal-driven agents. However,\n                                               it remains challenging for these language agents to quickly and efficiently learn\n                           from trial-and-error as traditional reinforcement learning methods require exten-\n                                 sive training samples and expensive model fine-tuning. We propose Reflexion, a\n                              novel framework to reinforce language agents not by updating weights, but in-\n                                stead through linguistic feedback. Concretely, Reflexion agents verbally reflect\n                          on task feedback signals, then maintain their own reflective text in an episodic\n                        memory buffer to induce better decision-making in subsequent trials. Reflexion is\n                                    flexible enough to incorporate various types (scalar values or free-form language)\n                           and sources (external or internally simulated) of feedback signals, and obtains\n                                   significant improvements over a baseline agent across diverse tasks (sequential\n                               decision-making, coding, language reasoning). For example, Reflexion achieves a\n                      91% pass@1 accuracy on the HumanEval coding benchmark, surpassing the previ-\n                             ous state-of-the-art GPT-4 that achieves 80%. We also conduct ablation and analysis\n                                  studies using different feedback signals, feedback incorporation methods, and agent\n                                  types, and provide insights into how they affect performance. We release all code,arXiv:2303.11366v4\n                            demos, and datasets at https://github.com/noahshinn024/reflexion.\n\n\n                1  Introduction\n\n\n                     Recent works such as ReAct [30], SayCan [1], Toolformer [22], HuggingGPT [23], generative\n                      agents [19], and WebGPT [17] have demonstrated the feasibility of autonomous decision-making\n                      agents that are built on top of a large language model (LLM) core. These methods use LLMs to\n                       generate text and ‘actions‘ that can be used in API calls and executed in an environment. Since\n                      they rely on massive models with an enormous number of parameters, such approaches have been\n                     so far limited to using in-context examples as a way of teaching the agents, since more traditional\n                       optimization schemes like reinforcement learning with gradient descent require substantial amounts\n                       of compute and time.\n\n\n\n                            Preprint. Under review."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    7,
+    8,
+    9
+  ],
+  "figure_table_pages": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    17
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Reflexion： Language Agents with Verbal Reinforcement Learning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Reflexion： Language Agents with Verbal Reinforcement Learning.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

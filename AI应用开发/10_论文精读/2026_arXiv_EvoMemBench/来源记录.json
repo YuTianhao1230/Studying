@@ -1,0 +1,80 @@
+{
+  "title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
+  "arxiv_metadata_title": "EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective",
+  "status": "arXiv 2026 v4",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2605.18421",
+  "version": "v4",
+  "version_history": "Submission history From: Yuyao Wang [ view email ] [v1] Mon, 18 May 2026 13:54:38 UTC (571 KB) [v2] Mon, 15 Jun 2026 07:27:08 UTC (566 KB) [v3] Fri, 30 Oct 2026 08:21:19 UTC (575 KB) [v4] Tue, 29 Dec 2026 12:58:00 UTC (1,515 KB)",
+  "authors": [
+    "Wang, Yuyao",
+    "Zhang, Zhongjian",
+    "Chi, Mo",
+    "Yu, Kaichi",
+    "Li, Yuhan",
+    "Peng, Miao",
+    "Tong, Bing",
+    "Zhang, Chen",
+    "Zhou, Yan",
+    "Li, Jia"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2605.18421",
+    "https://arxiv.org/pdf/2605.18421v4"
+  ],
+  "download_url": "https://arxiv.org/pdf/2605.18421",
+  "original_pdf": {
+    "file": "EvoMemBench： Benchmarking Agent Memory from a Self-Evolving Perspective.pdf",
+    "pages": 34,
+    "bytes": 1882434,
+    "sha256": "252803291c75392c21fa729541f1830632d4928dd6218eacb4a5a14e82ef26aa"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "body_pages": 4,
+    "pages": 10,
+    "bytes": 930093,
+    "sha256": "79c3747c912bacd596c3aea286415f81ca09f798f883b715fa4a9f137092b6a4",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "d32fd8d49edc89e166aded4ed6764e4371b0b1609044eae571c38bdceef10c86",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      14,
+      34
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://github.com/DSAIL-Memory/EvoMemBench"
+  ],
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2605.18421",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://github.com/DSAIL-Memory/EvoMemBench",
+      "https://github.com/DSAIL-Memory/EvoMemBench.",
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

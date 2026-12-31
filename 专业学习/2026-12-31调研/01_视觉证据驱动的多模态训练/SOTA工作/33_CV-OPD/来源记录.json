@@ -1,0 +1,63 @@
+{
+  "number": 33,
+  "short_name": "CV-OPD",
+  "folder": "33_CV-OPD",
+  "title": "CV-OPD: Contrastive Vision On-policy Distillation",
+  "research_date": "2026-12-31",
+  "research_track": "细粒度感知与对象绑定",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "16 pages, 7 figures, contrastive learning for on-policy distillation of VLMs. Computer Vision. Post-training. VLM. LLM",
+    "result": "已核验arXiv与原文；未取得特定会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2610.13264",
+    "https://arxiv.org/pdf/2610.13264v1"
+  ],
+  "arxiv_id": "2610.13264",
+  "version": "2610.13264v1",
+  "version_history": "[Submitted on 9 Oct 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2610.13264v1",
+    "file": "CV-OPD： Contrastive Vision On-policy Distillation.pdf",
+    "pages": 16,
+    "bytes": 4275630,
+    "sha256": "bbe3f9ccc0040f196699626aefa6dce608d73ef23b612e31af36b0766a0d28de",
+    "pdf_title": "CV-OPD: Contrastive Vision On-policy Distillation",
+    "first_page": "        CV-OPD: CONTRASTIVE VISION ON-POLICY DISTIL-\n         LATION\n\n\n                 Haowei Wang1,2∗Hao Lin1∗Qi Zhu2  Jiayi Ji1  Deyi Ji2  Liujuan Cao1  Rongrong Ji1\n\n                    1Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of\n                                             Education of China, Xiamen University\n                                               2Moxin Technology\n\n                                   {ishaowei.wang}@gmail.com\n2026                                  ABSTRACT\n\n                           On-policy distillation (OPD) reveals versatility and convenience during VLM post-Oct                           training, providing dense supervision for student from teacher. However, we ob-\n                            served an anomaly that the distilled VLM could still answer the questions accu-9\n                                rately even when the related visual regions were masked or replaced with noise.\n                           Building on this observation, our quantitative and qualitative experiments demon-\n                                 strate that OPD, which uses the answer as a hint, has failed to teach students to\n                           genuinely seek out and rely on visual evidence. Our theoretical analysis suggests\n                                that this failure arises from a shortcut enabled by the lack of visual constraints dur-\n                            ing distillation. To address the issue, we introduce Contrastive Vision On-policy[cs.CV]                           Distillation (CV-OPD), which compares teacher distributions induced by positive\n                         and negative crops while conditioning on the same student prefix and augments\n                            optimization with a margin-based contrastive constraint, which is modulated with\n                            discrepancy gating across token and sample level.  Specifically, CV-OPD first\n                             introduces a negative teacher unrelated to the answer and designs a Contrastive\n                          Divergence Loss (CDL) that constrains the feature distribution of student by con-\n                                trasting the positive and negative teachers, correcting how the student exploits\n                              visual regions. The CV-OPD introduces a Discrepancy Aware Gate (DAG) that\n                            uses token-level and sample-level discrepancies to select visually relevant tokens\n                               for optimization, directing the student’s attention toward visual content. Extensive\n                           experiments across a broad range of fine-grained visual benchmarks demonstrate\n                                that CV-OPD substantially alleviates shortcut and consistently improves the visual\n                            reasoning capabilities of existing VLMs.\n\n\n                               Code:   https://github.com/HaoLin3419/Contrastive-Vision-OPD\n                                      Project:   https://haolin3419.github.io/Contrastive-Vision-OPDarXiv:2610.13264v1\n\n\n              1  INTRODUCTION\n\n                    In recent LLM post-training, on-policy distillation (OPD) (Agarwal et al., 2024) has gained increas-\n                    ing attention as a means of addressing the lack of token-level supervision in reinforcement learn-\n                    ing (Shao et al., 2024). By training the student to match the teacher’s output distribution over its\n               own on-policy generations, OPD effectively transfers the teacher’s capabilities while alleviating the\n                      distribution mismatch between training and inference. A common practice is to equip the teacher\n                   with privileged information (Liu et al., 2026; Yuan et al., 2026), enabling it to identify and correct\n                      errors in the student’s responses. These properties make OPD particularly well suited to handling\n                     the challenging samples encountered in Vision Language Model (VLM) post-training (Yuan et al.,\n                  2026; Sun et al., 2026).\n\n                      ∗These authors contributed equally to this work."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    13,
+    15,
+    16
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "CV-OPD： Contrastive Vision On-policy Distillation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "CV-OPD： Contrastive Vision On-policy Distillation.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

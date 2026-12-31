@@ -1,0 +1,74 @@
+{
+  "title": "RAGAS: Automated Evaluation of Retrieval Augmented Generation",
+  "arxiv_metadata_title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+  "status": "EACL 2024 System Demonstrations；本地 arXiv v2",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2309.15217",
+  "version": "v2",
+  "version_history": "Submission history From: Luis Espinosa-Anke [ view email ] [v1] Tue, 26 Sep 2023 19:23:54 UTC (7,261 KB) [v2] Mon, 28 Apr 2025 05:09:12 UTC (7,261 KB)",
+  "authors": [
+    "Es, Shahul",
+    "James, Jithin",
+    "Espinosa-Anke, Luis",
+    "Schockaert, Steven"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2309.15217",
+    "https://arxiv.org/pdf/2309.15217v2"
+  ],
+  "download_url": "https://arxiv.org/pdf/2309.15217",
+  "original_pdf": {
+    "file": "RAGAS： Automated Evaluation of Retrieval Augmented Generation.pdf",
+    "pages": 8,
+    "bytes": 231984,
+    "sha256": "6c24762a3f277fd120ed1adf34b01420ecf92f18ff6d1b5435fa0a09cb804ecb"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      3,
+      4,
+      5,
+      8
+    ],
+    "body_pages": 3,
+    "pages": 7,
+    "bytes": 231509,
+    "sha256": "67382fcca42ff54e0b19700692637d627295e5492f34bd8a7952b0c1eb690399",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "de6f5f4e288c5c808d74c34277f04041bada21767790b3125fccbd7232e79c93",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      7,
+      8
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://github.com/explodinggradients/ragas",
+    "https://github.com/jerryjliu/llama_index",
+    "https://github.com/langchain-ai/langchain",
+    "https://platform.openai.com"
+  ],
+  "experiments_reproduced_locally": false,
+  "publication_page": "https://aclanthology.org/2024.eacl-demo.16/",
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

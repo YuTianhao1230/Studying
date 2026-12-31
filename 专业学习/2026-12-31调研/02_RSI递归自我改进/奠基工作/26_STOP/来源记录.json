@@ -1,0 +1,121 @@
+{
+  "arxiv_metadata_title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+  "arxiv_metadata_authors": [
+    "Zelikman, Eric",
+    "Lorch, Eliana",
+    "Mackey, Lester",
+    "Kalai, Adam Tauman"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Several recent advances in AI systems solve problems by providing a \"scaffolding\" program that structures multiple calls to language models (LMs) to generate better outputs. A scaffolding program is written in a programming language such as Python. In this work, we use a language-model-infused scaffolding program to improve itself. We start with a seed \"improver\" that improves an input program according to a given utility function by querying an LM several times and returning the best solution. We then run this seed improver to improve itself. Across a small set of downstream tasks, the resulting improved improver generates programs with significantly better performance than its seed improver. A variety of self-improvement strategies are proposed by the language model, including beam search, genetic algorithms, and simulated annealing. Since the language models themselves are not altered, this is not full recursive self-improvement. Nonetheless, it demonstrates that a modern language model, GPT-4 in our experiments, is capable of writing code that can call itself to improve itself. We consider concerns around the development of self-improving technologies and evaluate the frequency with which the generated code bypasses a sandbox.",
+  "original_title_note": null,
+  "source_discrepancies": [],
+  "recursive_improvement_evidence": {
+    "editable": "improver搜索与候选选择程序",
+    "inherited": "后继improver源码",
+    "reuse": "下一轮直接用后继改善自身",
+    "independent_test": "50个独立LPN实例与5个新任务",
+    "fixed": "黑盒LM、meta-utility、任务和预算",
+    "assessment": "程序递归和迁移证据明确，长期复利未证实"
+  },
+  "focus_figure_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    8,
+    9
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 26,
+  "short_name": "STOP",
+  "folder": "26_STOP",
+  "title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+  "research_date": "2026-12-31",
+  "research_track": "改进程序递归优化",
+  "status": "奠基与边界对照",
+  "venue": "COLM 2024 Spotlight（官方录用列表已确认）；2310.02304v3，2024-08-16更新",
+  "venue_verification": {
+    "author_claim": "Published as a conference paper at COLM 2024",
+    "result": "已在所列会刊官方页面核对标题与年份；分析仍基于本目录明确版本的arXiv原文，不宣称与正式出版稿逐字相同。",
+    "official_sources": [
+      "https://colmweb.org/2024/AcceptedPapers.html",
+      "https://openreview.net/forum?id=46Zgqo4QIU"
+    ]
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2310.02304",
+    "https://arxiv.org/pdf/2310.02304v3",
+    "https://colmweb.org/2024/AcceptedPapers.html",
+    "https://openreview.net/forum?id=46Zgqo4QIU"
+  ],
+  "arxiv_id": "2310.02304",
+  "version": "2310.02304v3",
+  "version_history": "[Submitted on 3 Oct 2023 ( v1 ), last revised 16 Aug 2024 (this version, v3)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2310.02304v3",
+    "file": "Self-Taught Optimizer (STOP)： Recursively Self-Improving Code Generation.pdf",
+    "pages": 46,
+    "bytes": 966894,
+    "sha256": "f1eb66d65763d84367fd380625cf86d66b5dd8e319c46259e7d0aabba9b608e2",
+    "pdf_title": "Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation",
+    "first_page": "                    Published as a conference paper at COLM 2024\n\n\n\n             Self-Taught Optimizer (STOP): Recursively Self-Improving\n           Code Generation\n\n\n                       Eric Zelikman           Eliana Lorch      Lester Mackey       Adam Kalai\n                      Stanford University*                        Microsoft Research     OpenAI*\n\n\n                                                Abstract\n\n                             Several recent advances in AI systems solve problems by providing a “scaf-\n                             folding” program that structures multiple calls to language models (LMs) to\n                             generate better outputs. A scaffolding program is written in a programming2024                     language such as Python. In this work, we use a language-model-infused\n                               scaffolding program to improve itself. We start with a seed “improver” that\n                          improves an input program according to a given utility function by query-\n                            ing an LM several times and returning the best solution. We then run thisAug\n                           seed improver to improve itself. Across a small set of downstream tasks, the\n16                     performanceresulting improvedthan itsimproverseed improver.generatesA varietyprogramsof self-improvementwith significantly strate-better\n                               gies are proposed by the language model, including beam search, genetic al-\n                             gorithms, and simulated annealing. Since the language models themselves\n                             are not altered, this is not full recursive self-improvement. Nonetheless, it\n                          demonstrates that a modern language model, GPT-4 in our experiments,\n                                     is capable of writing code that can call itself to improve itself. We con-[cs.CL]                         sider concerns around the development of self-improving technologies and\n                             evaluate the frequency with which the generated code bypasses a sandbox.\n\n\n\n                1  Introduction\n\n            A language model (LM) can be queried to optimize virtually any objective describable in\n                     natural language. However, a program that makes multiple, structured calls to an LM can\n                     often produce outputs with higher objective values (Yao et al., 2022; 2023; Zelikman et al.,\n                     2023; Chen et al., 2022b). We refer to these as “scaffolding” programs, typically written\n                    (by humans) in a programming language such as Python. Our key observation is that, for\n                 any distribution over optimization problems and any fixed LM, designing a scaffolding\n                  program is itself an optimization problem.\n\n                     In this work, we introduce the Self-Taught Optimizer (STOP), a method in which code that\n                      applies an LM to improve arbitrary solutions is applied recursively to improve itself withinarXiv:2310.02304v3              a defined scope. Our approach begins with a seed ‘improver’ scaffolding program that\n                    uses the LM to improve a solution to some downstream task. As the system iterates, the\n            LM refines this improver. We quantify the performance of our self-optimizing framework\n                   with downstream algorithmic tasks, observing improvements when the LM applies its\n                    self-improvement strategies over increasing iterations. Thus, STOP shows how LMs can act\n                     as their own meta-optimizers. We also investigate the kinds of self-improvement strategies\n                      ∗Work done while at Microsoft Research New England\n\n\n\n\n                                                                                       ?\n\n\n\n                                         Genetic      Decomposing and    Multi-Armed    Vary Temperature Simulated-annealing  Beam Search /\n                                        Algorithm       Improving Parts    Prompt Bandit        to Explore        Based Search       Tree Search\n                    Figure 1: Example self-improvement strategies proposed and implemented by GPT-4.\n                  Each strategy is used as scaffolding to revise arbitrary code, including the scaffolding itself.\n\n\n                                                           1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ],
+  "figure_table_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Self-Taught Optimizer (STOP)： Recursively Self-Improving Code Generation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Self-Taught Optimizer (STOP)： Recursively Self-Improving Code Generation.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

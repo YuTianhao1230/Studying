@@ -1,0 +1,78 @@
+{
+  "number": 44,
+  "short_name": "StreamDuo",
+  "folder": "44_StreamDuo",
+  "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+  "research_date": "2026-12-31",
+  "research_track": "视频时序与证据学习",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "31 pages, including appendix. Project page: this https URL Code: this https URL",
+    "result": "已核验arXiv与原文；未取得会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.26075",
+    "https://arxiv.org/pdf/2612.26075v1"
+  ],
+  "arxiv_id": "2612.26075",
+  "version": "2612.26075v1",
+  "version_history": "[Submitted on 16 Dec 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.26075v1",
+    "file": "Harmonizing Past and Present： Streaming Video Understanding via Complementary On-Policy Self-Distillation.pdf",
+    "pages": 31,
+    "bytes": 30131348,
+    "sha256": "879f429766c02a2317328cac4f42f79c779fed835057642f05fb31a722955fa8",
+    "pdf_title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "first_page": "                                        Visual                                                   PREPRINT\n                                     Computing Lab                                      December 2026\n\n    Harmonizing Past and Present: Streaming\n    Video Understanding via Complementary\n    On-Policy Self-Distillation\n\n        Junwei Chen1,2†        Jinrui Zhang1,2†        Zhiyuan Qi1,2         Lei Zhang1,2⋆\n\n\n            1 The Hong Kong Polytechnic University  2 OPPO Research Institute\n           † Equal contribution   ⋆Corresponding author: cslzhang@comp.polyu.edu.hk\n\n        Project Page      § GitHub           4B Model           8B Model      õ Dataset\n2026       ABSTRACT Streaming video understanding (SVU) requires multimodal large language models\n          (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget.\n            While most methods rely on compressing and retrieving historical information, a simple baselineDec         using only recent frames can match these complex memory systems, questioning the effectiveness\n              of historical memory. We revisit this issue and uncover an intrinsic conflict between past and\n              present: retaining visual history improves long-term recall but interferes with real-time perception.16\n           Through systematic analysis, we find that compact clip captions effectively distill past event\n             semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for\n             present perception. Such complementary input representations naturally provide two orthogonal\n             sources of privileged information for self-improvement. To harmonize past and present, we\n             introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video\n             understanding. Specifically, StreamDuo constructs two views of privileged information: a History[cs.CV]\n             teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher\n             conditioned on recent frames for focused present perception. We then distill their specialized\n            guidance into a unified student via evidence-based routing.  Experiments demonstrate that\n           StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory\n            models, and online video agents on OVO-Bench and StreamingBench.\n\n           KEYWORDS Streaming Video Understanding, Self-Improvement, On-Policy Self-Distillation\n\n\n         1 Introduction\n\n        Advances in multimodal large language models (MLLMs) [2, 27, 33] have substantially expanded\n         the scope of video understanding [44, 47, 65]. With large-scale pretraining and instruction tuning,\n          recent models can track temporal events and reason over long videos [3, 4, 13, 26]. This progress\n         enables real-time applications such as driving assistance, live commentary, and interactive visualarXiv:2612.26075v1\n          assistants [7, 8, 23]. Unlike offline video analysis, these tasks require streaming video understanding\n         (SVU), where a model must respond on the fly to incoming frames and maintain both real-time\n         perception and historical recall [7, 30, 32, 41].\n\n          The key challenge of SVU is the mismatch between unbounded input and finite processing\n         resources. Retaining every incoming frame continuously adds visual tokens to the context,\n         enlarging the key-value (KV) cache and increasing both memory and attention costs [24, 56].\n         Consequently, a fixed-budget system cannot preserve all historical frames for future questions.\n          Existing methods address this constraint through visual compression [10, 59], persistent memory\n          structures [23, 61, 63], and historical KV-cache management [37, 38, 58, 64]. By selecting, merging,\n         or retrieving past representations, these approaches extend accessible history without incurring\n         the cost of full-stream processing.\n\n           However, the effectiveness of such historical memory was recently questioned. SimpleStream\n\n\n\n\n            Visual Computing Lab · The Hong Kong Polytechnic University                                   1 / 31"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    17,
+    19
+  ],
+  "figure_table_pages": [
+    2,
+    5,
+    7,
+    8,
+    9,
+    10,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Harmonizing Past and Present： Streaming Video Understanding via Complementary On-Policy Self-Distillation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Harmonizing Past and Present： Streaming Video Understanding via Complementary On-Policy Self-Distillation.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

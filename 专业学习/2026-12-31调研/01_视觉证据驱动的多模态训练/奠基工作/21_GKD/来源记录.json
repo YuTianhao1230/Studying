@@ -1,0 +1,65 @@
+{
+  "number": 21,
+  "short_name": "GKD",
+  "folder": "21_GKD",
+  "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+  "research_date": "2026-12-31",
+  "research_track": "可靠教师与在线蒸馏",
+  "status": "奠基方法",
+  "venue": "arXiv 2023／v3 2024；作者声明 ICLR 2024，官方页面本轮未复核",
+  "venue_verification": {
+    "author_claim": "Accepted at ICLR 2024. First two authors contributed equally",
+    "result": "已核验arXiv版本与论文；ICLR 2024为作者声明，未取得官方录用页匹配记录。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2306.13649",
+    "https://arxiv.org/pdf/2306.13649v3"
+  ],
+  "arxiv_id": "2306.13649",
+  "version": "2306.13649v3",
+  "version_history": "[Submitted on 23 Jun 2023 ( v1 ), last revised 17 Jan 2024 (this version, v3)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2306.13649v3",
+    "file": "On-Policy Distillation of Language Models： Learning from Self-Generated Mistakes.pdf",
+    "pages": 18,
+    "bytes": 895556,
+    "sha256": "a81c71fa0cd15506642092790d854347f030c29ee1d6aa643b55aa51348e6869",
+    "pdf_title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+    "first_page": "                      Published as a conference paper at ICLR 2024\n\n\n          ON-POLICY DISTILLATION OF LANGUAGE MODELS:\n          LEARNING FROM SELF-GENERATED MISTAKES\n\n\n                     Rishabh Agarwal12∗              Nino Vieillard1∗               Yongchao Zhou13\n\n                        Piotr Stanczyk1†        Sabela Ramos1†       Matthieu Geist1        Olivier Bachem1\n\n                               1Google DeepMind     2Mila     3University of Toronto\n\n\n                                       ABSTRACT\n2024                     Knowledge distillation (KD) is widely used for compressing a teacher model to\n                               reduce its inference cost and memory footprint, by training a smaller student model.\n                           However, current KD methods for auto-regressive sequence models suffer fromJan                                  distribution mismatch between output sequences seen during training and those\n17                        generatedGeneralizedbyKnowledgethe studentDistillationduring inference.(GKD). InsteadTo addressof solelythis relyingissue, weon aintroducefixed set\n                                 of output sequences, GKD trains the student on its self-generated output sequences\n                           by leveraging feedback from the teacher on such sequences. Unlike supervised KD\n                              approaches, GKD also offers the flexibility to employ alternative loss functions\n                            between the student and teacher, which may be useful when the student lacks the\n                                 expressivity to mimic the teacher’s distribution. Furthermore, GKD facilitates the\n                             seamless integration of distillation with RL fine-tuning of language models. We[cs.LG]\n                               demonstrate the efficacy of GKD for distilling auto-regressive T5 language models\n                                  for task-specific distillation on summarization, translation, and reasoning tasks,\n                            and task-agnostic distillation for instruction tuning.\n\n\n                1  INTRODUCTION\n\n                                             Supervised Fine-Tuning         Supervised KD       SeqKD       GKD (On-policy)\n                      XSum (Summarization)        WMT (Translation)        GSM8K (Reasoning w/ CoT)\n                                               T5-XL (Teacher)                                                                                          30                           22                                                                 28.0                            +111%                 +70%                  +90%\n                                                                                          25                                                                 27.5                           20                                               (BLEU)                                                                   (ROUGE-2)                                                                                                                                                                                                               Calculator)20                                                                 27.0                           18\n                                                                                  (w/15                                                                 26.5\n                           16\n                                                                                          10arXiv:2306.13649v3                                                          26.0                           14                                                                                      Performance                                                                                           5                                                                                  Performance                                   25.5                                                                   Accuracy\n                                T5-Small    T5-Base    T5-Large     T5-Small    T5-Base    T5-Large     T5-Small    T5-Base    T5-Large\n                                (77M)     (250M)     (800M)       (77M)     (250M)     (800M)       (77M)     (250M)     (800M)\n                               Student (params)              Student (params)              Student (params)\n\n                        Figure 1: Comparing GKD with KD approaches across different student model sizes. We use the T5\n                       models (Raffel et al., 2020) trained with supervised FT as students. We use supervised FT T5-XL (∼3B params)\n                          as the teacher, whose performance is indicated by the horizontal line. Supervised KD and FT use ground-truth\n                          output sequences for training while SeqKD trains on output sequences generated by the teacher. On-policy GKD\n                             trains on output sequences sampled from the student. For GKD, we use JSD (0.1) on WMT and forward KL on\n                          other tasks. For evaluation, we use greedy sampling for XSum and GSM8K and beam search for WMT.\n\n                       Auto-regressive sequence models, such as language models (LMs), have shown impressive capabilities\n                          in numerous tasks, where the key to this success is often scaling the amount of training data as well as\n\n                           ∗denotes equal contribution. †denotes infrastructure contribution. Correspondence to Rishabh Agarwal\n                  <rishabhagarwal@google.com> and Nino Vieillard <vieillard@google.com>.\n\n\n                                                           1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "figure_table_pages": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "On-Policy Distillation of Language Models： Learning from Self-Generated Mistakes.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "On-Policy Distillation of Language Models： Learning from Self-Generated Mistakes.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

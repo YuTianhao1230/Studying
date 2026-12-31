@@ -1,0 +1,101 @@
+{
+  "arxiv_metadata_title": "SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification",
+  "arxiv_metadata_authors": [
+    "Wu, Xuening",
+    "Yin, Shenqin",
+    "Kang, Yanlan",
+    "Zhang, Xinhang",
+    "Xu, Qianya",
+    "Chen, Zeping",
+    "Zhang, Wenqiang"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Recursive self-modification is increasingly central in AutoML, neural architecture search, and adaptive optimization, yet no existing framework ensures that such changes are made safely. Godel machines offer a principled safeguard by requiring formal proofs of improvement before rewriting code; however, such proofs are unattainable in stochastic, high-dimensional settings. We introduce the Statistical Godel Machine (SGM), the first statistical safety layer for recursive edits. SGM replaces proof-based requirements with statistical confidence tests (e-values, Hoeffding bounds), admitting a modification only when superiority is certified at a chosen confidence level, while allocating a global error budget to bound cumulative risk across this http URL also propose Confirm-Triggered Harmonic Spending (CTHS), which indexes spending by confirmation events rather than rounds, concentrating the error budget on promising edits while preserving familywise this http URL across supervised learning, reinforcement learning, and black-box optimization validate this role: SGM certifies genuine gains on CIFAR-100, rejects spurious improvement on ImageNet-100, and demonstrates robustness on RL and optimization this http URL , these results position SGM as foundational infrastructure for continual, risk-aware self-modification in learning this http URL is available at: this https URL .",
+  "original_title_note": "arXiv元数据标题与摘要不同于下载的v2 PDF；本轮完全按PDF方法与实验整理，并保留元数据以追溯差异。",
+  "source_discrepancies": [
+    "arXiv元数据标题与摘要和当前PDF不同；原文标题为Statistical Gödel Machines: From Formal Proofs to Risk-Controlled Self-Improvement。分析完全依据所下载PDF。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "候选checkpoint／训练程序／任务代码",
+    "inherited": "通过证书的真实状态",
+    "reuse": "下一轮从提交状态继续",
+    "independent_test": "2次学习确认及独立审计；无元改进有效性测试",
+    "fixed": "评价器、证书、确认数据与风险账本",
+    "assessment": "可靠采纳组件与状态继承证据，非自改元机制"
+  },
+  "focus_figure_pages": [
+    2,
+    4,
+    7,
+    8,
+    11,
+    12
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 54,
+  "short_name": "SGM",
+  "folder": "54_SGM",
+  "title": "Statistical Gödel Machines: From Formal Proofs to Risk-Controlled Self-Improvement",
+  "research_date": "2026-12-31",
+  "research_track": "递归改进的统计证据",
+  "status": "前沿候选",
+  "venue": "arXiv前沿候选；2510.10232v2，2026-09-17更新；以PDF内容为准",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2510.10232",
+    "https://arxiv.org/pdf/2510.10232v2"
+  ],
+  "arxiv_id": "2510.10232",
+  "version": "2510.10232v2",
+  "version_history": "[Submitted on 11 Oct 2025 ( v1 ), last revised 17 Sep 2026 (this version, v2)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2510.10232v2",
+    "file": "Statistical Gödel Machines： From Formal Proofs to Risk-Controlled Self-Improvement.pdf",
+    "pages": 25,
+    "bytes": 828202,
+    "sha256": "ad17c77e8f5f8e090436f837b47d493fa390d9d4927f6d0406f7acaeff212ca7",
+    "pdf_title": "Statistical Gödel Machines: From Formal Proofs to Risk-Controlled Self-Improvement",
+    "first_page": "                   STATISTICAL GÖDEL MACHINES:\n          FROM FORMAL PROOFS TO RISK-CONTROLLED\n                     SELF-IMPROVEMENT\n\n                                     Xuening Wu1, Shenqin Yin1, Yanlan Kang1,\n                            Xinhang Zhang1, Qianya Xu3, Zeping Chen2, Wenqiang Zhang1\n                                                  1Fudan University\n                                                         2Tongji University\n                                                  3University of California, San Diego\n\n\n                                     ABSTRACT2026\n                        Gödel machines formulate self-improvement through program modifications jus-\n                                  tified by formal proofs of increased utility. Obtaining these proofs is difficult in\n                             learning systems evaluated through noisy empirical observations. We introduceSep\n                                 Statistical Gödel Machines (SGM), a framework that replaces the per-update for-\n17                    mal proof requirement with a statistical improvement certificate for a specified                             evaluation objective. SGM separates adaptive proposal generation from confirma-\n                               tion and permits a modification only when its evidence satisfies a trajectory-level\n                               risk allocation. Under conditionally valid confirmation tests and a predictable,\n                       summable error budget, the probability of ever accepting a non-improving update\n                                     is bounded by a user-specified level. For a fixed utility and faithful state transitions,\n                                  this also gives a high-probability non-decreasing incumbent-utility sequence, with-[cs.LG]                        out guaranteeing that improvements will be found. The framework uses established\n                                   statistical tools and makes explicit the assumptions and weaker guarantees of this\n                                alternative to formal proof search. Controlled numerical and synthetic experiments\n                             quantify erroneous commitments, retained improvements, and verification cost. A\n                            post-hoc decomposition distinguishes reductions in zero-effect commitments from\n                            reductions in strictly harmful commitments. A two-attempt ImageNet-100 run\n                           demonstrates a certified checkpoint commitment followed by a rejected candidate\n                              trained from the adopted state. This short finite-pool demonstration establishes\n                            executable adoption, not long-horizon error calibration; historical learning trajec-\n                                tories remain exploratory. SGM provides a practical protocol for evidence-based\n                            self-improvement, while exposing the trade-off between erroneous commitments,\n                          missed improvements, and verification cost.\n\n\n              1  INTRODUCTIONarXiv:2510.10232v2         A self-improving system must decide not only which modification to propose, but also when the\n                     available evidence justifies adopting it. The Gödel machine gives a principled answer: execute a\n                     self-modification when a formal proof establishes its usefulness relative to continuing the current\n                     process, including its proof search (Schmidhuber, 2003). This formulation accommodates uncertainty\n                   through probabilistic models. Its practical difficulty is obtaining the required model and proof for\n                   changes to complex learning systems, not an incompatibility between formal reasoning and stochastic\n                   environments.\n\n           SGM studies a statistical relaxation of this proof obligation. A candidate is evaluated against the\n                  incumbent on a specified objective, and acceptance requires a statistical certificate. The certificate\n                       tolerates a controlled probability of error and is conditional on a sampling model. It does not establish\n                    the original machine’s full future-utility comparison or global optimality. This weaker claim is\n                     deliberately chosen to make evidence-based adoption executable in empirical settings.\n\n                  Consider an automated learning loop that proposes a lower learning rate, trains a branch from the\n                     current checkpoint, and observes higher development accuracy. The adoption decision concerns the\n                      resulting frozen candidate: fresh confirmation must justify installing it before subsequent proposals\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    24
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Statistical Gödel Machines： From Formal Proofs to Risk-Controlled Self-Improvement.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Statistical Gödel Machines： From Formal Proofs to Risk-Controlled Self-Improvement.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

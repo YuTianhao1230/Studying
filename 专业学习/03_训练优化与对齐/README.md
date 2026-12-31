@@ -12,4 +12,4 @@
 | [超参数微调](<超参数微调/README.md>) | 学习率、batch、warmup、optimizer、weight decay、gradient clipping、PEFT、Adapter 和 LoRA 参数。 |
 | [训练框架与并行](<训练框架与并行/README.md>) | DeepSpeed、ZeRO、FSDP、Megatron-LM、verl、JAX/XLA、混合精度与通信排查。 |
 | [训练稳定性](<训练稳定性/README.md>) | Loss 异常、收敛排查、梯度爆炸和梯度消失等训练故障。 |
-| [后训练与对齐](<后训练与对齐/README.md>) | SFT、RFT、RLHF、DPO、PPO、GRPO、DAPO、Dr. GRPO、GSPO、RLVR与蒸馏。 |
+| [后训练与对齐](<后训练与对齐/README.md>) | SFT、RFT、STaR、RLHF、DPO、PPO、GRPO、DAPO、Dr. GRPO、GSPO、RLVR与蒸馏。 |

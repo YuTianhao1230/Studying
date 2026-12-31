@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1040" viewBox="0 0 1480 1040">
+<title>实业、工程与科学：人物与事业关系</title>
+<desc>五行分别表示人物与具体机构、工程或研究的关系，不表示人物彼此的私人关系。</desc>
+<rect width="1480" height="1040" fill="#f7f5ee"/>
+<text x="55" y="44" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="34" fill="#243640">实业、工程与科学：人物与事业关系</text>
+<text x="55" y="99" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="21" fill="#66777d">跨清末、民国与中华人民共和国；每行只表达人物与具体事业的联系。</text>
+<text x="55" y="139" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#66777d">箭头为标注的创办、主持或研究关系；并列位置没有师承、亲属和私人交往含义。</text>
+<rect x="55" y="218" width="290" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="78" y="234" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="29" fill="#243640">詹天佑</text>
+<text x="78" y="282" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1861—1919；清末民初</text>
+<line x1="345" y1="272" x2="582" y2="272" stroke="#28766f" stroke-width="3"/>
+<path d="M582,272 l-13,-7 v14 z" fill="#28766f"/>
+<text x="363" y="233" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#28766f">主持工程</text>
+<rect x="585" y="218" width="440" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="606" y="238" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="25" fill="#243640">京张铁路</text>
+<text x="606" y="286" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1905—1909年建设</text>
+<text x="1060" y="255" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="21" fill="#66777d">山地勘测、线路与施工组织</text>
+<rect x="55" y="363" width="290" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="78" y="379" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="29" fill="#243640">张謇</text>
+<text x="78" y="427" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1853—1926；清末民国</text>
+<line x1="345" y1="417" x2="582" y2="417" stroke="#28766f" stroke-width="3"/>
+<path d="M582,417 l-13,-7 v14 z" fill="#28766f"/>
+<text x="363" y="378" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#28766f">创办</text>
+<rect x="585" y="363" width="440" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="606" y="383" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="25" fill="#243640">大生纱厂、南通博物苑</text>
+<text x="606" y="431" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1899年投产；1905年建苑</text>
+<text x="1060" y="400" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="21" fill="#66777d">企业与教育、公共事业相联系</text>
+<rect x="55" y="508" width="290" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="78" y="524" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="29" fill="#243640">侯德榜</text>
+<text x="78" y="572" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1890—1974</text>
+<line x1="345" y1="562" x2="582" y2="562" stroke="#28766f" stroke-width="3"/>
+<path d="M582,562 l-13,-7 v14 z" fill="#28766f"/>
+<text x="363" y="523" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#28766f">参与建设、研究</text>
+<rect x="585" y="508" width="440" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="606" y="528" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="25" fill="#243640">永利化工、联合制碱</text>
+<text x="606" y="576" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1932年公开纯碱制造知识</text>
+<text x="1060" y="545" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="21" fill="#66777d">实验工艺与工业生产分阶段</text>
+<rect x="55" y="653" width="290" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="78" y="669" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="29" fill="#243640">钱学森</text>
+<text x="78" y="717" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1911—2009</text>
+<line x1="345" y1="707" x2="582" y2="707" stroke="#28766f" stroke-width="3"/>
+<path d="M582,707 l-13,-7 v14 z" fill="#28766f"/>
+<text x="363" y="668" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#28766f">所长、技术组织</text>
+<rect x="585" y="653" width="440" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="606" y="673" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="25" fill="#243640">力学研究所、导弹科研</text>
+<text x="606" y="721" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1955年回国；1956年建所</text>
+<text x="1060" y="690" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="21" fill="#66777d">总体技术与团队协作</text>
+<rect x="55" y="798" width="290" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="78" y="814" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="29" fill="#243640">屠呦呦</text>
+<text x="78" y="862" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1930年生</text>
+<line x1="345" y1="852" x2="582" y2="852" stroke="#28766f" stroke-width="3"/>
+<path d="M582,852 l-13,-7 v14 z" fill="#28766f"/>
+<text x="363" y="813" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#28766f">研究、团队组织</text>
+<rect x="585" y="798" width="440" height="107" rx="10" fill="white" stroke="#9eaaa9" stroke-width="2"/>
+<text x="606" y="818" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="25" fill="#243640">中药研究所、青蒿素研究</text>
+<text x="606" y="866" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">1971年提取物；1972年单体</text>
+<text x="1060" y="835" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="21" fill="#66777d">文献、实验与临床证据相衔接</text>
+<text x="55" y="968" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="20" fill="#66777d">机构名称为说明事业的概括，不表示各机构在所有年代具有相同组织形式。</text>
+<text x="55" y="998" dominant-baseline="text-before-edge" font-family="Noto Sans CJK SC,Droid Sans Fallback,sans-serif" font-size="19" fill="#66777d">节点和色块没有数量意义；具体时间、过程与材料见各人物卡。</text>
+</svg>

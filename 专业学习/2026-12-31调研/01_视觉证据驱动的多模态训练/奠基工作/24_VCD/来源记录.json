@@ -1,0 +1,67 @@
+{
+  "number": 24,
+  "short_name": "VCD",
+  "folder": "24_VCD",
+  "title": "Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding",
+  "research_date": "2026-12-31",
+  "research_track": "细粒度感知与对象绑定",
+  "status": "奠基对照方法",
+  "venue": "arXiv 2023；作者仓库声明 CVPR 2024，官方页面本轮未复核",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验原文与作者仓库；CVPR 2024为作者仓库声明，CVF官方目录本轮访问返回403。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2311.16922",
+    "https://arxiv.org/pdf/2311.16922v1",
+    "https://github.com/wangmingcqu/VCD"
+  ],
+  "arxiv_id": "2311.16922",
+  "version": "2311.16922v1",
+  "version_history": "[Submitted on 28 Nov 2023]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2311.16922v1",
+    "file": "Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding.pdf",
+    "pages": 18,
+    "bytes": 3285961,
+    "sha256": "b945dc4a315d8a2dd14e6d5831223422ca11b27d351b7b2df45ab011e62bde3d",
+    "pdf_title": "Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding",
+    "first_page": "        Mitigating Object Hallucinations in Large Vision-Language Models through\n                               Visual Contrastive Decoding\n\n\n                   Sicong Leng1,2,*    Hang Zhang1,3,*    Guanzheng Chen1,3     Xin Li1,3,†\n                                 Shijian Lu2    Chunyan Miao2     Lidong Bing1,3\n             1DAMO Academy, Alibaba Group     2Nanyang Technological University\n2023                   https://github.com/DAMO-NLP-SG/VCD3Hupan Lab, 310023, Hangzhou, China\n\n\n\n\n                                                                                                                                             Original Visual Inputs VNov                   Abstract\n                                                                                                                                                                                                                                                                                  𝒍𝒍𝒍𝒍𝒈𝒈𝒊𝒊𝒊𝒊𝒊𝒊𝒚𝒚𝒙𝒙, 𝒗𝒗           Visual Contrastive\n                                                                                                                                                                           Textual Input X                  People\n                                                                                                                               On                                                                                                                                                                                                  the                                                                                                                                                                                      beach, there            Umbrellas28     Large Vision-Language Models (LVLMs) have advanced                                                                                  Decoding                                                                                                                                                                                                                            Loungers              𝟏𝟏+ 𝜶𝜶𝒍𝒍𝒍𝒍𝒈𝒈𝒈𝒈𝒈𝒈𝒈𝒈𝒚𝒚𝒙𝒙, 𝒗𝒗                                                                                                                                                                                   are                                                                                                                                                                                                                                                                                                                            ...\n          considerably, intertwining visual recognition and language                                                                                  Surfboard                       −𝜶𝜶𝒍𝒍𝒍𝒍𝒍𝒍𝒍𝒍𝒍𝒍𝒍𝒍(𝒚𝒚|𝒙𝒙, 𝒗𝒗′)\n         understanding to generate content that is not only coherent                                                                                                   People\n                                                                                                                                              Distorted Visual Inputs V ‘                                                             Umbrellas\n         but also contextually attuned. Despite their success, LVLMs                                                                                                 𝒍𝒍𝒍𝒍𝒈𝒈𝒊𝒊𝒊𝒊𝒊𝒊𝒚𝒚𝒙𝒙, 𝒗𝒗𝒗             Loungers\n                                                                                                                                                                                                                                        Surfboards\n             still suffer from the issue of object hallucinations, where                                                                               UmbrellasPeople\n        models generate plausible yet incorrect outputs that include                                                                                  SurfboardsLoungers                 “Surfboards”hallucinatedeliminatedobject[cs.CV]   objects that do not exist in the images. To mitigate this is-\n          sue, we introduce Visual Contrastive Decoding (VCD), a\n         simple and training-free method that contrasts output dis-     Figure 1. An illustration of Visual Contrastive Decoding. The hal-\n          tributions derived from original and distorted visual inputs.      lucinated object “Surfboards” is highlighted in red, and it is elimi-\n        The proposed VCD effectively reduces the over-reliance on      nated during the generative process by contrasting with the output\n           statistical bias and unimodal priors, two essential causes of       distribution that favors hallucinations.\n          object hallucinations. This adjustment ensures the generated\n          content is closely grounded to visual inputs, resulting in con-\n                                                                           tions [5, 12, 18, 33, 45, 49, 70, 73, 78]. The evolution of\n          textually accurate outputs. Our experiments show that VCD,\n                                                 LVLMs is marked by ongoing improvements in model archi-\n         without either additional training or the usage of external\n                                                                               tecture, training methodologies, and data diversity, leading\n           tools, significantly mitigates the object hallucination issue\n                                                                              to enhanced performance and application versatility. Despite\n         across different LVLM families. Beyond mitigating object\n                                                                       these advancements, specific challenges persist, with the\n          hallucinations, VCD also excels in general LVLM bench-\n                                                                          issue of object hallucination [20, 38, 43, 48] being a promi-\n         marks, highlighting its wide-ranging applicability. Codes\n                                                                      nent concern that impacts the reliability and applicability of\n          will be released.\n                                                LVLMs across domains.arXiv:2311.16922v1\n                                                                     Object Hallucination in this context refers to the phe-\n         1. Introduction                                  nomenon where LVLMs generate textual content that is\n                                                                      semantically coherent but inconsistent with ground-truth\n        Large Vision-Language Models (LVLMs) have become in-     objects in the given image. This challenge not only reveals\n          tegral in the intersection of computer vision and natural     fundamental issues of LVLMs, such as over-reliance on sta-\n         language processing, enabling a range of applications due       tistical bias [1, 2, 19, 38] and unimodal priors [21, 22, 51,\n          to their ability to generate contextually relevant textual de-     67, 69, 75], but also has direct implications for the practi-\n          scriptions from visual inputs. These models are charac-     cal deployment of LVLMs. In applications where precision\n          terized by their effectiveness in capturing and translating     and reliability of generated content are paramount, object\n        complex visual patterns into coherent linguistic representa-     hallucinations can lead to misinformation, misinterpreta-\n                                                                                    tion, and subsequent erroneous decision-making. In domains\n             *Equal contribution. Sicong Leng is under the joint PhD program be-\n          tween Alibaba and NTU.                                               like healthcare [26, 65], autonomous systems [8, 68], and\n              †Correspondence: xinting.lx@alibaba-inc.com.               robotics [46, 50], such inaccuracies are not just undesirable\n\n\n                                                         1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    13
+  ],
+  "figure_table_pages": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Mitigating Object Hallucinations in Large Vision-Language Models through Visual Contrastive Decoding.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

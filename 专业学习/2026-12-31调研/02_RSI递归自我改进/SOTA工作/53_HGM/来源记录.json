@@ -1,0 +1,93 @@
+{
+  "arxiv_metadata_title": "Huxley-G\\\"odel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine",
+  "arxiv_metadata_authors": [
+    "Wang, Wenyi",
+    "Piękos, Piotr",
+    "Nanbo, Li",
+    "Laakom, Firas",
+    "Chen, Yimeng",
+    "Ostaszewski, Mateusz",
+    "Zhuge, Mingchen",
+    "Schmidhuber, Jürgen"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Recent studies operationalize self-improvement through coding agents that edit their own codebases. They grow a tree of self-modifications through expansion strategies that favor higher software engineering benchmark performance, assuming that this implies more promising subsequent self-modifications. However, we identify a mismatch between the agent's self-improvement potential (metaproductivity) and its coding benchmark performance, namely the Metaproductivity-Performance Mismatch. Inspired by Huxley's concept of clade, we propose a metric ($\\mathrm{CMP}$) that aggregates the benchmark performances of the descendants of an agent as an indicator of its potential for self-improvement. We show that, in our self-improving coding agent development setting, access to the true $\\mathrm{CMP}$ is sufficient to simulate how the Gödel Machine would behave under certain assumptions. We introduce the Huxley-Gödel Machine (HGM), which, by estimating $\\mathrm{CMP}$ and using it as guidance, searches the tree of self-modifications. On SWE-bench Verified and Polyglot, HGM outperforms prior self-improving coding agent development methods while using fewer allocated CPU hours. Last but not least, HGM demonstrates strong transfer to other coding datasets and large language models. The agent optimized by HGM on SWE-bench Verified with GPT-5-mini and evaluated on SWE-bench Lite with GPT-5 achieves human-level performance, matching the best officially checked results of human-engineered coding agents. Our code is publicly available at this https URL .",
+  "original_title_note": null,
+  "source_discrepancies": [
+    "表1Polyglot非加权相关性0.873，附近正文0.8783；本文关键结论采用表中加权相关性。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "编码Agent程序",
+    "inherited": "谱系档案及后代",
+    "reuse": "后代继续扩展",
+    "independent_test": "CMP相关性、等评估次数和去重叠任务迁移",
+    "fixed": "CMP估计、调度、底模与评价",
+    "assessment": "RSI搜索／测量组件，非元机制递归自修改证据"
+  },
+  "focus_figure_pages": [
+    2,
+    8,
+    9,
+    10
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 53,
+  "short_name": "HGM",
+  "folder": "53_HGM",
+  "title": "Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine",
+  "research_date": "2026-12-31",
+  "research_track": "演化搜索与预算分配",
+  "status": "前沿候选",
+  "venue": "arXiv前沿候选；2510.21614v3，2025-10-29更新",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2510.21614",
+    "https://arxiv.org/pdf/2510.21614v3"
+  ],
+  "arxiv_id": "2510.21614",
+  "version": "2510.21614v3",
+  "version_history": "[Submitted on 24 Oct 2025 ( v1 ), last revised 29 Oct 2025 (this version, v3)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2510.21614v3",
+    "file": "Huxley-Gödel Machine： Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine.pdf",
+    "pages": 30,
+    "bytes": 938853,
+    "sha256": "06cbf326c605e59777d3f8550e01d41e6b49f78bf0d850f2d173c9f06f6cc254",
+    "pdf_title": "Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine",
+    "first_page": "          HUXLEY-GÖDEL MACHINE: HUMAN-LEVEL CODING\n         AGENT DEVELOPMENT BY AN APPROXIMATION OF\n          THE OPTIMAL SELF-IMPROVING MACHINE\n\n\n                   Wenyi Wang∗  Piotr Pi˛ekos*   Li Nanbo   Firas Laakom  Yimeng Chen\n                    Mateusz Ostaszewski  Mingchen Zhuge   Jürgen Schmidhuber\n                   {wenyi.wang, piotr.piekos, nanbo.li, firas.laakom, yimeng.chen,\n                   mateusz.ostaszewski, mingchen.zhuge, juergen.schmidhuber}@kaust.edu.sa\n                     King Abdullah University of Science and Technology (KAUST)\n                      Thuwal, Saudi Arabia\n2025                                   ABSTRACT\n\n                             Recent studies operationalize self-improvement through coding agents that editOct                             their own codebases. They grow a tree of self-modifications through expansion\n                                   strategies that favor higher software engineering benchmark performance, assum-\n                               ing that this implies more promising subsequent self-modifications.  However,29\n                       we identify a mismatch between the agent’s self-improvement potential (metapro-\n                                   ductivity) and its coding benchmark performance, namely the Metaproductivity-\n                             Performance Mismatch.  Inspired by Huxley’s concept of clade, we propose a\n                               metric (CMP) that aggregates the benchmark performances of the descendants of\n                            an agent as an indicator of its potential for self-improvement. We show that, in our\n                                self-improving coding agent development setting, access to the true CMP is suf-[cs.AI]\n                                     ficient to simulate how the Gödel Machine would behave under certain assump-\n                                    tions. We introduce the Huxley-Gödel Machine (HGM), which, by estimating\n                 CMP and using it as guidance, searches the tree of self-modifications. On SWE-\n                            bench Verified and Polyglot, HGM outperforms prior self-improving coding agent\n                             development methods while using fewer allocated CPU hours. Last but not least,\n                 HGM demonstrates strong transfer to other coding datasets and LLMs. The agent\n                              optimized by HGM on SWE-bench Verified with GPT-5-mini and evaluated on\n                         SWE-bench Lite with GPT-5 achieves human-level performance, matching the\n                               best officially checked results of human-engineered coding agents. Our code\n                                        is publicly available at https://github.com/metauto-ai/HGM.arXiv:2510.21614v3\n\n\n\n\n\n                            ∗equal contribution\n\n\n                                                           1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "figure_table_pages": [
+    2,
+    8,
+    9,
+    10,
+    17,
+    20
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Huxley-Gödel Machine： Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Huxley-Gödel Machine： Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

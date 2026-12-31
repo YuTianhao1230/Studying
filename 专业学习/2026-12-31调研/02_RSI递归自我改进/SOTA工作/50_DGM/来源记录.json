@@ -1,0 +1,95 @@
+{
+  "arxiv_metadata_title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+  "arxiv_metadata_authors": [
+    "Zhang, Jenny",
+    "Hu, Shengran",
+    "Lu, Cong",
+    "Lange, Robert",
+    "Clune, Jeff"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Today's AI systems have human-designed, fixed architectures and cannot autonomously and continuously improve themselves. The advance of AI could itself be automated. If done safely, that would accelerate AI development and allow us to reap its benefits much sooner. Meta-learning can automate the discovery of novel algorithms, but is limited by first-order improvements and the human design of a suitable search space. The Gödel machine proposed a theoretical alternative: a self-improving AI that repeatedly modifies itself in a provably beneficial manner. Unfortunately, proving that most changes are net beneficial is impossible in practice. We introduce the Darwin Gödel Machine (DGM), a self-improving system that iteratively modifies its own code (thereby also improving its ability to modify its own codebase) and empirically validates each change using coding benchmarks. Inspired by Darwinian evolution and open-endedness research, the DGM maintains an archive of generated coding agents. It grows the archive by sampling an agent from it and using a foundation model to create a new, interesting, version of the sampled agent. This open-ended exploration forms a growing tree of diverse, high-quality agents and allows the parallel exploration of many different paths through the search space. Empirically, the DGM automatically improves its coding capabilities (e.g., better code editing tools, long-context window management, peer-review mechanisms), increasing performance on SWE-bench from 20.0% to 50.0%, and on Polyglot from 14.2% to 30.7%. Furthermore, the DGM significantly outperforms baselines without self-improvement or open-ended exploration. All experiments were done with safety precautions (e.g., sandboxing, human oversight). The DGM is a significant step toward self-improving AI, capable of gathering its own stepping stones along paths that unfold into endless innovation.",
+  "original_title_note": "arXiv元数据使用Godel，PDF首页及官方论文集使用Gödel；原文文件按首页完整标题命名。",
+  "source_discrepancies": [
+    "arXiv标题写Godel，原文首页为Gödel；文件采用首页拼写。",
+    "图4的Claude 3.7 Sonnet迁移成绩图文不一致：图59.0%，文59.5%。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "任务Agent代码与工具",
+    "inherited": "后代仓库与谱系档案",
+    "reuse": "后代继续修改自身并生成下一代",
+    "independent_test": "跨模型／基准迁移；改进能力主要以编码分数间接评估",
+    "fixed": "基础模型、外层指令生成、父选择、基准",
+    "assessment": "程序递归结构明确，改进能力增强的证据需进一步隔离"
+  },
+  "focus_figure_pages": [
+    2,
+    7,
+    8
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 50,
+  "short_name": "DGM",
+  "folder": "50_DGM",
+  "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+  "research_date": "2026-12-31",
+  "research_track": "Agent程序演化",
+  "status": "已确认会刊",
+  "venue": "ICLR 2026（官方论文集已确认）；阅读2505.22954v3，2026-03-12更新",
+  "venue_verification": {
+    "author_claim": "Code at this https URL",
+    "result": "已在所列会刊官方页面核对标题与年份；分析仍基于本目录明确版本的arXiv原文，不宣称与正式出版稿逐字相同。",
+    "official_sources": [
+      "https://proceedings.iclr.cc/paper_files/paper/2026/hash/aa5f5e6eb6f613ec412f1d948dfa21a5-Abstract-Conference.html"
+    ]
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2505.22954",
+    "https://arxiv.org/pdf/2505.22954v3",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/hash/aa5f5e6eb6f613ec412f1d948dfa21a5-Abstract-Conference.html"
+  ],
+  "arxiv_id": "2505.22954",
+  "version": "2505.22954v3",
+  "version_history": "[Submitted on 29 May 2025 ( v1 ), last revised 12 Mar 2026 (this version, v3)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2505.22954v3",
+    "file": "Darwin Gödel Machine： Open-Ended Evolution of Self-Improving Agents.pdf",
+    "pages": 72,
+    "bytes": 3825399,
+    "sha256": "13ff4abe0c7ad4a7dd3b4876d19a8bf940e39e70dabbf06065aa774a6c3457de",
+    "pdf_title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+    "first_page": "                      Published as a conference paper at ICLR 2026\n\n\n\n          DARWIN GÖDEL MACHINE: OPEN-ENDED EVOLUTION\n           OF SELF-IMPROVING AGENTS\n\n\n                      Jenny Zhang*,1,2   Shengran Hu*,1,2,3  Cong Lu1,2,3   Robert Lange†,3   Jeff Clune†,1,2,4\n                           1University of British Columbia   2Vector Institute   3Sakana AI   4Canada CIFAR AI Chair\n                  {jennyzzt,srhu,conglu}@cs.ubc.ca, robert@sakana.ai, jeff.clune@ubc.ca\n\n\n                                       ABSTRACT\n\n                          Most of today’s AI systems are constrained by human-designed, fixed architectures\n                           and cannot autonomously and continuously improve themselves. The scientific\n                            method, on the other hand, is a cumulative and open-ended system, where each2026\n                               innovation builds upon previous artifacts, enabling future discoveries. There is\n                            growing hope that the current manual process of advancing AI could itself be\n                              automated. If done safely, such automation would accelerate AI development andMar                        allow us to reap its benefits much sooner. This prospect raises the question of\n                        how AI systems can endlessly improve themselves while getting better at solving\n                                  relevant problems. Meta-learning can automate the discovery of novel algorithms,12\n                                but is limited by first-order improvements and the human design of a suitable search\n                                 space. The Gödel machine (Schmidhuber, 2007) proposed a theoretical alternative:\n                              a self-improving AI that repeatedly modifies itself in a provably beneficial manner.\n                                 Unfortunately, proving that most changes are net beneficial is impossible in practice.\n                    We introduce the Darwin Gödel Machine (DGM), a novel self-improving system\n                                    that iteratively modifies its own code (thereby also improving its ability to modify[cs.AI]\n                                           its own codebase) and empirically validates each change using coding benchmarks.\n                                Inspired by Darwinian evolution and open-endedness research, the DGM grows\n                            an archive of generated coding agents. It samples agents from this archive, which\n                               self-modify to create new, interesting versions of themselves. This open-ended\n                                exploration forms a growing tree of diverse, high-quality agents and allows the\n                                    parallel exploration of many different paths through the search space. Empirically,\n                                 the DGM automatically improves its coding capabilities (e.g., better code editing\n                                    tools, long-context window management, peer-review mechanisms), increasing\n                              performance on SWE-bench from 20.0% to 50.0%, and on Polyglot from 14.2% to\n                            30.7%. Furthermore, the DGM significantly outperforms baselines without self-\n                           improvement or open-ended exploration. All experiments were done with safety\n                               precautions (e.g., sandboxing, human oversight). Overall, the DGM represents a\n                                   significant step toward self-improving AI, capable of gathering its own stepping\n                                stones along a path that unfolds into endless innovation. All code is open-sourced\n                                     at https://github.com/jennyzzt/dgm.arXiv:2505.22954v3\n\n                1  INTRODUCTION\n\n                          Scientific progress is cumulative and open-ended, with each breakthrough standing on the shoulders\n                       of countless prior insights. In the same way, our most advanced AI systems are built upon a long\n                        lineage of innovations. For instance, transformers (Vaswani et al., 2017), the backbone of current large\n                      language models (LLMs) (Brown et al., 2020), did not emerge in isolation but were built upon years\n                       of past innovations, such as recurrent neural networks (Linnainmaa, 1970; Amari, 1972; Hopfield,\n                     1982; Rumelhart et al., 1985) and attention mechanisms (Schmidhuber & Huber, 1990; Bahdanau\n                            et al., 2015; Kim et al., 2017; Parikh et al., 2016). However, most of today’s AI systems remain bound\n                    by fixed, human-designed architectures that learn within predefined boundaries, without the capacity\n                         to autonomously rewrite their own source code to self-improve. As a result, each advancement in AI\n                     development still leans heavily on human interventions, tethering the pace of progress. This paper\n\n                                  *co-first authors    † co-senior authors\n\n\n                                                           1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "figure_table_pages": [
+    2,
+    7,
+    8,
+    24,
+    25,
+    26,
+    31,
+    32,
+    69
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Darwin Gödel Machine： Open-Ended Evolution of Self-Improving Agents.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Darwin Gödel Machine： Open-Ended Evolution of Self-Improving Agents.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

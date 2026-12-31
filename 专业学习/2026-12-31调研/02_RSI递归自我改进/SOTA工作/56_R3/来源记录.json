@@ -1,0 +1,103 @@
+{
+  "arxiv_metadata_title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+  "arxiv_metadata_authors": [
+    "Wu, Shenxi",
+    "Ji, Zihe",
+    "Wu, Xuansheng",
+    "Lu, Yaojie",
+    "Gui, Tao",
+    "Lin, Dahua",
+    "Zhang, Qi",
+    "Jiang, Yugang",
+    "Zhou, Bowen",
+    "Wang, Zhecan"
+  ],
+  "arxiv_metadata_abstract": "Abstract: The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a model rewrite its own weights to become better at rewriting weights? We introduce $R^3$, a framework for recursive self-improvement (RSI) in which one model plays three nested roles -- it solves a task, improves the solver, and improves the improver. $R^3$ turns weight-space programming on itself, making the ability to improve models an explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the editor's own thinking-mode accuracy changes by at most 0.5 percentage points. An editor evolved solely on small control networks transfers to an unseen control environment and, more surprisingly, to mathematics. Its edit raises a 9B solver's accuracy on 490 held-out math problems by 2.24 percentage points, compared with 0.82 for a math specialist that scores higher when solving them directly. Given identical 27B weights to edit, a math-evolved model also produces a better editor than its ancestor does in a one-step test on the math development panel. These results point toward RSI freedom -- the possibility of turning any reliably scored task into an environment for recursive self-improvement. The task defines what counts as progress. The model evolves the ability to keep making it.",
+  "original_title_note": "arXiv显示2026-12-22修订，PDF首页显示December 23, 2026；两个日期分别记录。",
+  "source_discrepancies": [
+    "arXiv修订日期为2026-12-22，PDF首页显示December 23, 2026；分别记录，未擅自统一。",
+    "repair score以×100显示以保留两位小数的可读精度；它不是准确率百分比。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "指定MLP矩阵的低秩参数更新",
+    "inherited": "被选择的editor checkpoint",
+    "reuse": "更新后checkpoint写下一次自改",
+    "independent_test": "新种子重测、目标迁移及原面板一步提案者对照",
+    "fixed": "编辑空间、选择评分、外层采纳与助手",
+    "assessment": "参数递归结构明确，有效性局部且长期复利未证实"
+  },
+  "focus_figure_pages": [
+    2,
+    4,
+    6,
+    8,
+    9,
+    10
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 56,
+  "short_name": "R3",
+  "folder": "56_R3",
+  "title": "R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+  "research_date": "2026-12-31",
+  "research_track": "权重空间的改进者改进",
+  "status": "前沿候选",
+  "venue": "arXiv前沿候选；2612.35479v2，2026-12-22更新",
+  "venue_verification": {
+    "author_claim": "17 pages, 3 figures. Shenxi Wu and Zihe Ji contributed equally to this work as co-first authors and are listed in random order",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.35479",
+    "https://arxiv.org/pdf/2612.35479v2"
+  ],
+  "arxiv_id": "2612.35479",
+  "version": "2612.35479v2",
+  "version_history": "[Submitted on 21 Dec 2026 ( v1 ), last revised 22 Dec 2026 (this version, v2)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.35479v2",
+    "file": "R³ = RSI Freedom？ One Model, Three Roles, and the Ability to Improve the Improver.pdf",
+    "pages": 17,
+    "bytes": 1198811,
+    "sha256": "98ed43d3100ebcb7f68d48e65df0928ad0406ab62a8274f812181b9139eee480",
+    "pdf_title": "R³ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+    "first_page": "                                                                                                                   2026-12-23\n\n   R3 = RSI Freedom?\n   One Model, Three Roles, and the Ability to\n   Improve the Improver\n\n\n       Shenxi Wu*3, Zihe Ji*1,2, Xuansheng Wu1, Yaojie Lu4, Tao Gui5, Dahua Lin3, Qi Zhang5, Yugang\n        Jiang5, Bowen Zhou1 and Zhecan Wang†1\n\n        1Shanghai AI Laboratory, 2Zhejiang University, 3The Chinese University of Hong Kong, 4Institute of Software,\n         Chinese Academy of Sciences, 5Fudan University\n\n\n      Project Page   § GitHub Page\n2026       The Darwin Gödel Machine lets agents rewrite their own code. HyperAgents lets them rewrite how they\n        improve themselves. Weight-space programming lets language models rewrite neural network weights. Can a\n        model rewrite its own weights to become better at rewriting weights? We introduce R3, a framework for recursiveDec\n        self-improvement (RSI) in which one model plays three nested roles—it solves a task, improves the solver, and\n22    improves the improver. R3 turns weight-space programming on itself, making the ability to improve models an\n          explicit target of evolution. The editor that best repairs the solver rewrites its own weights to produce the next\n         generation. We instantiate all three roles with Qwen3.8-27B. Over three generations, mean repair scores on\n      MATH-Hard and BBH rise by 56.8% on the selection panel and by 8.3% with fresh sampling seeds, while the\n         editor’s own thinking-mode accuracy changes by at most 0.5 percentage points. An editor evolved solely on[cs.AI]        small control networks transfers to an unseen control environment and, more surprisingly, to mathematics.\n           Its edit raises a 9B solver’s accuracy on 490 held-out math problems by 2.24 percentage points, compared\n        with 0.82 for a math specialist that scores higher when solving them directly. Given identical 27B weights to\n          edit, a math-evolved model also produces a better editor than its ancestor does in a one-step test on the math\n        development panel. These results point toward RSI freedom—the possibility of turning any reliably scored task\n         into an environment for recursive self-improvement. The task defines what counts as progress. The model\n         evolves the ability to keep making it.\n\n\n       Keywords: recursive self-improvement, weight-space programming, model editing\n\n\n       1. IntroductionarXiv:2612.35479v2   Which model would you ask to improve a math solver—a math specialist or a model that spent four generations\n         repairing controllers for simulated cars and pendulums? On 490 held-out DAPO-Math problems, the specialist\n        scored higher when both models answered directly (83.98% vs. 82.98% accuracy). We then asked each model\n         to edit a copy of the same 9B solver and selected one edit per model on a separate set. When the edited solvers\n        answered the original 490 questions, the ranking reversed. Relative to the unedited solver, the specialist’s patch\n        yielded 16 more correct answers in 1,960 attempts. The control editor’s patch yielded 44 more (Table 3).\n\n       The distinction matters for recursive self-improvement (RSI) [7, 21], where the model selected in one round\n      may write the next update. A model can inherit four useful edits without becoming any better at writing a fifth.\n      We use meta–task alignment to describe how closely the skills rewarded by selection match those needed to\n        produce a better successor. Can we create this alignment even when solving the task bears little resemblance to\n        improving a model?\n\n             ∗Shenxi Wu and Zihe Ji contributed equally to this work as co-first authors and are listed in random order.\n             †Corresponding author: Zhecan Wang (olinzhecanwang@gmail.com)."
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    6,
+    8,
+    9,
+    10,
+    14,
+    15,
+    16,
+    17
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "R³ = RSI Freedom？ One Model, Three Roles, and the Ability to Improve the Improver.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "R³ = RSI Freedom？ One Model, Three Roles, and the Ability to Improve the Improver.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

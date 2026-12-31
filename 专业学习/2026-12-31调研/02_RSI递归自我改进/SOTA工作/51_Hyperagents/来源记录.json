@@ -1,0 +1,108 @@
+{
+  "arxiv_metadata_title": "Hyperagents",
+  "arxiv_metadata_authors": [
+    "Zhang, Jenny",
+    "Zhao, Bingchen",
+    "Yang, Wannan",
+    "Foerster, Jakob",
+    "Clune, Jeff",
+    "Jiang, Minqi",
+    "Devlin, Sam",
+    "Shavrina, Tatiana"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Self-improving AI systems aim to reduce reliance on human engineering by learning to improve their own learning and problem-solving processes. Existing approaches to self-improvement rely on fixed, handcrafted meta-level mechanisms, fundamentally limiting how fast such systems can improve. The Darwin Gödel Machine (DGM) demonstrates open-ended self-improvement in coding by repeatedly generating and evaluating self-modified variants. Because both evaluation and self-modification are coding tasks, gains in coding ability can translate into gains in self-improvement ability. However, this alignment does not generally hold beyond coding domains. We introduce \\textbf{hyperagents}, self-referential agents that integrate a task agent (which solves the target task) and a meta agent (which modifies itself and the task agent) into a single editable program. Crucially, the meta-level modification procedure is itself editable, enabling metacognitive self-modification, improving not only the task-solving behavior, but also the mechanism that generates future improvements. We instantiate this framework by extending DGM to create DGM-Hyperagents (DGM-H), eliminating the assumption of domain-specific alignment between task performance and self-modification skill to potentially support self-accelerating progress on any computable task. Across diverse domains, the DGM-H improves performance over time and outperforms baselines without self-improvement or open-ended exploration, as well as prior self-improving systems. Furthermore, the DGM-H improves the process by which it generates new agents (e.g., persistent memory, performance tracking), and these meta-level improvements transfer across domains and accumulate across runs. DGM-Hyperagents offer a glimpse of open-ended AI systems that do not merely search for better solutions, but continually improve their search for how to improve.",
+  "original_title_note": null,
+  "source_discrepancies": [],
+  "recursive_improvement_evidence": {
+    "editable": "task与meta agent程序",
+    "inherited": "任务程序、元程序及记忆",
+    "reuse": "改过的meta agent继续产生后代",
+    "independent_test": "跨域imp@50与仅meta迁移",
+    "fixed": "主实验父选择、评估、基础模型",
+    "assessment": "结构及部分独立有效性证据较强，长期加速仍未确立"
+  },
+  "focus_figure_pages": [
+    4,
+    8,
+    10,
+    28,
+    37,
+    39
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 51,
+  "short_name": "Hyperagents",
+  "folder": "51_Hyperagents",
+  "title": "Hyperagents",
+  "research_date": "2026-12-31",
+  "research_track": "改进机制自修改",
+  "status": "前沿候选",
+  "venue": "arXiv前沿候选；2603.19461v2，2026-11-01更新",
+  "venue_verification": {
+    "author_claim": "Code at this https URL",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2603.19461",
+    "https://arxiv.org/pdf/2603.19461v2"
+  ],
+  "arxiv_id": "2603.19461",
+  "version": "2603.19461v2",
+  "version_history": "[Submitted on 19 Mar 2026 ( v1 ), last revised 1 Nov 2026 (this version, v2)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2603.19461v2",
+    "file": "Hyperagents.pdf",
+    "pages": 63,
+    "bytes": 8657413,
+    "sha256": "ad3e7ec49f316e0feb00e9994785b618308e47ea5c3ed53b90cd4642d3af2619",
+    "pdf_title": "Hyperagents",
+    "first_page": "                 HyperAgents\n\n\n                        Jenny Zhang1,2†, Bingchen Zhao3†, Wannan Yang4†, Jakob Foerster6\n                                  Jeff Clune1,2,5, Minqi Jiang‡, Sam Devlin7, Tatiana Shavrina6\n\n                               1University of British Columbia, 2Vector Institute, 3University of Edinburgh\n                4New York University, 5Canada CIFAR AI Chair, 6FAIR at Meta, 7Meta Superintelligence Labs\n                               †Work done during internship at Meta, ‡Work done at Meta\n\n\n              Self-improving AI systems aim to reduce reliance on human engineering by learning to improve\n                their own learning and problem-solving processes. Existing approaches to recursive self-improvement\n               typically rely on fixed, handcrafted meta-level mechanisms, which fundamentally limit how fast such\n             systems can improve. The Darwin Gödel Machine (DGM) (Zhang et al., 2025b) demonstrates that\n             open-ended self-improvement is achievable in coding. Starting from a single coding agent, the DGM2026\n              repeatedly generates and evaluates self-modified variants, forming a growing archive of stepping stones\n                for future improvement. Because both evaluation and self-modification are coding tasks, gains in\n             coding ability can translate into gains in self-improvement ability. However, this alignment doesNov             not generally hold beyond coding domains. We introduce hyperagents, self-referential agents that\n1          integrate a task agent (which solves the target task) and a meta agent (which modifies itself and the\n              task agent) into a single editable program. Crucially, the meta-level modification procedure is itself\n                editable, enabling metacognitive self-modification, improving not only task-solving behavior, but also\n              the mechanism that generates future improvements. We instantiate this framework by extending DGM\n               to create DGM-Hyperagents (DGM-H). By allowing the improvement procedure to evolve, the DGM-H\n               eliminates the assumption of domain-specific alignment between task performance and self-modification[cs.AI]\n                   skill, and can potentially support self-accelerating progress on any computable task. Across diverse\n            domains (coding, paper review, robotics reward design, and Olympiad-level math-solution grading),\n              the DGM-H improves performance over time and outperforms baselines without self-improvement or\n             open-ended exploration, as well as prior self-improving systems like DGM. We further show that the\n         DGM-H improves the process by which it generates new agents (e.g., persistent memory, performance\n               tracking), and that these meta-level improvements transfer across domains and accumulate across\n              runs. All experiments were conducted with safety precautions (e.g., sandboxing, human oversight).\n         We discuss what safety entails in this setting and the broader implications of self-improving systems.\n           DGM-Hyperagents offer a glimpse of open-ended AI systems that do not merely search for better\n               solutions, but continually improve their search for how to improve.\n\n\n              Date: November 3, 2026\n              Correspondence: Jenny Zhang at jennyzzt@cs.ubc.ca, Tatiana Shavrina at rybolos@meta.com\n             Code: https://github.com/facebookresearch/HyperagentsarXiv:2603.19461v2\n\n\n      1  Introduction\n\n        With appropriate safety considerations, AI systems that can improve themselves could transform scientific\n          progress from a human-paced process into an autonomously accelerating one, thereby allowing society to\n            realize the benefits of technological advances much earlier. Such self-improving AI seeks to continually improve\n             its own learning and task-solving abilities. However, most existing self-improvement architectures rely on\n         a fixed meta agent (i.e., a higher-level system that modifies a base system). This creates a limitation since\n          the base system can only be improved within the boundaries defined by the meta agent’s design. Adding a\n         meta-meta system to improve the meta agent does not solve this problem, it merely shifts the issue upward\n         and ultimately leads to an infinite regress of meta-levels. To overcome this limitation and allow a system\n          to modify any part of itself without being constrained by its initial implementation, the system must be\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    14,
+    37,
+    63
+  ],
+  "figure_table_pages": [
+    4,
+    8,
+    10,
+    13,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    35,
+    37,
+    39,
+    52,
+    53,
+    59,
+    60,
+    61,
+    62
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Hyperagents.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Hyperagents.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

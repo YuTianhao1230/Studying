@@ -1,0 +1,58 @@
+{
+  "title": "AGENTIF: Benchmarking Instruction Following of Large Language Models in Agentic Scenarios",
+  "venue": "NeurIPS 2025 Datasets and Benchmarks Track",
+  "status": "正式会议论文；本地版本见 version_note",
+  "research_date": "2026-12-31",
+  "original_source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/51bb3a8a33610a25aae074bfc51b1b1f-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "publication_page": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/51bb3a8a33610a25aae074bfc51b1b1f-Abstract-Datasets_and_Benchmarks_Track.html",
+  "version_note": "正式论文集 PDF",
+  "original_pdf": {
+    "file": "AGENTIF： Benchmarking Instruction Following of Large Language Models in Agentic Scenarios.pdf",
+    "pages": 29,
+    "bytes": 1136232,
+    "sha256": "4f06ab165a1d0d0ea84bc7234205a811fd1dd099ab718d7b6b6c00589605e566"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      3,
+      5,
+      7,
+      8
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 720822,
+    "sha256": "fad661b0fd01fddeb3b9c67f8711a1c96f4c1886f55fb8d89e920cb169040757",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "ee53ad0a412b578f1a12cc0e72fa780111f23d1af95d79257eccaaef24b10fd4",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      20,
+      29
+    ],
+    "description": "从本目录原文提取完整页面，可能含分界页的参考文献；不是作者另外发布的独立附件。"
+  },
+  "experiments_reproduced_locally": false,
+  "title_note": "文件名使用本地正式 PDF 首页题名；会议网页另使用 Benchmarking Large Language Models Instruction Following Ability in Agentic Scenarios。",
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/51bb3a8a33610a25aae074bfc51b1b1f-Abstract-Datasets_and_Benchmarks_Track.html",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://codepen.io/surjithctly/pen/PJqKzQ",
+      "https://proceedings.neurips.cc/paper_files/paper/2025/file/51bb3a8a33610a25aae074bfc51b1b1f-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "https://proceedings.neurips.cc/paper_files/paper/2025/hash/51bb3a8a33610a25aae074bfc51b1b1f-Abstract-Datasets_and_Benchmarks_Track.html"
+    ],
+    "results": [],
+    "boundary": "论文发布页及公开作者附件入口；不声称检索了所有私人材料。OpenReview API 403 时使用正式论文集页补查。"
+  },
+  "author_attachments": []
+}

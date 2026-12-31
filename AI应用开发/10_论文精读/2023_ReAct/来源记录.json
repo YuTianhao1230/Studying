@@ -1,0 +1,74 @@
+{
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "arxiv_metadata_title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "status": "ICLR 2023；本地 arXiv v3",
+  "research_date": "2026-12-31",
+  "arxiv_id": "2210.03629",
+  "version": "v3",
+  "version_history": "Submission history From: Shunyu Yao [ view email ] [v1] Thu, 6 Oct 2022 01:00:32 UTC (538 KB) [v2] Sun, 27 Nov 2022 22:55:54 UTC (538 KB) [v3] Fri, 10 Mar 2023 01:00:17 UTC (1,256 KB)",
+  "authors": [
+    "Yao, Shunyu",
+    "Zhao, Jeffrey",
+    "Yu, Dian",
+    "Du, Nan",
+    "Shafran, Izhak",
+    "Narasimhan, Karthik",
+    "Cao, Yuan"
+  ],
+  "source_urls": [
+    "https://arxiv.org/abs/2210.03629",
+    "https://arxiv.org/pdf/2210.03629v3"
+  ],
+  "download_url": "https://arxiv.org/pdf/2210.03629",
+  "original_pdf": {
+    "file": "ReAct： Synergizing Reasoning and Acting in Language Models.pdf",
+    "pages": 33,
+    "bytes": 633805,
+    "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      2,
+      5,
+      6,
+      8
+    ],
+    "body_pages": 3,
+    "pages": 7,
+    "bytes": 313732,
+    "sha256": "940118d90c7366a8d393b444e118ecae8b019209a3b0bb8d3e56489b9794d8e2",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "ed98bc98eeae6f3199798cf627495d8f0d68e575e3da751a50acf97f16ef1ca1",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      14,
+      33
+    ],
+    "description": "从原文提取，可能包含分界页参考文献；不是独立发布附件。"
+  },
+  "author_resource_links_from_pdf": [
+    "https://react-lm.github.io/"
+  ],
+  "experiments_reproduced_locally": false,
+  "publication_page": "https://openreview.net/forum?id=WE_vluYUL-X",
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://arxiv.org/abs/2210.03629",
+        "http_status": 200
+      }
+    ],
+    "candidate_links": [
+      "https://huggingface.co/docs/hub/spaces",
+      "https://huggingface.co/huggingface"
+    ],
+    "results": [],
+    "boundary": "arXiv 发布页及原文前三页作者链接；代码和大型数据保留入口，不作为已下载资料声称。"
+  },
+  "author_attachments": []
+}

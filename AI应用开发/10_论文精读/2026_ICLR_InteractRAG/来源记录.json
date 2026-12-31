@@ -1,0 +1,77 @@
+{
+  "title": "Interact-RAG: Reason and Interact with the Corpus, Beyond Black-Box Retrieval",
+  "venue": "ICLR 2026 Poster",
+  "status": "正式会议论文；本地版本见 version_note",
+  "research_date": "2026-12-31",
+  "original_source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b61f288da3c106f65d57b0d45b470b6b-Paper-Conference.pdf",
+  "publication_page": "https://openreview.net/forum?id=yHUjWb6eMe",
+  "version_note": "正式论文集 PDF",
+  "original_pdf": {
+    "file": "Interact-RAG： Reason and Interact with the Corpus, Beyond Black-Box Retrieval.pdf",
+    "pages": 21,
+    "bytes": 1728532,
+    "sha256": "52210d244a3571b77afc952fce3f83c769ef4df68e41c83398f1bcbcf12243bd"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      2,
+      5,
+      7,
+      8
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 4253976,
+    "sha256": "7808987fce9edfe14944ffe8542c9f475772eeb3b6370f0e62b455ec829bc6d9",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "7d78a7f53b5108aa379749ab2e209ae314eccadcbd97e10ec750c06823564326",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      15,
+      21
+    ],
+    "description": "从本目录原文提取完整页面，可能含分界页的参考文献；不是作者另外发布的独立附件。"
+  },
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://openreview.net/forum?id=yHUjWb6eMe",
+        "http_status": 200
+      },
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b61f288da3c106f65d57b0d45b470b6b-Abstract-Conference.html",
+        "http_status": 200
+      },
+      {
+        "url": "https://api2.openreview.net/notes?id=yHUjWb6eMe",
+        "http_status": 403
+      }
+    ],
+    "candidate_links": [
+      "https://codepen.io/surjithctly/pen/PJqKzQ",
+      "https://proceedings.iclr.cc/paper_files/paper/2026/file/b61f288da3c106f65d57b0d45b470b6b-Supplemental-Conference.zip"
+    ],
+    "results": [
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b61f288da3c106f65d57b0d45b470b6b-Supplemental-Conference.zip",
+        "http_status": 200,
+        "file": "作者补充材料.zip"
+      }
+    ],
+    "boundary": "论文发布页及公开作者附件入口；不声称检索了所有私人材料。OpenReview API 403 时使用正式论文集页补查。"
+  },
+  "author_attachments": [
+    {
+      "file": "作者补充材料.zip",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b61f288da3c106f65d57b0d45b470b6b-Supplemental-Conference.zip",
+      "bytes": 110219,
+      "sha256": "5bdf625bbfac3aaeb5c0c4e8abff42c53224d6807c507839fddc874bd1502c47"
+    }
+  ]
+}

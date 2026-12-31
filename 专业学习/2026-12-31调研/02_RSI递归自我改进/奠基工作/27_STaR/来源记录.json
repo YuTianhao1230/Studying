@@ -1,0 +1,92 @@
+{
+  "arxiv_metadata_title": "STaR: Bootstrapping Reasoning With Reasoning",
+  "arxiv_metadata_authors": [
+    "Zelikman, Eric",
+    "Wu, Yuhuai",
+    "Mu, Jesse",
+    "Goodman, Noah D."
+  ],
+  "arxiv_metadata_abstract": "Abstract: Generating step-by-step \"chain-of-thought\" rationales improves language model performance on complex reasoning tasks like mathematics or commonsense question-answering. However, inducing language model rationale generation currently requires either constructing massive rationale datasets or sacrificing accuracy by using only few-shot inference. We propose a technique to iteratively leverage a small number of rationale examples and a large dataset without rationales, to bootstrap the ability to perform successively more complex reasoning. This technique, the \"Self-Taught Reasoner\" (STaR), relies on a simple loop: generate rationales to answer many questions, prompted with a few rationale examples; if the generated answers are wrong, try again to generate a rationale given the correct answer; fine-tune on all the rationales that ultimately yielded correct answers; repeat. We show that STaR significantly improves performance on multiple datasets compared to a model fine-tuned to directly predict final answers, and performs comparably to fine-tuning a 30$\\times$ larger state-of-the-art language model on CommensenseQA. Thus, STaR lets a model improve itself by learning from its own generated reasoning.",
+  "original_title_note": "PDF首页含Self-Taught Reasoner副标题，本地标题用破折号连接分行内容；NeurIPS正式题名另存。",
+  "source_discrepancies": [
+    "PDF首页有Self-Taught Reasoner副标题，正式NeurIPS标题为STaR: Bootstrapping Reasoning With Reasoning；二者分别保留。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "生成轨迹与训练模型参数",
+    "inherited": "新模型用于下轮生成；SFT重置原始模型",
+    "reuse": "新模型继续产生rationale",
+    "independent_test": "算术、CQA dev、GSM8K test",
+    "fixed": "答案过滤、rationalization与训练程序",
+    "assessment": "参数自训练奠基，不是元机制递归自改"
+  },
+  "focus_figure_pages": [
+    2,
+    6,
+    7,
+    8
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 27,
+  "short_name": "STaR",
+  "folder": "27_STaR",
+  "title": "STaR: Self-Taught Reasoner — Bootstrapping Reasoning With Reasoning",
+  "research_date": "2026-12-31",
+  "research_track": "自生成推理与参数自训练",
+  "status": "奠基与边界对照",
+  "venue": "NeurIPS 2022（官方已确认）；2203.14465v2，2022-05-20更新",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已在所列会刊官方页面核对标题与年份；分析仍基于本目录明确版本的arXiv原文，不宣称与正式出版稿逐字相同。",
+    "official_sources": [
+      "https://proceedings.neurips.cc/paper_files/paper/2022/hash/639a9a172c044fbb64175b5fad42e9a5-Abstract-Conference.html"
+    ]
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2203.14465",
+    "https://arxiv.org/pdf/2203.14465v2",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/hash/639a9a172c044fbb64175b5fad42e9a5-Abstract-Conference.html"
+  ],
+  "arxiv_id": "2203.14465",
+  "version": "2203.14465v2",
+  "version_history": "[Submitted on 28 Mar 2022 ( v1 ), last revised 20 May 2022 (this version, v2)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2203.14465v2",
+    "file": "STaR： Self-Taught Reasoner — Bootstrapping Reasoning With Reasoning.pdf",
+    "pages": 30,
+    "bytes": 771851,
+    "sha256": "d22a472fce2631755849988a78d78ad6d80999166eb4bac4f5315c97dfdf6d9a",
+    "pdf_title": "STaR: Self-Taught Reasoner — Bootstrapping Reasoning With Reasoning",
+    "first_page": "                     STaR: Self-Taught Reasoner\n                         Bootstrapping Reasoning With Reasoning\n\n\n\n\n                                   Eric Zelikman∗1, Yuhuai Wu∗12, Jesse Mu1, Noah D. Goodman1\n                                       1Department of Computer Science, Stanford University\n                                                                 2 Google Research\n                                 {ezelikman, yuhuai, muj, ngoodman}@stanford.edu\n2022\n\n                                                 Abstract\nMay                        Generating step-by-step \"chain-of-thought\" rationales improves language model\n20                       performancequestion-answering.on complexHowever,reasoninginducingtaskslanguagelike mathematicsmodel rationaleor generationcommonsensecur-\n                                   rently requires either constructing massive rationale datasets or sacriﬁcing accuracy\n                           by using only few-shot inference. We propose a technique to iteratively leverage a\n                               small number of rationale examples and a large dataset without rationales, to boot-\n                                  strap the ability to perform successively more complex reasoning. This technique,\n                                 the \"Self-Taught Reasoner\" (STaR), relies on a simple loop: generate rationales to\n                            answer many questions, prompted with a few rationale examples; if the generated[cs.LG]                             answers are wrong, try again to generate a rationale given the correct answer; ﬁne-\n                               tune on all the rationales that ultimately yielded correct answers; repeat. We show\n                                    that STaR signiﬁcantly improves performance on multiple datasets compared to a\n                           model ﬁne-tuned to directly predict ﬁnal answers, and performs comparably to ﬁne-\n                               tuning a 30× larger state-of-the-art language model on CommensenseQA. Thus,\n                        STaR lets a model improve itself by learning from its own generated reasoning.\n\n                1  Introduction\n\n                Human decision-making is often the result of extended chains of thought [1, 2]. Recent work has\n                   shown that explicit intermediate reasoning (“rationales”) can improve large language model (LLM)\n                     performance as well [3–8]. For example, [5] demonstrated that LLMs explicitly trained to use\n                      “scratchpads” for intermediate steps can attain perfect in-distribution performance on arithmetic,\n                    and strong out-of-distribution generalization, while models trained to predict answers directly fail\n                         to do either. These works suggest that generating explicit rationales before giving a ﬁnal answerarXiv:2203.14465v2                  (“rationale generation”) is valuable for LLMs across diverse tasks including mathematical reasoning,\n                   commonsense reasoning, code evaluation, social bias inference, and natural language inference.\n                    However, the two primary methods for inducing rationale generation both have serious drawbacks.\n\n                  One approach to rationale generation is the construction of a ﬁne-tuning dataset of rationales, either\n                     manually by human annotators or automatically with hand-crafted templates [3–5, 9]. Manual\n                    methods are expensive, and it is infeasible to construct such a dataset for each interesting problem\n                           [3]. Meanwhile, template-based methods rely on automatically-generated rationales but only work\n                  when a general solution is already known [5] or reasonable hard-coded heuristics can be made [4].\n\n                An alternative is to leverage in-context learning by including only a few rationale examples in the\n                     language model prompt. This has been shown to improve accuracy on mathematical and symbolic\n                       reasoning tasks relative to prompting without rationales (“direct” prompting) [5, 6]. Yet, while few-\n                       shot techniques with rationales tend to outperform their non-reasoning counterparts, they generally\n                         substantially underperform models ﬁne-tuned to directly predict answers using larger datasets [5, 6].\n\n                          *These authors contributed equally to this work"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    26,
+    30
+  ],
+  "summary_body_pages": 2,
+  "original_pdf_file": "STaR： Self-Taught Reasoner — Bootstrapping Reasoning With Reasoning.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "STaR： Self-Taught Reasoner — Bootstrapping Reasoning With Reasoning.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

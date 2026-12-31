@@ -1,0 +1,65 @@
+{
+  "number": 23,
+  "short_name": "NExT-GQA",
+  "folder": "23_NExT-GQA",
+  "title": "Can I Trust Your Answer? Visually Grounded Video Question Answering",
+  "research_date": "2026-12-31",
+  "research_track": "视频时序与证据学习",
+  "status": "奠基任务与方法",
+  "venue": "arXiv 2023／v2 2024；作者声明 CVPR 2024，官方页面本轮未复核",
+  "venue_verification": {
+    "author_claim": "Accepted to CVPR'24. (Compared with preprint version, we mainly improve the presentation, discuss more related works, and extend experiments in Appendix.)",
+    "result": "原文、arXiv和作者仓库支持CVPR 2024声明；CVF官方目录本轮访问返回403，未复核官方页。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2309.01327",
+    "https://arxiv.org/pdf/2309.01327v2",
+    "https://github.com/doc-doc/NExT-GQA"
+  ],
+  "arxiv_id": "2309.01327",
+  "version": "2309.01327v2",
+  "version_history": "[Submitted on 4 Sep 2023 ( v1 ), last revised 30 Mar 2024 (this version, v2)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2309.01327v2",
+    "file": "Can I Trust Your Answer？ Visually Grounded Video Question Answering.pdf",
+    "pages": 15,
+    "bytes": 2811675,
+    "sha256": "ba1c8cac4e0b6cf5c319b9e7ad958d77ed0aabc689698e74b01dae6893492368",
+    "pdf_title": "Can I Trust Your Answer? Visually Grounded Video Question Answering",
+    "first_page": "       Can I Trust Your Answer? Visually Grounded Video Question Answering\n\n\n                            Junbin Xiao   Angela Yao*  Yicong Li   Tat-Seng Chua\n                      Department of Computer Science, National University of Singapore\n                         {junbin,ayao,chuats}@comp.nus.edu.sg, liyicong@u.nus.edu\n\n\n        …               …               …\n\n          Q1. Why did the baby pick up one present from                              Unwrap it.           Unwrap it.2024           the group of them and move to the sofa?                                                  (Prediction)            (Ground Truth)\n          Q2. Why was there torn wrapping paper on the                            Man tears it.       Boy threw it there.\n          ground near the sofa at the end of the video?                                              (Prediction)           (Ground Truth)Mar\n                    QA Performance                     Overall Predictions                   Correct Predictions                Wrong Predictions\n                                                                                                     SigFQA         BlindQA                                                   63.2        BlindQA                                                                      SigFQA        BlindQA                                                                                                                                       SigFQA30        65.062.5                                      60.6                                                                                                      3.8%       4.2%                                                                                                                                               6.8%                                                                   10.6%     13.4%                 60.0\n              (%) 57.5                                         26.9%                                4.1%                                 14.9%             3.7%\n                 55.0                                                   53.8%                                37.8%                                24.8%\n                                                                            22.2%                               14.9%                                    Accuracy 52.5                                              8.7%                              3.7%                                                 4.1%\n                 50.0    49.3                                                                                                                  4.2%\n                 47.5                                                      15.3%                               6.8%                                   3.8%\n                 45.0                                             SoTA                           SoTA                             SoTA[cs.CV]              BlindQA     SigFQA       SoTA\n\n          Figure 1. Top: Real predictions of VQA models (BlindQA, SigFQA and SoTA) on NExT-QA [55]. All the models correctly answer Q1 but\n         wrongly answer Q2, albeit the two questions sharing visual evidence (the boy unwraps the present and throws the wrapping paper). Bottom:\n         Overlap in model predictions. BlindQA: A pure language model (i.e. RoBERTa [36]) fine-tuned with question-answer text. SigFQA: An\n          image-text model (i.e. CLIP [44]) using only the center video frame. SoTA: Temp[CLIP] (Sec. 5) model using 32 video frames. The analyses\n           indicate that the models may not learn from causal visual content but more likely from language short-cut and irrelevant visual context.\n\n                        Abstract                         grounding mechanism improves both grounding and QA.\n                                                                  With these efforts, we aim to push towards trustworthy VLMs\n        We study visually grounded VideoQA in response to the      in VQA systems. Our dataset and code are available at\n         emerging trends of utilizing pretraining techniques for video-    https://github.com/doc-doc/NExT-GQA.\n        language understanding.  Specifically, by forcing vision-\n        language models (VLMs) to answer questions and simul-\n         taneously provide visual evidence, we seek to ascertain     1. IntroductionarXiv:2309.01327v2   the extent to which the predictions of such techniques are\n         genuinely anchored in relevant video content, versus spuri-       Video Question Answering (VideoQA) has recently\n        ous correlations from language or irrelevant visual context.    emerged as a golden testbed to develop vision-language\n        Towards this, we construct NExT-GQA – an extension of     models (VLMs), especially foundation VLMs pretrained at\n       NExT-QA with 10.5𝐾temporal grounding (or location) la-     scale on multi-modal web corpora [1,11,24,29,51,61,63,66].\n          bels tied to the original QA pairs. With NExT-GQA, we     Despite significant advancements in QA performance, a fun-\n          scrutinize a series of state-of-the-art VLMs. Through post-    damental concern arises – whether or to what extent are\n        hoc attention analysis, we find that these models are ex-     the answers of such techniques grounded on the relevant\n         tremely weak in substantiating the answers despite their     visual content? Alternatively, are they relying on the lan-\n         strong QA performance. This exposes the limitation of cur-    guage short-cut for the use of powerful language models\n          rent VLMs in making reliable predictions. As a remedy,     [20,34,42,52,62,64,69,70,73] or spurious vision-language\n       we further explore and propose a grounded-QA method via      correlation captured via cross-modal pretraining [45,60]?\n        Gaussian mask optimization and cross-modal learning. Ex-       For example, Fig. 1(Top) shows that existing VLMs\n         periments with different backbones demonstrate that this     are inclined to answer questions with language-biased pre-"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13
+  ],
+  "figure_table_pages": [
+    1,
+    3,
+    4,
+    5,
+    7,
+    8,
+    13,
+    15
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Can I Trust Your Answer？ Visually Grounded Video Question Answering.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Can I Trust Your Answer？ Visually Grounded Video Question Answering.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

@@ -1,0 +1,63 @@
+{
+  "number": 36,
+  "short_name": "CP-MOPD",
+  "folder": "36_CP-MOPD",
+  "title": "CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation",
+  "research_date": "2026-12-31",
+  "research_track": "可靠教师与在线蒸馏",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv与原文；未取得会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.01698",
+    "https://arxiv.org/pdf/2612.01698v1"
+  ],
+  "arxiv_id": "2612.01698",
+  "version": "2612.01698v1",
+  "version_history": "[Submitted on 1 Dec 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.01698v1",
+    "file": "CP-MOPD： Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation.pdf",
+    "pages": 18,
+    "bytes": 6859010,
+    "sha256": "ba5540e1c9f49c621fc523ef0a3518d469036c6e280a7e0b2a00fedd0363a025",
+    "pdf_title": "CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation",
+    "first_page": "      CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy\n                                            Distillation\n\n\n\n                             Qinxuan Wang1,2,3,† Shuo Tang1,2,† Zheyu Zhang3  Yijing Yang3 Han Shu3,*\n\n                           Chuang Wang1,2,*  Peipei Yang1,2 Mingyu Zhang1,2  Jie Hu3  Shiming Xiang1,2\n\n                                 1 MAIS, Institute of Automation, Chinese Academy of Sciences\n                         2 School of Artificial Intelligence, University of Chinese Academy of Sciences\n                                                       3 Huawei Technologies Ltd.\n\n                                                                          † Equal contribution.2026\n                                                       Qinxuan Wang: wqinxuan4@gmail.com\n\n                                                                   * Corresponding authors: Han Shu and Chuang Wang.Dec                                    han.shu@huawei.com  wangchuang@ia.ac.cn\n1\n\n                       Abstract                          1. Introduction\n\n                                                                Reinforcement learning (RL) can develop expert mod-\n                                                                               els with distinct specialized capabilities through domain-[cs.AI]   Multi-Teacher On-Policy  Distillation (MOPD)  transfers\n                                                                             specific rewards and training tasks [12, 39]. However, real-\n       knowledge through supervision from domain experts on\n                                                               world tasks often involve diverse knowledge and skills, re-\n        student-generated trajectories, but unreliable teacher guid-\n                                                                       quiring models to solve problems across domains. There-\n       ance and policy conflicts among experts may hinder ef-\n                                                                               fore, consolidating the knowledge and capabilities of dif-\n         fective cross-domain capability integration.  To address\n                                                                            ferent experts into a single student model while preserving\n        these challenges, we propose Consensus Policy-Guided\n                                                                                their respective strengths has become an important research\n        Multi-Expert On-Policy  Distillation (CP-MOPD), com-\n                                                                     question in model post-training [19].\n        bining expertise-aware dynamic teacher  selection with\n        consensus-guided token masking. At each token position,        Multi-Teacher On-Policy Distillation (MOPD) provides\n     CP-MOPD selects the expert with the strongest alignment     an effective approach to integrating the capabilities of dif-\n       between its expertise and teaching directions, while filtering      ferent experts [14].  During training, the student gener-\n        supervision based on cross-expert teaching consistency and      ates responses under its current policy, and teachers pro-\n         positive expertise alignment. This enables different experts     vide token-level supervision on student-generated contexts,\n         to supervise interleaved tokens within the same student-     guiding the student to learn their predictive distributions [1].\n        generated trajectory, facilitating fine-grained cross-domain     Standard MOPD assigns each sample to its correspondingarXiv:2612.01698v1       knowledge transfer. To validate our method, we construct     domain teacher, which supervises the entire generated tra-\n       two MLLM teachers specializing in global visual reason-      jectory. As multiple experts contribute to training a sin-\n        ing for STEM tasks and local detail recognition for fine-      gle student, selecting suitable teachers and effectively us-\n        grained perception, respectively, enhanced with recover-     ing their supervision signals become central to successful\n        able privileged visual information. Experiments on Qwen3-      capability integration [5].\n       VL-4B and Qwen3-VL-8B demonstrate consistent improve-       However, integrating visual experts through MOPD still\n       ments over their base models in visual STEM reasoning,      faces two challenges.  Experts may exhibit different dis-\n        fine-grained visual perception, and general visual under-      tributions of expertise across token positions, motivating\n        standing. Further analysis shows that distillation perfor-     token-wise dynamic teacher selection to identify an appro-\n       mance improves even when approximately 60% of token-      priate source of supervision for the current student. MOPD-\n         level supervision is masked, highlighting the importance of     Router [30] introduces ExpertAlign, which weights teacher\n        supervision quality in multi-teacher on-policy distillation.       signals based on the alignment between their expertise and\n                                                                     teaching directions.  When multiple teachers satisfy the\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "figure_table_pages": [
+    2,
+    6,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "CP-MOPD： Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "CP-MOPD： Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

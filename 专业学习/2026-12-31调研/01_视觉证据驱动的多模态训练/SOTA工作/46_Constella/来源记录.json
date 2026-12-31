@@ -1,0 +1,65 @@
+{
+  "number": 46,
+  "short_name": "Constella",
+  "folder": "46_Constella",
+  "title": "Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models",
+  "research_date": "2026-12-31",
+  "research_track": "细粒度感知与对象绑定",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v2，2026-12-22更新；未核验特定A会刊录用",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已核验arXiv版本与原文；未取得特定会议官方录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2611.36163",
+    "https://arxiv.org/pdf/2611.36163v2"
+  ],
+  "arxiv_id": "2611.36163",
+  "version": "2611.36163v2",
+  "version_history": "[Submitted on 26 Nov 2026 ( v1 ), last revised 22 Dec 2026 (this version, v2)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2611.36163v2",
+    "file": "Constella：Learning What Goes Where through Configurational Binding in Vision-Language Models.pdf",
+    "pages": 20,
+    "bytes": 40165351,
+    "sha256": "b7ef8541ef19ce55458d1322736c3580d0f39d1c11b96b8ff21de618d50c93f8",
+    "pdf_title": "Constella:Learning What Goes Where through Configurational Binding in Vision-Language Models",
+    "first_page": "        Constella: Learning What Goes Where through Configurational Binding in\n                              Vision-Language Models\n\n\n                  Ziyu Fan1,*  Junming Liu2,*  Dingshuo Chen1   Liuji Chen1   Junfei Wu1\n                 Ximing Bai3  Yufu Chen4  Yiming Cheng5  Weiping Ding6  Shu Wu1,†\n\n                                     1Institute of Automation, Chinese Academy of Sciences  2City University of Hong Kong\n                                    3University of Chinese Academy of Sciences  4University of California, Berkeley\n                                                 5Tsinghua University  6Nantong University\n\n                         *These authors contributed equally and share first authorship.    Email: fionaf111@163.com2026\n                                                           †Corresponding author\nDec\n22                 Overview                       Local detailA           CropsC                     + Layout        JOINT\n\n\n\n\n\n                                                                                                                A\n                                                                                                                                                 B\n                                                                   B\n                          A         B[cs.CV]\n\n\n\n                                                   C                                                                                                              C\n\n\n                            Small targets                                   Layout lost                                  Detail + layout\n\n         Figure 1. Preserving object details and shared spatial layout. The overview retains the scene layout but can obscure small object details.\n         Individual crops reveal these details without a shared spatial frame. JOINT enlarges the referred objects while preserving their relative\n          layout. These privileged views are used during training. At inference, the student receives only the original image and question.\n                       Abstract                                sition to reduce interference between spatial learning and\n                                                                    general capability retention. Finally, we present FineBind,\n                                                           a benchmark tailored for evaluating object-location associ-        Vision-Language Models (VLMs) excel at visual under-\n                                                                        ation and global spatial configurations. Extensive experi-        standing, but still struggle to reason reliably about spa-\n                                                               ments show that Constella consistently outperforms strong          tial relationships. Models may capture relevant visual cues\n                                                                       baselines across multiple spatial benchmarks with robustarXiv:2611.36163v2   while failing to organize them into a coherent spatial rep-\n                                                                            out-of-distribution generalization across diverse scenes.         resentation, limiting their ability to reason reliably about\n         spatial structure. To address this, we propose Constella,\n       a post-training framework that strengthens spatial reason-\n        ing through configurational binding.  Constella first con-     1. Introduction\n         structs a privileged teacher context with a joint spatial view\n       and correspondence-aware attention, which organizes lo-     Vision-Language Models (VLMs) have gained strong vi-\n        cal object evidence within a shared spatial frame.  It then      sual perception capabilities [5, 17, 61], enabling them to\n         transfers this capability to the student through on-policy     ground language in complex scenes. Yet, their spatial rea-\n          self-distillation, enabling the model to internalize the en-     soning remains unreliable [21]. While recent efforts incor-\n       hanced spatial reasoning while requiring only the original     porate region-level or geometric cues to boost spatial aware-\n       image at inference. To preserve general capabilities during     ness [8, 10], these methods often rely on specialized super-\n         spatial adaptation, we further introduce gradient decompo-      vision or extra visual inputs that provide localized details at\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "figure_table_pages": [
+    1,
+    4,
+    6,
+    7,
+    8,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Constella：Learning What Goes Where through Configurational Binding in Vision-Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Constella：Learning What Goes Where through Configurational Binding in Vision-Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

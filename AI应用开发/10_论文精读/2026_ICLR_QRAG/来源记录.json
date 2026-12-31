@@ -1,0 +1,78 @@
+{
+  "title": "Q-RAG: Long Context Multi-Step Retrieval via Value-Based Embedder Training",
+  "venue": "ICLR 2026 Oral",
+  "status": "正式会议论文；本地版本见 version_note",
+  "research_date": "2026-12-31",
+  "original_source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Paper-Conference.pdf",
+  "publication_page": "https://openreview.net/forum?id=MS9nWFY7LG",
+  "version_note": "正式论文集 PDF",
+  "original_pdf": {
+    "file": "Q-RAG： Long Context Multi-Step Retrieval via Value-Based Embedder Training.pdf",
+    "pages": 26,
+    "bytes": 2447930,
+    "sha256": "674cd1e557fed1f2900045a6a83e24c86625531098bdd138e11b2228dbe154af"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      3,
+      7,
+      8,
+      9
+    ],
+    "body_pages": 4,
+    "pages": 8,
+    "bytes": 625469,
+    "sha256": "0e4ef013bada606cc7d083f35d90f7fde93670af69eb6acc672b01ba2ebea58a",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "2c3485eb805957aa1cb277b4a19977c66c66654185d2ac2402206012b8b37a80",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      14,
+      26
+    ],
+    "description": "从本目录原文提取完整页面，可能含分界页的参考文献；不是作者另外发布的独立附件。"
+  },
+  "experiments_reproduced_locally": false,
+  "attachment_search": {
+    "checked_urls": [
+      {
+        "url": "https://openreview.net/forum?id=MS9nWFY7LG",
+        "http_status": 200
+      },
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/372dee09e0c3c17df69d990b4735adac-Abstract-Conference.html",
+        "http_status": 200
+      },
+      {
+        "url": "https://api2.openreview.net/notes?id=MS9nWFY7LG",
+        "http_status": 403
+      }
+    ],
+    "candidate_links": [
+      "https://codepen.io/surjithctly/pen/PJqKzQ",
+      "https://github.com/griver/Q-RAG.",
+      "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Supplemental-Conference.zip"
+    ],
+    "results": [
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Supplemental-Conference.zip",
+        "http_status": 200,
+        "file": "作者补充材料.zip"
+      }
+    ],
+    "boundary": "论文发布页及公开作者附件入口；不声称检索了所有私人材料。OpenReview API 403 时使用正式论文集页补查。"
+  },
+  "author_attachments": [
+    {
+      "file": "作者补充材料.zip",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/372dee09e0c3c17df69d990b4735adac-Supplemental-Conference.zip",
+      "bytes": 91351,
+      "sha256": "225d916c5729e92521ceafc732104840b636c0a56a0eb39bba99bee300527ead"
+    }
+  ]
+}

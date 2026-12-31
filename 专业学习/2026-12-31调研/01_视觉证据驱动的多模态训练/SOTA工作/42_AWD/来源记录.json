@@ -1,0 +1,67 @@
+{
+  "number": 42,
+  "short_name": "AWD",
+  "folder": "42_AWD",
+  "title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
+  "research_date": "2026-12-31",
+  "research_track": "数据与训练目标调度",
+  "status": "前沿候选",
+  "venue": "arXiv 2026／v1；作者声明 ICLR 2027，官方页面本轮未复核",
+  "venue_verification": {
+    "author_claim": "Accepted at ICLR 2027",
+    "result": "已核验arXiv与原文中的ICLR 2027声明；未取得官方会议录用或出版证据。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2612.28714",
+    "https://arxiv.org/pdf/2612.28714v1"
+  ],
+  "arxiv_id": "2612.28714",
+  "version": "2612.28714v1",
+  "version_history": "[Submitted on 17 Dec 2026]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2612.28714v1",
+    "file": "Don't Drop the Weak Pairs： Alignment-Aware Distillation of Vision-Language Models.pdf",
+    "pages": 26,
+    "bytes": 929925,
+    "sha256": "7bd3ad93226b93e7345ce1784cf9853fe5a01f14dcf5a3a7fdfc8a19a7031ee4",
+    "pdf_title": "Don't Drop the Weak Pairs: Alignment-Aware Distillation of Vision-Language Models",
+    "first_page": "                   Published as a conference paper at ICLR 2027\n\n\n        DON’T DROP THE WEAK PAIRS: ALIGNMENT-AWARE\n          DISTILLATION OF VISION-LANGUAGE MODELS\n\n\n                Marc Lafon1  Elias Ramzi1 Monika Wysocza´nska1  Spyros Gidaris1 Renaud Marlet1,2\n                                                                1Valeo.ai\n                     2LIGM, CNRS, Univ Gustave Eiffel, ENPC, Institut Polytechnique de Paris, France\n\n\n                                     ABSTRACT\n\n\n                            Large-scale vision-language pretraining strongly benefits from data filtering, as\n                            poorly aligned image-text pairs provide noisy contrastive supervision and are often2026                                better discarded. We show that this intuition does not fully carry over to vision-\n                           language distillation.  During distillation, weakly aligned pairs may indeed be\n                           harmful to the image-text contrastive objective but still provide valuable teacherDec                        supervision through feature, relation, or representation distillation. Rather than re-\n                        moving such samples, we propose to adapt how they are used. Specifically, we in-\n                            troduce Alignment-aWare Distillation (AWD), a soft-gating mechanism that uses17\n                             the teacher’s image-text similarity to modulate, on a per-sample basis, alignment-\n                               sensitive objectives while preserving knowledge distillation. Well-aligned pairs\n                              receive stronger contrastive supervision, while weakly aligned pairs rely more\n                             heavily on the teacher signal. The gate is computed from the teacher already\n                          used for distillation, adding little to no overhead. Across CC12M and DataComp-M\n                                datasets, our approach consistently improves CLIP-KD and remains complemen-[cs.CV]                          tary to adaptive data selection methods such as ACID. We further show that AWD\n                              also improves TIPSv2 distillation, demonstrating that its benefits extend across dis-\n                                   tillation recipes. Our results suggest that, for vision-language distillation, weakly\n                             aligned pairs are better reweighted than discarded. Code and pretrained weights\n                               will be open-sourced.\n\n\n              1  INTRODUCTION\n\n\n                    Contrastive vision-language models such as CLIP (Radford et al., 2021) and SigLIP (Zhai et al.,\n                  2023) have become central components of modern multimodal systems (Liu et al., 2023; Beyer\n                       et al., 2024; Singer et al., 2023; Bai et al., 2025; Qwen, 2026). However, as their performance\n                     scales strongly with model capacity, the most capable models (Chen et al., 2024; Sun et al., 2024;\n                  Bolya et al., 2025) are often too large and computationally expensive for practical deployment. A\n              common strategy is therefore to first train a large vision-language model and subsequently transferarXiv:2612.28714v1                    its knowledge to a smaller student through knowledge distillation (Wu et al., 2023; Yang et al.,\n                    2024). This strategy makes it possible to retain much of the representational strength of large-scale\n                 models while producing compact models that are substantially cheaper to deploy, serve, and adapt.\n                   This makes effective and efficient vision-language distillation increasingly important.\n\n                 At the same time, large-scale vision-language pretraining has shown that the quality of image-text\n                      pairs is critical.  Web-scale datasets contain many weakly related, noisy, or mismatched image-\n                    caption pairs, as well as unusable ones, such as corrupted images or captions that describe nothing.\n                  For example, as illustrated in Fig. 1, a caption may be semantically related to the depicted content\n                   while describing concepts only weakly grounded in the image itself. Such pairs can provide mis-\n                    leading supervision to the contrastive objective. A widely adopted remedy is to filter the training\n                     pool, leaving out misaligned samples according to an image-text alignment score produced by a\n                     pretrained model. Data curation studies have shown that retaining only strongly aligned pairs can\n                   outperform training on substantially larger unfiltered datasets (Gadre et al., 2023). This follows\n                     naturally in standard contrastive pretraining: image-text correspondence itself constitutes the main\n                   source of supervision, and poorly aligned pairs therefore directly corrupt the learning signal.\n\n\n                                                        1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "figure_table_pages": [
+    2,
+    7,
+    9,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Don't Drop the Weak Pairs： Alignment-Aware Distillation of Vision-Language Models.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Don't Drop the Weak Pairs： Alignment-Aware Distillation of Vision-Language Models.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

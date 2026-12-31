@@ -1,0 +1,95 @@
+{
+  "arxiv_metadata_title": "Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement",
+  "arxiv_metadata_authors": [
+    "Yin, Xunjian",
+    "Wang, Xinyi",
+    "Pan, Liangming",
+    "Lin, Li",
+    "Wan, Xiaojun",
+    "Wang, William Yang"
+  ],
+  "arxiv_metadata_abstract": "Abstract: The rapid advancement of large language models (LLMs) has significantly enhanced the capabilities of AI-driven agents across various tasks. However, existing agentic systems, whether based on fixed pipeline algorithms or pre-defined meta-learning frameworks, cannot search the whole agent design space due to the restriction of human-designed components, and thus might miss the globally optimal agent design. In this paper, we introduce Gödel Agent, a self-evolving framework inspired by the Gödel machine, enabling agents to recursively improve themselves without relying on predefined routines or fixed optimization algorithms. Gödel Agent leverages LLMs to dynamically modify its own logic and behavior, guided solely by high-level objectives through prompting. Experimental results on mathematical reasoning and complex agent tasks demonstrate that implementation of Gödel Agent can achieve continuous self-improvement, surpassing manually crafted agents in performance, efficiency, and generalizability.",
+  "original_title_note": "arXiv元数据标题为Recursive Self-Improvement，PDF首页及ACL官方标题为Recursively Self-Improvement；分别保留。",
+  "source_discrepancies": [
+    "arXiv元数据用Recursive，PDF及ACL官方标题用Recursively；文件保留原文／官方完整标题。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "策略及递归更新逻辑",
+    "inherited": "monkey patch后的程序",
+    "reuse": "下一次递归调用执行新逻辑",
+    "independent_test": "多任务测试与鲁棒性；元改进独立对照不足",
+    "fixed": "目标、环境接口与资源约束",
+    "assessment": "结构明确；开放版资源混杂需隔离"
+  },
+  "focus_figure_pages": [
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 52,
+  "short_name": "Godel_Agent",
+  "folder": "52_Godel_Agent",
+  "title": "Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement",
+  "research_date": "2026-12-31",
+  "research_track": "Agent程序自修改",
+  "status": "已确认会刊",
+  "venue": "ACL 2025 Long Papers（官方已确认）；2410.04444v4，2025-05-31更新",
+  "venue_verification": {
+    "author_claim": "ACL 2025 main. The code can be found at this https URL",
+    "result": "已在所列会刊官方页面核对标题与年份；分析仍基于本目录明确版本的arXiv原文，不宣称与正式出版稿逐字相同。",
+    "official_sources": [
+      "https://aclanthology.org/2025.acl-long.1354/"
+    ]
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2410.04444",
+    "https://arxiv.org/pdf/2410.04444v4",
+    "https://aclanthology.org/2025.acl-long.1354/"
+  ],
+  "arxiv_id": "2410.04444",
+  "version": "2410.04444v4",
+  "version_history": "[Submitted on 6 Oct 2024 ( v1 ), last revised 31 May 2025 (this version, v4)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2410.04444v4",
+    "file": "Gödel Agent： A Self-Referential Agent Framework for Recursively Self-Improvement.pdf",
+    "pages": 24,
+    "bytes": 1151166,
+    "sha256": "4d5c97cb354dc690f4dda9375a36ddf81ce1f4f88507d96c9a9f3cf7943d28b8",
+    "pdf_title": "Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement",
+    "first_page": "             G¨odel Agent: A Self-Referential Agent Framework for Recursively\n                                 Self-Improvement\n\n                        Xunjian Yin♠, Xinyi Wang♣, Liangming Pan♢, Li Lin♠\n                                Xiaojun Wan♠, William Yang Wang♣\n           ♠Peking University   ♣University of California, Santa Barbara   ♢University of Arizona\n                       {xjyin,wanxiaojun}@pku.edu.cn  william@cs.ucsb.edu\n\n\n\n                          Abstract\n                                                                                       Decision-making Module\n               The rapid advancement of large language mod-\n                                                                                                              Self                                                 Self                    els (LLMs) has significantly enhanced the ca-                                                                              Aware    LLM       Logic       Modify\n                     pabilities of agents across various tasks. How-2025             ever, existing agentic systems, whether based\n                                                                                            Feedback                 Action\n               on fixed pipeline algorithms or pre-defined\n                  meta-learning frameworks, cannot search the                  Sensor   Executor\n               whole agent design space due to the restric-May                                                                                                                         Interaction                    tion of human-designed components, and thus                Agent\n                might miss the more optimal agent design. In31\n                     this paper, we introduce G¨odel Agent, a self-\n                                                                   Environment                  evolving framework inspired by the G¨odel ma-\n                   chine, enabling agents to recursively improve        Figure 1: Modular demonstration of G¨odel Agent. Com-\n                 themselves without relying on predefined rou-       pared with traditional agents, its sensor and executor\n                    tines or fixed optimization algorithms. G¨odel       can read and write all of its own code.[cs.AI]          Agent leverages LLMs to dynamically modify\n                        its own logic and behavior, guided solely by                                                             signed to iterate over a fixed routine consisting of\n                   high-level objectives through prompting. Ex-\n                                                             a list of fixed modules, while some of the modules\n                  perimental results on multiple domains demon-\n                                                                    are capable of taking self- or environment feedback                     strate that implementation of G¨odel Agent can\n                                                                       to refine their actions (Chen et al., 2023b; Qu et al.,                  achieve continuous self-improvement, surpass-\n                  ing manually crafted agents in performance,      2024a; Tang et al., 2025). This type of agent, re-\n                     efficiency, and generalizability.                      ferred to as Hand-Designed Agent, is depicted as\n                                                           having the lowest degree of freedom in Figure 2.\n          1  Introduction\n                                                 More automated agents have been designed to be\n          As large language models (LLMs) (OpenAI et al.,   able to update their routines or modules in some\n            2024; Dubey et al., 2024) demonstrate increasingly    pre-defined meta-learning routine, for example, nat-\n             strong reasoning and planning capabilities, LLM-    ural language gradients (Zhou et al., 2024), meta\n             driven agentic systems have achieved remarkable    agent (Hu et al., 2024), or creating and collectingarXiv:2410.04444v4            performance in a wide range of tasks (Wang et al.,   demonstrations (Khattab et al., 2023). This type\n            2024a).  Substantial effort has been invested in    of agent, known as Meta-Learning Optimized\n            manually designing sophisticated agentic systems   Agents, is depicted as having the middle degree of\n            using human priors in different application areas.   freedom in Figure 2. However, there are inevitably\n             Recently, there has been a significant interest in   some human priors involved in these agent designs\n              creating self-evolving agents, that not only greatly    that cannot be improved during the inference time.\n            reduce human labor but also produce better solu-      In this paper, we propose G¨odel Agent to elimi-\n               tions. Given that human effort can only cover a    nate the human design prior, which is an automated\n            small search space of agent design, it is reason-  LLM agent that can freely decide its own routine,\n             able to expect that a self-evolving agent with the   modules, and even the way to update them.  It\n           freedom to explore the full design space has the     is inspired by the self-referential G¨odel machine\n              potential to produce a more optimal solution.        (Schmidhuber, 2003), which was proven to be able\n              There is a large body of work proposing agents    to find the global optimal solutions. Self-reference\n            capable of self-refinement. Some agents are de-   means the property of a system that can analyze and"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    14
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "Gödel Agent： A Self-Referential Agent Framework for Recursively Self-Improvement.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "Gödel Agent： A Self-Referential Agent Framework for Recursively Self-Improvement.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

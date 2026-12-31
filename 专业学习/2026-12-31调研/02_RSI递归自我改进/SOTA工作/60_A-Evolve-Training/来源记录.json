@@ -1,0 +1,86 @@
+{
+  "arxiv_metadata_title": "A-Evolve-Training: Autonomous Post-Training of a 30B Model",
+  "arxiv_metadata_authors": [
+    "Shi, Zhan",
+    "He, Bing",
+    "Sang, Yisi",
+    "Dumoulin, Benoit",
+    "Lu, Hanqing"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Post-training a frontier model is normally weeks of human work: proposing data and recipe changes, launching runs, reading evals, deciding what to keep. We report an autonomous system that runs this loop with no human in the loop, post-training a 30B Nemotron across four rounds over multiple weeks. The autonomously produced model reaches a held-out score of 0.86 against the top human submission's 0.87 on the public NVIDIA Nemotron-Reasoning Challenge leaderboard, placing 8th of ~4000 at the time of writing. More striking than the number: the loop detected that its own dev metric had stopped tracking external performance on the weakest domain -- candidates drove dev to record highs without moving the external target -- and revised its own search policy, no longer maximizing dev but seeking interventions that lowered the now-misleading proxy while improving the external target. We treat this as direct, auditable evidence that a scaled autonomous loop can produce discovery, not only optimization: it detected that its measurement frame had become misleading and changed what counted as evidence. We take the operational view that any system worth the \"recursive self-improvement\" label must eventually perform end-to-end post-training of a frontier-class model; this is one datapoint of that bar being cleared. We do not claim a \"first autonomous match\" of human researchers. The claim we make is narrower and auditable: to our knowledge, this is the first publicly reported autonomous post-training run at this scale, where prior public autonomous-ML-research demonstrations sit at GPT-2-class (~124M) budgets. The same system also post-trains the 120B and 550B Nemotron; with no public human baseline there, this shows only that the loop closes at that scale, not that its output is competitive -- infrastructure evidence, with the effectiveness claim deferred until a comparable human anchor exists.",
+  "original_title_note": null,
+  "source_discrepancies": [],
+  "recursive_improvement_evidence": {
+    "editable": "训练配方与滚动研究policy",
+    "inherited": "policy、standing recipe、discovery log",
+    "reuse": "修订policy控制下一轮实验",
+    "independent_test": "单campaign代理干预；无独立等预算policy对照",
+    "fixed": "基座、constitution、评价与元Agent底模",
+    "assessment": "policy层结构性递归，端到端收益因果证据有限"
+  },
+  "focus_figure_pages": [
+    4,
+    6,
+    8,
+    12
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 60,
+  "short_name": "A-Evolve-Training",
+  "folder": "60_A-Evolve-Training",
+  "title": "A-Evolve-Training: Autonomous Post-Training of a 30B Model",
+  "research_date": "2026-12-31",
+  "research_track": "自主后训练与研究策略",
+  "status": "前沿候选",
+  "venue": "arXiv前沿候选；2606.20657v3，2026-09-08更新",
+  "venue_verification": {
+    "author_claim": "12 pages,",
+    "result": "仅核验原文与版本；尚未独立确认会刊录用。",
+    "official_sources": []
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2606.20657",
+    "https://arxiv.org/pdf/2606.20657v3"
+  ],
+  "arxiv_id": "2606.20657",
+  "version": "2606.20657v3",
+  "version_history": "[Submitted on 9 Jun 2026 ( v1 ), last revised 8 Sep 2026 (this version, v3)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2606.20657v3",
+    "file": "A-Evolve-Training： Autonomous Post-Training of a 30B Model.pdf",
+    "pages": 12,
+    "bytes": 1770940,
+    "sha256": "6914910acf4267f2d8280eb0371a73b438408b71b44e08ea6b12a16ec3704db7",
+    "pdf_title": "A-Evolve-Training: Autonomous Post-Training of a 30B Model",
+    "first_page": "         A-Evolve-Training: Autonomous Post-Training of a 30B Model\n\n                 Zhan Shi   Bing He   Yisi Sang   Benoit Dumoulin   Hanqing Lu\n                                     Amazon\n                                    luhanqin@amazon.com\n\n\n\n                                               Abstract\n\n                     Post-training a frontier model today is the work of a research team iterating over weeks:\n                proposing data-mix and recipe changes, launching runs, reading evaluations, and deciding what2026            to keep. We report a autonomous post-training system that runs this loop with no human in the\n                  loop, performing post-training of a 30B-parameter Nemotron model across four rounds on GPU\n                  clusters over multiple weeks. The autonomously produced model reaches a held-out score of 0.86Sep            against the top human submission’s 0.87 on the public leaderboard of the NVIDIA Nemotron-\n8           Reasoning Challenge,1 placing 8th of roughly 4000 entries at the time of writing this report.\n              Beyond the headline number, the loop detected that its own internal development metric had\n               stopped tracking external performance on the visibly weakest reasoning domain—candidates\n               pushed it to record highs without moving the external target—and revised its own search policy\n                  in response:  it stopped asking for higher dev and instead asked for interventions that lowered\n                the now-misleading proxy while improving the external target. We treat this as direct,[cs.AI]               auditable evidence that a scaled autonomous loop can produce discovery, not only\n               optimisation: the loop did not merely optimise inside a fixed measurement frame;\n                    it detected that the frame had become misleading and changed what counted as\n               evidence. We adopt the operational view that any autonomous research system worth the\n                 “recursive self-improvement” label must eventually be able to perform end-to-end post-training\n                   of a frontier-class model; the result reported here is one datapoint of that bar being cleared. We\n                  deliberately avoid framing this as a “first autonomous match” of human researchers. The claim\n             we do make is narrower and auditable: to our knowledge, this is the first publicly reported\n            autonomous post-training run at this scale —prior public demonstrations of autonomous\n          ML research operate at roughly GPT-2-class (∼124M) budgets. As a separate scale-up, the\n              same system has been applied to post-train the 120B and 550B Nemotron models end-to-end;\n               with no public human baseline at that scale in the NVIDIA Nemotron-Reasoning Challenge, this\n               run evidences only that the autonomous loop closes at 120B and 550B scale, not that its output\n                      is competitive with a human-authored recipe at that scale. We report it here as infrastructure\n                 evidence; the effectiveness claim is deferred until a comparable human anchor is available.arXiv:2606.20657v3\n\n      1  Introduction\n\n        Autonomous research systems are often discussed as a route toward recursive self-improvement, but\n        most public evidence today sits at a scale that does not obviously transfer. Public demonstrations\n           of autonomous machine-learning research operate at roughly GPT-2-class (˜124M parameters)\n         budgets [2]: small models, short runs, cheap evaluation loops. Systems such as the AI Scientist line\n           of work [1] and related autonomous-research agents show that the research loop closes at that scale,\n         but a closed loop on a toy budget is not yet evidence that the loop closes where the cost structure\n\n              1Public leaderboard standing as of 2026-06-01, the date of this report. Challenge URL: https://www.kaggle.\n          com/competitions/nvidia-nemotron-model-reasoning-challenge/overview.\n\n\n\n                                                   1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "figure_table_pages": [
+    2,
+    4,
+    6,
+    8,
+    12
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "A-Evolve-Training： Autonomous Post-Training of a 30B Model.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "A-Evolve-Training： Autonomous Post-Training of a 30B Model.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}

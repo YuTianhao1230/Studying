@@ -1,0 +1,78 @@
+{
+  "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+  "status": "ICLR 2026 Poster；主会 OpenReview 已核验；arXiv v3 2026-03-29",
+  "research_date": "2026-12-31",
+  "version": "v3",
+  "version_history": "Submission history From: Qizheng Zhang [ view email ] [v1] Mon, 6 Oct 2025 09:30:18 UTC (2,400 KB) [v2] Thu, 29 Jan 2026 19:22:36 UTC (2,396 KB) [v3] Sun, 29 Mar 2026 09:18:02 UTC (2,419 KB)",
+  "authors": [
+    "Zhang, Qizheng",
+    "Hu, Changran",
+    "Upasani, Shubhangi",
+    "Ma, Boyuan",
+    "Hong, Fenglu",
+    "Kamanuru, Vamsidhar",
+    "Rainton, Jay",
+    "Wu, Chen",
+    "Ji, Mengmeng",
+    "Li, Hanchen",
+    "Thakker, Urmish",
+    "Zou, James",
+    "Olukotun, Kunle"
+  ],
+  "source_urls": [
+    "https://openreview.net/forum?id=eC4ygDs02R",
+    "https://arxiv.org/abs/2510.04618",
+    "https://arxiv.org/pdf/2510.04618",
+    "https://arxiv.org/pdf/2510.04618v3"
+  ],
+  "original_pdf": {
+    "file": "Agentic Context Engineering： Evolving Contexts for Self-Improving Language Models.pdf",
+    "pages": 32,
+    "bytes": 2313268,
+    "sha256": "51050ced82df75c143b151262d5af8763916968ca50374bd8ff778f40552b0ad"
+  },
+  "summary": {
+    "markdown": "精读.md",
+    "pdf": "精读.pdf",
+    "evidence_original_pages": [
+      4,
+      5,
+      7,
+      8,
+      9,
+      10
+    ],
+    "body_pages": 3,
+    "pages": 9,
+    "bytes": 1319414,
+    "sha256": "2fb19c444ebebe60d6a8c62258185d44c9f23184a5b8d9fe06868110a73547eb",
+    "rendered_date": "2026-12-31",
+    "markdown_sha256": "a8e499494272881b0a6694cdd8ba77273f852ccb211ee12970b1275436443cf1",
+    "navigation_updated": "2026-12-31"
+  },
+  "appendix": {
+    "file": "原文内附录（摘录）.pdf",
+    "source_page_range": [
+      16,
+      32
+    ],
+    "description": "原文摘录，可能含分界页参考文献；不是独立作者附件。"
+  },
+  "attachment_search": {
+    "checked_urls": [
+      "https://openreview.net/forum?id=eC4ygDs02R",
+      "https://arxiv.org/abs/2510.04618",
+      "https://arxiv.org/pdf/2510.04618",
+      "https://arxiv.org/pdf/2510.04618v3"
+    ],
+    "author_links_from_pdf": [
+      "https://github.com/ace-agent/ace",
+      "https://ace-agent.github.io",
+      "https://arxiv.org/abs/2510.04618v3"
+    ],
+    "results": [],
+    "boundary": "发布页及原文前三页作者资源链接；未取得独立作者附件。"
+  },
+  "author_attachments": [],
+  "experiments_reproduced_locally": false
+}

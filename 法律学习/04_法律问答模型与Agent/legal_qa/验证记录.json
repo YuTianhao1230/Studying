@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-31",
+  "scope": "仅工程验证；未运行模型训练、模型效果评测或法律正确性盲测",
+  "branch": "feat/legal-qa-agent-plan",
+  "engineering_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "count": 17,
+    "result": "passed",
+    "fixtures": "自编工程夹具，不是法律金标准"
+  },
+  "environment": {
+    "python": "3.11.15",
+    "torch": "2.6.0+cu124",
+    "cuda_available": false,
+    "gpu_count": 0
+  },
+  "corpus": {
+    "snapshot_id": "corpus-cf69c5e51a88172de8d9d05f",
+    "seed_checked_date": "2026-12-06",
+    "built_at": "2026-12-31T15:23:23.401095+00:00",
+    "article_total": 121,
+    "indexed_articles": 120,
+    "quarantined": [
+      {
+        "article_id": "s20-v-0566f0c7d5c2221504c7-a106",
+        "law_title": "最高人民法院关于适用《中华人民共和国民事诉讼法》的解释",
+        "article_number": 106,
+        "reasons": [
+          "source_missing"
+        ]
+      }
+    ],
+    "verified_case_pages": 7,
+    "structured_cases": 0,
+    "legal_review_status": "pending",
+    "hash_algorithm": "sha256:utf8:paragraphs_join_lf:v1",
+    "parser_version": "official-word-paragraphs:v2",
+    "seed_sha256": "843fd962ebcbf45828435dad1c7ebbc557257ac462efa20d08310e5b46da6dcb"
+  },
+  "smoke": {
+    "scope": "工程烟测，不是法律正确性评分",
+    "snapshot_id": "corpus-cf69c5e51a88172de8d9d05f",
+    "indexed_articles_rechecked": 120,
+    "queries": [
+      {
+        "question": "公司口头让我明天不用来了，能拿多少赔偿？",
+        "status": "needs_facts",
+        "topic": "labor",
+        "citations": [
+          [
+            "中华人民共和国劳动合同法",
+            48
+          ],
+          [
+            "中华人民共和国民法典",
+            179
+          ],
+          [
+            "中华人民共和国劳动合同法",
+            87
+          ],
+          [
+            "中华人民共和国宪法（2018年修正文本）",
+            41
+          ],
+          [
+            "中华人民共和国劳动合同法",
+            47
+          ],
+          [
+            "中华人民共和国劳动合同法",
+            40
+          ]
+        ],
+        "elapsed_ms": 50.88
+      },
+      {
+        "question": "网购衣服收到五天可以无理由退货吗？",
+        "status": "needs_facts",
+        "topic": "consumer",
+        "citations": [
+          [
+            "中华人民共和国消费者权益保护法",
+            25
+          ],
+          [
+            "中华人民共和国消费者权益保护法",
+            24
+          ],
+          [
+            "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释",
+            14
+          ],
+          [
+            "最高人民法院关于审理预付式消费民事纠纷案件适用法律若干问题的解释",
+            25
+          ],
+          [
+            "中华人民共和国消费者权益保护法",
+            53
+          ],
+          [
+            "中华人民共和国消费者权益保护法",
+            55
+          ]
+        ],
+        "elapsed_ms": 26.58
+      },
+      {
+        "question": "退租后房东不退押金怎么办？",
+        "status": "needs_facts",
+        "topic": "rental",
+        "citations": [
+          [
+            "住房租赁条例",
+            10
+          ],
+          [
+            "住房租赁条例",
+            12
+          ],
+          [
+            "中华人民共和国民法典",
+            725
+          ],
+          [
+            "中华人民共和国民法典",
+            712
+          ],
+          [
+            "中华人民共和国民法典",
+            710
+          ],
+          [
+            "中华人民共和国民法典",
+            707
+          ]
+        ],
+        "elapsed_ms": 9.95
+      },
+      {
+        "question": "朋友借钱不还，只有转账记录该怎么办？",
+        "status": "needs_facts",
+        "topic": "loan",
+        "citations": [
+          [
+            "中华人民共和国民法典",
+            675
+          ],
+          [
+            "最高人民法院关于审理民间借贷案件适用法律若干问题的规定",
+            28
+          ],
+          [
+            "中华人民共和国民法典",
+            680
+          ],
+          [
+            "中华人民共和国民法典",
+            153
+          ],
+          [
+            "中华人民共和国民法典",
+            679
+          ],
+          [
+            "最高人民法院关于审理民间借贷案件适用法律若干问题的规定",
+            25
+          ]
+        ],
+        "elapsed_ms": 14.83
+      }
+    ],
+    "amount_arithmetic": [
+      {
+        "inputs": {
+          "full_years": 2,
+          "remaining_months": 5,
+          "remaining_days": 0,
+          "monthly_average": "10000",
+          "local_annual_monthly_average": "8000",
+          "eligibility_assumption": true,
+          "pre_2008_service": false
+        },
+        "amount": "25000.00",
+        "status": "conditional_arithmetic"
+      },
+      {
+        "inputs": {
+          "full_years": 2,
+          "remaining_months": 6,
+          "remaining_days": 0,
+          "monthly_average": "10000",
+          "local_annual_monthly_average": "8000",
+          "eligibility_assumption": true,
+          "pre_2008_service": false
+        },
+        "amount": "30000.00",
+        "status": "conditional_arithmetic"
+      },
+      {
+        "inputs": {
+          "full_years": 20,
+          "remaining_months": 5,
+          "remaining_days": 0,
+          "monthly_average": "30000",
+          "local_annual_monthly_average": "8000",
+          "eligibility_assumption": true,
+          "pre_2008_service": false
+        },
+        "amount": "288000.00",
+        "status": "conditional_arithmetic"
+      }
+    ],
+    "pre_2008_service": "unknown",
+    "nonfinite_amount": "rejected"
+  },
+  "api": {
+    "health": {
+      "status": "ok",
+      "snapshot_id": "corpus-cf69c5e51a88172de8d9d05f",
+      "indexed_articles": 120,
+      "model_configured": false,
+      "legal_review": "pending"
+    },
+    "checks": [
+      {
+        "path": "/ask",
+        "expected_status": 200,
+        "actual_status": 200,
+        "outcome": "needs_facts"
+      },
+      {
+        "path": "/ask",
+        "expected_status": 400,
+        "actual_status": 400,
+        "outcome": "date_requires_iso_format:event_date"
+      },
+      {
+        "path": "/ask",
+        "expected_status": 400,
+        "actual_status": 400,
+        "outcome": "snapshot_mismatch"
+      },
+      {
+        "path": "/ask",
+        "expected_status": 400,
+        "actual_status": 400,
+        "outcome": "request_schema_mismatch"
+      },
+      {
+        "path": "/ask",
+        "expected_status": 413,
+        "actual_status": 413,
+        "outcome": "request_body_must_be_1_to_65536_bytes"
+      },
+      {
+        "path": "/missing",
+        "expected_status": 404,
+        "actual_status": 404,
+        "outcome": "unknown_route"
+      }
+    ]
+  },
+  "service_after_verification": "stopped",
+  "model_training": "not_started",
+  "legal_review": "pending",
+  "local_snapshot": {
+    "path": "runtime/corpus.sqlite",
+    "snapshot_id": "corpus-cf69c5e51a88172de8d9d05f",
+    "indexed_articles": 120,
+    "quarantined_articles": 1
+  },
+  "documents": {
+    "scope": "文档与PDF完整性，不评定法律正确性或模型效果",
+    "command": "python scripts/check_documents.py",
+    "passed": true,
+    "markdown_files_checked": 5,
+    "body_fragments_checked": 839,
+    "missing_body_fragments": 0,
+    "plan_pages": 16,
+    "plan_bookmarks": 14,
+    "checklist_pages": 12,
+    "checklist_bookmarks": 15,
+    "fonts_embedded": true,
+    "representative_pages_visually_checked": true,
+    "report_path": "runtime/documents/verification.json"
+  }
+}

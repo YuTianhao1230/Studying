@@ -1,0 +1,101 @@
+{
+  "arxiv_metadata_title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+  "arxiv_metadata_authors": [
+    "Huang, Chengsong",
+    "Yu, Wenhao",
+    "Wang, Xiaoyang",
+    "Zhang, Hongming",
+    "Li, Zongxia",
+    "Li, Ruosen",
+    "Huang, Jiaxin",
+    "Mi, Haitao",
+    "Yu, Dong"
+  ],
+  "arxiv_metadata_abstract": "Abstract: Self-evolving Large Language Models (LLMs) offer a scalable path toward super-intelligence by autonomously generating, refining, and learning from their own experiences. However, existing methods for training such models still rely heavily on vast human-curated tasks and labels, typically via fine-tuning or reinforcement learning, which poses a fundamental bottleneck to advancing AI systems toward capabilities beyond human intelligence. To overcome this limitation, we introduce R-Zero, a fully autonomous framework that generates its own training data from scratch. Starting from a single base LLM, R-Zero initializes two independent models with distinct roles, a Challenger and a Solver. These models are optimized separately and co-evolve through interaction: the Challenger is rewarded for proposing tasks near the edge of the Solver capability, and the Solver is rewarded for solving increasingly challenging tasks posed by the Challenger. This process yields a targeted, self-improving curriculum without any pre-existing tasks and labels. Empirically, R-Zero substantially improves reasoning capability across different backbone LLMs, e.g., boosting the Qwen3-4B-Base by +6.49 on math-reasoning benchmarks and +7.54 on general-domain reasoning benchmarks.",
+  "original_title_note": null,
+  "source_discrepancies": [
+    "当前v4的表1、表3及部分正文平均分不同；本轮逐项注明表号，不合并为统一最佳数字。",
+    "表5参考来自GPT-4o并假设完美标注，不是独立真实标签审计。"
+  ],
+  "recursive_improvement_evidence": {
+    "editable": "两个角色权重与生成课程",
+    "inherited": "更新后的challenger/solver",
+    "reuse": "新模型用于下一阶段课程生成与求解",
+    "independent_test": "有标注基准；伪标签审计依赖GPT-4o",
+    "fixed": "GRPO、多数投票、过滤与奖励",
+    "assessment": "自训练共演化，非改进规则递归自修改"
+  },
+  "focus_figure_pages": [
+    1,
+    3,
+    5,
+    6,
+    8
+  ],
+  "source_page_numbering": "PDF阅读器从1开始的页序，非正文印刷页码。",
+  "number": 59,
+  "short_name": "R-Zero",
+  "folder": "59_R-Zero",
+  "title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+  "research_date": "2026-12-31",
+  "research_track": "挑战者与求解器共演化",
+  "status": "已确认会刊",
+  "venue": "ICLR 2026（官方已确认）；2508.05004v4，2026-02-13更新",
+  "venue_verification": {
+    "author_claim": "",
+    "result": "已在所列会刊官方页面核对标题与年份；分析仍基于本目录明确版本的arXiv原文，不宣称与正式出版稿逐字相同。",
+    "official_sources": [
+      "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d49b9aacebda61051166335af6fd3061-Abstract-Conference.html"
+    ]
+  },
+  "source_urls": [
+    "https://arxiv.org/abs/2508.05004",
+    "https://arxiv.org/pdf/2508.05004v4",
+    "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d49b9aacebda61051166335af6fd3061-Abstract-Conference.html"
+  ],
+  "arxiv_id": "2508.05004",
+  "version": "2508.05004v4",
+  "version_history": "[Submitted on 7 Aug 2025 ( v1 ), last revised 13 Feb 2026 (this version, v4)]",
+  "source_description": "已下载并检查原文；方法、实验和局限依据全文。作者报告与本次研究建议分开标注。",
+  "pdf": {
+    "url": "https://arxiv.org/pdf/2508.05004v4",
+    "file": "R-Zero： Self-Evolving Reasoning LLM from Zero Data.pdf",
+    "pages": 21,
+    "bytes": 782893,
+    "sha256": "5e577e627e4d6501544955922257313ca2cd94fbc3c7715cfa0dd200cfe9d139",
+    "pdf_title": "R-Zero: Self-Evolving Reasoning LLM from Zero Data",
+    "first_page": "                      Published as a conference paper at ICLR 2026\n\n\n            R-Zero: SELF-EVOLVING REASONING LLM\n          FROM ZERO DATA\n\n\n                    Chengsong Huang1,2†,Wenhao Yu1†, Xiaoyang Wang1,Hongming Zhang1, Zongxia Li1,3,\n                    Ruosen Li1,4, Jiaxin Huang2, Haitao Mi1, Dong Yu1\n                       1Tencent AI Seattle Lab, 2Washington University in St. Louis,\n                         3University of Maryland, College Park, 4The University of Texas at Dallas\n                       † Core contributors\n                 chengsong@wustl.edu; wenhaowyu@global.tencent.com\n\n\n\n                                       ABSTRACT2026\n                                Self-evolving Large Language Models (LLMs) offer a scalable path toward super-\n                                  intelligence by autonomously generating, refining, and learning from their own\n                                experiences. However, existing methods for training such models still rely heav-Feb                                      ily on vast human curated tasks and labels, typically via fine-tuning or reinforce-\n13                     menttowardlearning,capabilitieswhichbeyondposeshumana fundamentalintelligence.bottleneckTo overcometo advancingthis limitation,AI systemswe\n                                introduce R-Zero, a fully autonomous framework that generates its own training\n                                data from scratch. Starting from a single base LLM, R-Zero initializes two inde-\n                             pendent models with distinct roles – a Challenger and a Solver. These models\n                                 are optimized separately and co-evolve through interaction: the Challenger is re-\n                           warded for proposing tasks near the edge of the Solver’s capability, and the Solver\n                                        is rewarded for solving increasingly challenging tasks posed by the Challenger.[cs.LG]\n                              This process yields a targeted, self-improving curriculum without any pre-existing\n                                 tasks and labels. Empirically, R-Zero substantially improves reasoning capability\n                                across different backbone LLMs, e.g., boosting the Qwen3-4B-Base by +6.49 on\n                           math reasoning benchmarks, and +7.54 on general-domain reasoning benchmarks.\n\n                                   Code: https://github.com/Chengsong-Huang/R-Zero.\narXiv:2508.05004v4\n\n\n\n\n\n                      Figure 1: (Left): R-Zero employs a co-evolutionary loop between Challenger and Solver. (Right):\n                    R-Zero achieves strong benchmark gains without any pre-existing tasks or human labels.\n\n\n                1  INTRODUCTION\n\n                       Self-evolving Large Language Models (LLMs) represent a promising frontier for advancing lan-\n                    guage intelligence. By autonomously generating, refining, and learning from their own experiences,\n                        these models provide a scalable pathway toward artificial superintelligence (Tao et al., 2024; Tan\n\n\n                                                           1"
+  },
+  "download_status": "complete",
+  "notes_status": "complete",
+  "notes_evidence_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10
+  ],
+  "figure_table_pages": [
+    1,
+    3,
+    5,
+    6,
+    8,
+    17,
+    19,
+    20
+  ],
+  "summary_body_pages": 3,
+  "original_pdf_file": "R-Zero： Self-Evolving Reasoning LLM from Zero Data.pdf",
+  "summary_pdf_file": "内容梳理.pdf",
+  "retained_files": {
+    "source_record": "来源记录.json",
+    "original": "R-Zero： Self-Evolving Reasoning LLM from Zero Data.pdf",
+    "summary": "内容梳理.pdf"
+  },
+  "citation_count": null,
+  "citation_count_note": "本轮未查询引用次数，不以未核验引用数支持奠基地位。"
+}
